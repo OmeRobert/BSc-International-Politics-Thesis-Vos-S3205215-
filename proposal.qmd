@@ -39,6 +39,20 @@ Which design fits your question (experiment, large-N observational, comparative 
 
 ### Time line
 
+| Week | Dates          | What I will do                                    |
+|:----:|:---------------|:--------------------------------------------------|
+| 8    | 19–25 Oct      | …                                                 |
+| 9    | 26 Oct - 1 Nov | …                                                 |
+| 10   | 2–8 Nov        | …                                                 |
+| 11   | 9–15 Nov       | …                                                 |
+| 12   | 16–22 Nov      | …                                                 |
+| 13   | 23–29 Nov      | …                                                 |
+| 14   | 30 Nov – 6 Dec | …                                                 |
+| 15   | 7–13 Dec       | …                                                  |
+| 16   | 14–18 Dec      |                                                   |
+
+: Planning for weeks 9–16 {#tbl-timeline}
+
 ## References
 
 ::: {#refs}
