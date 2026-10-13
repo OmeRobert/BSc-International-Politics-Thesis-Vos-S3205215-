@@ -1,0 +1,14 @@
+# Course details for the title page.
+# You do not need to change anything in this file: your own details go in the
+# header of proposal.qmd.
+
+course: "Bachelor Project: Political Economy of Institutions"
+course-code: "6443BPI24Y"
+supervisor: "Dr. Tilko Swalve"
+
+# Layout for the optional PDF version (the Word layout is in reference.docx):
+# A4, 12pt, double-spaced, justified -- as for all written work in this course.
+papersize: a4
+fontsize: 12pt
+linestretch: 2
+geometry: margin=2.5cm

@@ -1,0 +1,10 @@
+# rendered output: the source is the .qmd, the Word/PDF file is a product
+*.docx
+*.pdf
+*_files/
+.quarto/
+# ...except the Word template, which sets the layout: keep it in the repository
+!_template/reference.docx
+# system clutter
+.DS_Store
+~$*

@@ -1,0 +1,45 @@
+---
+title: "Working title: Your project"
+subtitle: ""                  # optional
+author: "Arno Vos"
+student-number: "S3205215"
+programme: "BSc Political Science:IP)"
+date: today                   # or the submission date, e.g. 2026-10-16
+lang: en                      # nl if you write in Dutch: the title page follows
+bibliography: references.bib
+
+# The title page, the word count and the Word layout come from _template/
+# (course details in _template/course.yml). No need to change these lines.
+metadata-files: [_template/course.yml]
+filters: [_template/titlepage.lua]
+format:
+  docx:
+    reference-doc: _template/reference.docx
+  # pdf: default  # optional: first run  quarto install tinytex in the terminal
+---
+
+## Introduction
+
+There are several different
+
+
+## Theory
+
+Main concepts and your theoretical argument. End with your hypotheses or expectations.
+
+## Research design
+
+Which design fits your question (experiment, large-N observational, comparative case study), and why?
+
+### Case selection
+
+### Data collection and operationalisation
+
+### Data analysis
+
+### Time line
+
+## References
+
+::: {#refs}
+:::
