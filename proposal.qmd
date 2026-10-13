@@ -1,9 +1,9 @@
 ---
-title: "Working title: Your project"
+title: "Thesis Proposal"
 subtitle: ""                  # optional
 author: "Arno Vos"
 student-number: "S3205215"
-programme: "BSc Political Science:IP)"
+programme: "BSc Political Science:IP"
 date: today                   # or the submission date, e.g. 2026-10-16
 lang: en                      # nl if you write in Dutch: the title page follows
 bibliography: references.bib
