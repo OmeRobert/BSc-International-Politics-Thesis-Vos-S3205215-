@@ -24,21 +24,20 @@ Inspired by Fukuyama's End of History, i think that not only for me, but for mos
 
 To answer this, I've formulated the following research question: Does the political distance between the main trading parters of two states affect the probability of an militarised dispute between those two states.
 
-## Theory
+## Theory (this was also covered in my review essay)
 Conceptualisation
+Political Position = shows how (non-) alligned countries are, with a greater distance between the two numbers showing a polarisation between those two countries. (operationalised using the Voeten's dataset that indexes them per year per country on a position from 0 to 1).
 
-Political Position = (operationalised using the Voeten's dataset that indexes them per year per country on a position from 0 to 1).
+Principal/Main Trading Partner = The biggest trading partner of a country (operationalised using the trade dataset). 
 
-Principal/Main Trading Partner = The biggest trading partner of a country (operationalised using the trade dataset ). 
+Militarised Interstate Dispute (MID) =  “Militarized interstate disputes are united historical cases of conflict in which the threat, display or use of military force short of war by one member state is explicitly directed towards the government, official representatives, official forces, property, or territory of another state. Disputes are composed of incidents that range in intensity from threats to use force to actual combat short of war” (Jones et al. 1996: 163, cited from the dataset website: https://correlatesofwar.org/data-sets/mids/) 
 
-
-Causal mechanism
-Scope conditions
-Hypotheses
-Opportunity cost @polachekConflictTrade1980
+@polachekConflictTrade1980 argues that the cost of conflict is not just of the actual war, but also everything else that has forgone due to the war. When applied to international trade, this can explain how an increased economic interdependence can increase the oppportuntiy cost of war, changing the calculus of going to war. To apply this to international trade,@oneal1996 used the dyadic system the see wether international trade correlates with less disputes, which it did. However, I want to combine this with the power that major economic powers have and that, since they have a lot of power, and they are also susceptible for the opporuntiy cost of war, that their political position also matters (a theory i still need to find). When combined, I hope this could explain that the rational cost-benefit analysis has changed in the recent years, because the political position of major powers have diverged. This could explain the recent rise in conflicts, despite a international trade high. 
 
 
-Expectations. 
+**Expectations:**
+*Building upon this theory, I have several expectations, formulated in the following hyptoheses:*
+
 H1: The greater the distance between the political position of main trading partners, the higher the probability of a militarised interstate dispute occuring between them is. 
 
 H2: If two states share their main trading partner, the probability of a militarised dispute occuring between the dyad is lower (I think only feasible if I choose to focus on just their main principal trading partner instead of weighted?
@@ -46,15 +45,7 @@ H2: If two states share their main trading partner, the probability of a militar
 ## Research design
 To answer this research question, I believe that Large-N design would be the best fit. This is because most literature on which I've built upon my review essay also used a large-N design, allowing it to be better comparable and build upon previous research.
 
-The unit of analysis 
-Unit of Analysis
-Unity of observation
-
-Furthermore, our unit of analysis, militerasid interstate disuputes (MIDs) are relatively uncommon. This is also why I could
-
-
-
-
+Furthermore, our unit of analysis, is the dyad-year (per pair of countries and per year, with the variables of whether they had a dispute and their main trading partners)
 
 ### Case selection
 I'm still contemplating on whether I should make a distinction, and if I make a distinction, then how? Whether I should include all dyads (incl. very unlikely dyads like Belgium-Netherlands) or make a selection. I'm also considering whether to isolate the principal trading partners, or if I should use every trading partner that has a >15% share of countries trade and apply a weighted index. 
@@ -73,9 +64,6 @@ then either weighted using trade share for all partners above 15% or just only u
 **Independent Variable II: Same Principal Trading Partner (dummy: 1 or 0)** 
  I thought maybe to include a dummy variable that returns a "0" if the principal trading partner between them are different between, and a "1" if they are the same to test H2. Again, I only believe this is possible if I don't use the weighted IV I(?) 
 
-Control Variables: 
-Unit of Analysis
-
 To perform this large-N analysis I will utilise three datasets:
 
 1. Militarised Interstate Disputes (COW, v.5.0)
@@ -93,9 +81,10 @@ https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LEJUQZ
 ### Data analysis
 I thought of a logistic regresssion because the DV is binary (either 0 = no dispute, 1 = a dispute (occured between those two countries during that year)).
 
-I will probably have some questions regarding the data analysis side since I took my statistics courses a couple years ago! 
+I will probably have some questions next week during the office hours regarding the data analysis side since I took my statistics courses a couple years ago! 
 
 ### Thesis Outline
+*please give feedback if you would suggest adding or deleting a section, ir
 
 Introducton (600 words)
 Literature review: (1600 words)
@@ -106,7 +95,7 @@ Discussion (1000 words)
 Conclusion: (500 words)
 
 
-### Time line
+### Time line (I will finish that this weekend!)
 
 | Week | Dates          | What I will do                                    |
 |:----:|:---------------|:--------------------------------------------------|
