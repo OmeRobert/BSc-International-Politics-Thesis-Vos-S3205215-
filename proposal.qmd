@@ -18,30 +18,71 @@ format:
   # pdf: default  # optional: first run  quarto install tinytex in the terminal
 ---
 
-## Introduction
+## Introduction (Research Puzzle, RQ, relevance)
 
-test 2
+Inspired by Fukuyama's End of History, i think that not only for me, but for most people, it seemed as if the 90s was a period of optimism (of course, I did not live it, but it due to books, documentaries etc. I still have this image of the 90s): democratisation, end of the Cold War, decreases tensions, increased prosperity and globalisation (a significant increase in international trade). Especially this last aspect of the 90s, the increase in international trade was expected to reduce conflicts and disputes over time, due to an increased dependency on each other (@oneal). However, this does not seem to be the case anymore: there is an 80 year high of interstate conflict while trade is also near its all time high. 
 
+
+
+All 
+To answer this, I've formulated the following research question: Does the political distance between the main trading parters of two states affect the probability of an militarised dispute between those two states. 
+
+'s why my research question is as follows:
 
 ## Theory
 
-Main concepts and your theoretical argument. End with your hypotheses or expectations.
+Opportunity cost @polacheck
 
 ## Research design
+To answer this research question, I believe that Large-N would be the best fit. THis is because most literature on which I've built upon my review essay also used a large-N design, allowing it to be better comparable and build upon previous research.
 
-Which design fits your question (experiment, large-N observational, comparative case study), and why?
+Furthermore, our unit of analysis, militerasid interstate disuputes (MIDs) are relatively uncommon. This is also why I could
+
+
+
+
 
 ### Case selection
+They are non-directed (the database doesn't distinguish an intiator from an target)
 
 ### Data collection and operationalisation
+Dependent Variables:
+Indepedent Variables: Trade 
+Control Variables: 
+Unit of Analysis
+Data sources:
 
+To perform this large-N analysis I will utilise three datasets:
+
+1. Militarised Interstate Disputes (COW, v.5.0)
+
+https://correlatesofwar.org/data-sets/mids/
+
+2. Percentual Trade 
+
+3. United Nations General Assembly Ideal Points 
+
+https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LEJUQZ
 ### Data analysis
+
+
+### Thesis Outline
+
+Introducton (600 words)
+Literature review: (1600 words)
+Theory and hypotheses (1000 words)
+Research Design (1400 words)
+Results (1200 words)
+Discussion (1000 words)
+Conclusion: (500 words)
+
+
 
 ### Time line
 
 | Week | Dates          | What I will do                                    |
 |:----:|:---------------|:--------------------------------------------------|
-| 8    | 19–25 Oct      | …                                                 |
+| 8    | 19–25 Oct      | Write the theory section                          |
 | 9    | 26 Oct - 1 Nov | …                                                 |
 | 10   | 2–8 Nov        | …                                                 |
 | 11   | 9–15 Nov       | …                                                 |
