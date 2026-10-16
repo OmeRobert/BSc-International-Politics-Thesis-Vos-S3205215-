@@ -20,14 +20,9 @@ format:
 
 ## Introduction (Research Puzzle, RQ, relevance)
 
-Inspired by Fukuyama's End of History, i think that not only for me, but for most people, it seemed as if the 90s was a period of optimism (of course, I did not live it, but it due to books, documentaries etc. I still have this image of the 90s): democratisation, end of the Cold War, decreases tensions, increased prosperity and globalisation (a significant increase in international trade). Especially this last aspect of the 90s, the increase in international trade was expected to reduce conflicts and disputes over time, due to an increased dependency on each other (@oneal). However, this does not seem to be the case anymore: there is an 80 year high of interstate conflict while trade is also near its all time high. 
+Inspired by Fukuyama's End of History, i think that not only for me, but for most people, it seemed as if the 90s was a period of optimism (of course, I did not live it, but it due to books, documentaries etc. I still have this image of the 90s): democratisation, end of the Cold War, decreases tensions, increased prosperity and globalisation (a significant increase in international trade). Especially this last aspect of the 90s, the increase in international trade was expected to reduce conflicts and disputes over time, due to an increased dependency on each other (@oneal). However, this does not seem to be the case anymore, optimissm had to make place for pessimism: there is an 80 year high of interstate conflict. THis is the case while  international trade is also near its all time high, disproving or at least limiting the theory that international trade decreases conflict. Although there are several possible explanations possible, one explanation that I thought could be plausible and would already be explored in other research is the politarisation of major economical powers. Some countries are heavily dependent on just a few or even one main trading pratner, often those trading partners are much powerful economically and politically. This causes this dependences to heavily influences the calculation that is being made by a potentially warring state, because the punishments/sanctions/etc. can be devastating for the country. Therefore, I hypothesised that the political prefences of these major powers also plays a role in conflict occuring or not. I hypothesised that the increase in conflict might be caused by an increase in political polarisation between these major powers.However, this seems to be a largely unexplored topic in political science, at least according to my own review of the literature. 
 
-
-
-All 
 To answer this, I've formulated the following research question: Does the political distance between the main trading parters of two states affect the probability of an militarised dispute between those two states. 
-
-'s why my research question is as follows:
 
 ## Theory
 
