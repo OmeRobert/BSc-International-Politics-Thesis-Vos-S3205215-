@@ -84,7 +84,7 @@ I thought of a logistic regresssion because the DV is binary (either 0 = no disp
 I will probably have some questions next week during the office hours regarding the data analysis side since I took my statistics courses a couple years ago! 
 
 ### Thesis Outline
-*please give feedback if you would suggest adding or deleting a section, ir
+*please give feedback if you would suggest adding or deleting a section, or would change the word count:
 
 Introducton (600 words)
 Literature review: (1600 words)
