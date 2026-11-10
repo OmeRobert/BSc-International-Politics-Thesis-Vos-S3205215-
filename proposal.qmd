@@ -1,5 +1,5 @@
 ---
-title: "Thesis Proposal: Liberal Peace and the Political Position of Principal Trading Partners"
+title: "Liberal Peace and the Political Position of Principal Trading Partners W.I.P"
 subtitle: ""                  # optional
 author: "Arno Vos"
 student-number: "S3205215"
@@ -23,6 +23,17 @@ format:
 Inspired by Fukuyama's End of History, i think that not only for me, but for most people, it seemed as if the 90s was a period of optimism (of course, I did not live it, but it due to books, documentaries etc. I still have this image of the 90s): democratisation, end of the Cold War, decreases tensions, increased prosperity and globalisation (a significant increase in international trade). Especially this last aspect of the 90s, the increase in international trade was expected to reduce conflicts and disputes over time, due to an increased dependency on each other (@onealLiberalPeaceInterdependence1996). However, this does not seem to be the case anymore, optimissm had to make place for pessimism: there is an 80 year high of interstate conflict. THis is the case while  international trade is also near its all time high, disproving or at least limiting the theory that international trade decreases conflict. Although there are several possible explanations possible, one explanation that I thought could be plausible and would already be explored in other research is the politarisation of major economical powers. Some countries are heavily dependent on just a few or even one main trading pratner, often those trading partners are much powerful economically and politically. This causes this dependences to heavily influences the calculation that is being made by a potentially warring state, because the punishments/sanctions/etc. can be devastating for the country. Therefore, I hypothesised that the political prefences of these major powers also plays a role in conflict occuring or not. I hypothesised that the increase in conflict might be caused by an increase in political polarisation between these major powers.However, this seems to be a largely unexplored topic in political science, at least according to my own review of the literature. 
 
 To answer this, I've formulated the following research question: Does the political distance between the main trading parters of two states affect the probability of an militarised dispute between those two states.
+
+## Literature Review (1600 words)
+
+## Theory and Hypotheses (1000 words)
+
+## Research Design (1400 words)
+
+## Results (1200 words)
+
+## Discussion (1000 words)
+ss
 
 ## Theory (this was also covered in my review essay)
 Conceptualisation
@@ -95,21 +106,6 @@ Discussion (1000 words)
 Conclusion: (500 words)
 
 
-### Time line (I will finish that this weekend!)
-
-| Week | Dates          | What I will do                                    |
-|:----:|:---------------|:--------------------------------------------------|
-| 8    | 19–25 Oct      | Write the theory section                          |
-| 9    | 26 Oct - 1 Nov | …                                                 |
-| 10   | 2–8 Nov        | …                                                 |
-| 11   | 9–15 Nov       | …                                                 |
-| 12   | 16–22 Nov      | …                                                 |
-| 13   | 23–29 Nov      | …                                                 |
-| 14   | 30 Nov – 6 Dec | …                                                 |
-| 15   | 7–13 Dec       | …                                                  |
-| 16   | 14–18 Dec      |                                                   |
-
-: Planning for weeks 9–16 {#tbl-timeline}
 
 ## References
 
