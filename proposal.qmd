@@ -18,19 +18,39 @@ format:
   # pdf: default  # optional: first run  quarto install tinytex in the tegit cgit rminal
 ---
 
-## Introduction (Research Puzzle, RQ, relevance)
+## Introduction (700 words)
 
-## Literature Review (1600 words)
 
-## Theory and Hypotheses (1000 words)
 
-## Research Design (1400 words)
+
+
+To do-list:
+* Research Puzzle
+* Research Gap (why it hasn't been covered yet in academia)
+* Research Question (Findings)
+* Research design of my quantitative research (how I test it?)
+* Relevance
+* Brief Roadmap
+
+https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_write_thesis_introduction/
+
+
+
+
+## Literature Review and Theory (2200 words)
+Hypothesis
+
+## Research Design (1500 words)
+
+## Results (1500 words)
 
 ## Results (1200 words)
 
-## Discussion (1000 words)
-sstest 2
-why?
+## Discussion (1200 words)
+
+Limitations
+
+## Conclusion (500 words)
 
 ## Theory (this was also covered in my review essay)
 Conceptualisation
