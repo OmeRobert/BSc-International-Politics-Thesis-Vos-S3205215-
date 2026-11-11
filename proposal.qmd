@@ -20,12 +20,8 @@ format:
 
 ## Introduction (700 words)
 
-
-
-
-
 To do-list:
-* Research Puzzle
+* Research Puzzle + evidence
 * Research Gap (why it hasn't been covered yet in academia)
 * Research Question (Findings)
 * Research design of my quantitative research (how I test it?)
@@ -35,16 +31,25 @@ To do-list:
 https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_write_thesis_introduction/
 
 
-
-
 ## Literature Review and Theory (2200 words)
-Hypothesis
+
+Peace within dyadic framework
+Beyond the dyadic framework
+
+Checklist:
+* Position in Academic Literature
+* Research Gap (building upon litreview)
+
+* conceptualisation
+* mechanism (how IV/X affects Y/DV)
+* Scope conditions for when this mechanism occurs
+* hypotheses (building upon previous points)
+
+https://thecasehq.com/thesis-writing-checklist/
 
 ## Research Design (1500 words)
 
 ## Results (1500 words)
-
-## Results (1200 words)
 
 ## Discussion (1200 words)
 
