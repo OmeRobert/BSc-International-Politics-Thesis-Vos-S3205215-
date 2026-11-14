@@ -20,21 +20,84 @@ format:
 
 ## Introduction (700 words)
 
+Several thinkers within the classical liberalist paradigm of IR have presupposed that certain dispositions of a state have correlate with less conflict.  
+
+classical liberalism  in international relations pressupposes that international trade (Kant, xxx) (Adam Smith)
+Building upon Smith's (1776) idea that 
+
+Ricardo (1817) for comparative advantage???
+
+
+
+To understand the relationship between conflict and international trade, 
+
+
 To do-list:
-* Research Puzzle + evidence
-* Research Gap (why it hasn't been covered yet in academia)
-* Research Question (Findings)
-* Research design of my quantitative research (how I test it?)
-* Relevance
-* Brief Roadmap
+- Research Puzzle + evidence
+-  Research Gap (why it hasn't been covered yet in academia)
+- Research Question (Findings)
+- Research design of my quantitative research (how I test it?)
+- Relevance
+- Brief Roadmap
 
 https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_write_thesis_introduction/
 
 
 ## Literature Review and Theory (2200 words)
 
-Peace within dyadic framework
-Beyond the dyadic framework
+**The Opportunity Cost of War Within a Dyadic Framework**
+
+To analyse the relationship between international trade and conflict, research utilises a dyadic framework. They analyse both the total trade, import plus export,  and the whether a conflict has occured between two countries per year.  
+
+
+There is a negative relation between the trade and conflict between those two states
+
+Opprtunity costs
+forgone or missed income welfare
+
+However, not all international trade bear the same cost, it can depend per good or.
+
+
+
+
+This means that interdependence can reduce the outcome of an dispute, 
+
+It raises the cost of conflict
+
+
+
+
+- Polacheck (1980) opportunity cost mechanism
+States are rational actors that
+
+Opportunity cost 
+
+
+Trade increases gains
+
+Conflict destroys gains from trade --> opportuntiy costs
+
+
+However, not all trade has the same opportuniy costs, 
+
+Assymetrical interdependence, where one state is significantly more dependent on one state than vice versa, 
+Assymetry?
+closed (no countries outside of the dyad)
+
+Most research covers a
+
+Dyadic design
+
+critics (with opposite or no effects)
+**The Costs of War Beyond The Dyadic Framework(350 words)**
+The dyadic framework treats the two states as a closed off 
+Research Gap (200 words)
+
+Conceptualisation
+Mechanisms
+Scope conditions
+hypotheses
+
 
 Checklist:
 * Position in Academic Literature
@@ -47,8 +110,12 @@ Checklist:
 
 https://thecasehq.com/thesis-writing-checklist/
 
+
 ## Research Design (1500 words)
 
+Research design reference
+
+Bremer (1992) or Moaz & Russett (1993)or Oneal et al (1996) for the dyad-year.
 ## Results (1500 words)
 
 ## Discussion (1200 words)
