@@ -17,8 +17,14 @@ format:
     reference-doc: _template/reference.docx
   # pdf: default  # optional: first run  quarto install tinytex in the tegit cgit rminal
 ---
+## Abstract?##
+
+Do I want to include an abstract??
 
 ## Introduction (700 words)
+The Commercial Peace
+
+Bilateral trade
 
 Several thinkers within the classical liberalist paradigm of IR have presupposed that certain dispositions of a state have correlate with less conflict.  
 
@@ -27,10 +33,14 @@ Building upon Smith's (1776) idea that
 
 Ricardo (1817) for comparative advantage???
 
+Political Divergence among major powers (Mearsheimer)
+
 
 
 To understand the relationship between conflict and international trade, 
 
+
+An realist answer within the classical liberal paradigm (namely, the multipolar world?)
 
 To do-list:
 - Research Puzzle + evidence
@@ -44,21 +54,61 @@ https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_wri
 
 
 ## Literature Review and Theory (2200 words)
+There has been
+**The Opportunity Cost of War Within a Dyadic Framework (350 words, 15 november)**
+ The reasoning behind a commercial peace is build upon the central claim that trade increases the price of conflict (Source). It does this because countries often choose to spend their resources in goods to maximise their comparative advantage in it. 
 
-**The Opportunity Cost of War Within a Dyadic Framework**
 
-To analyse the relationship between international trade and conflict, research utilises a dyadic framework. They analyse both the total trade, import plus export,  and the whether a conflict has occured between two countries per year.  
+ 
+  reason for the 
 
+ is build upon the premisse that international 
+
+ mechanism that is at play 
+
+
+
+Commercial peace
+
+
+ Causing the trade to decrease between the two countries.
+
+However, it is presummed that trade between stops or decreases between the two states within the dyad and this only looks to the states in the 
+
+Free trade
+
+Because trade increases the cost of a conflict, trading partner
+
+However, this 
+There has a 
+
+Signal,
+
+
+
+The Commercial Peace
+Checklist:
+* Position in Academic Literature
+* Research Gap (building upon litreview)
+
+used a dyadic framework to analyse the relationship between international trade and conflict. They have  collects
+
+
+They analyse both the total trade, import plus export,  and the whether a conflict has occured between two countries per year.  
+
+
+Trade increases the wellfare, thereby increasiong the opportunity cost of a conflict. 
+This closed off economic system helps us better understand the opportunity costs of going to war
 
 There is a negative relation between the trade and conflict between those two states
 
-Opprtunity costs
+The Opprtunity costs
 forgone or missed income welfare
 
 However, not all international trade bear the same cost, it can depend per good or.
 
 
-
+This dyadic pair of states 
 
 This means that interdependence can reduce the outcome of an dispute, 
 
@@ -89,23 +139,51 @@ Most research covers a
 Dyadic design
 
 critics (with opposite or no effects)
-**The Costs of War Beyond The Dyadic Framework(350 words)**
+**The Costs of War Beyond The Dyadic Framework(350 words, 16 november)**
+However, the dyadic framework also has its limitations.
+
+
 The dyadic framework treats the two states as a closed off 
-Research Gap (200 words)
-
-Conceptualisation
-Mechanisms
-Scope conditions
-hypotheses
 
 
-Checklist:
-* Position in Academic Literature
-* Research Gap (building upon litreview)
+**Research Gap (200 words, 16 november)** 
+Literature has largely focussed on the trade between two countries, 
+
+Could 
+
+**Conceptualisation (xxx words)**
+Principal trading partner 
+
+Political distance
+
+To understand conflict, we will use Militarised interstate dispute (MID) 
+
+The outcome and dependent variable is MID
+
+**Mechanisms (xxx words)**
+Start with IV/X
+
+and show how it affects Y/
+::: {
+  
+}
+
+
+
+:::
+
+
+**Scope conditions (xxx words)**
+
+
+**hypotheses (200 words?)**
+
+
+
 
 * conceptualisation
 * mechanism (how IV/X affects Y/DV)
-* Scope conditions for when this mechanism occurs
+* Scope conditions for when this mechanism occurs (assumptions that are needed for the arugment, not assumptions for my research in general)
 * hypotheses (building upon previous points)
 
 https://thecasehq.com/thesis-writing-checklist/
@@ -113,10 +191,34 @@ https://thecasehq.com/thesis-writing-checklist/
 
 ## Research Design (1500 words)
 
+**Justifying Design (150 words)**
 Research design reference
 
 Bremer (1992) or Moaz & Russett (1993)or Oneal et al (1996) for the dyad-year.
+
+
+**Unit of Analysis and data collection (250 words)**
+
+**DV/Y (150 words?)**
+
+**Independent variables/X (400 words)**
+
+
+**Control variabels (300 words)**
+
+**Estimation**
+Assumptions
+
+Checklist:
+- Large N (and of course justification, refer to RQ and to previous research)
+- 
+
+https://thesis-edit.com/checklist-for-writing-each-chapter-of-a-thesis/
+
 ## Results (1500 words)
+
+
+Also test wether the perceived polarisation between great economic powers can be found in the data.
 
 ## Discussion (1200 words)
 
