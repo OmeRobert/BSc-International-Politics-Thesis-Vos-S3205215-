@@ -44,6 +44,10 @@ To understand the relationship between conflict and international trade,
 
 An realist answer within the classical liberal paradigm (namely, the multipolar world?)
 
+
+A quantitative test whether liberalist IR and political economy thinkign on peace still holds
+
+
 To do-list:
 - Research Puzzle + evidence
 -  Research Gap (why it hasn't been covered yet in academia)
@@ -58,54 +62,36 @@ https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_wri
 ## Literature Review and Theory (2300 words)
 There has been
 **The Opportunity Cost of War Within a Dyadic Framework (350 words, 15 november)**
- The core mechanism behind this commercial peace is build upon the central claim that trade between two trading partners,a dyad, increases the price of a potential conflict due to a increased mutual dependence. (@polachekConflictTrade1980, pp. 55-56)
- 
- "thereby increasing the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56). These mutual trade dependencies
-
- To isolate
-
- Most research covers an dyad to isolate 
- 
- This is because countries are incentivised to engage in trade because they 
- 
- 
- to gain only have limited resources
+ The core mechanism behind this commercial peace, is build upon the central claim that trade between two trading partners, a dyad, increases the cost of a potential conflict between them, due to a increased mutual dependence (@polachekConflictTrade1980, pp. 55-56).This commercial peace has been a key concept to understand conflict within the classical liberal framework of international relations (source). Classical liberalist argue that, due to our global economy and limited resources, countries are incentivised to engage in trade to specialise in industries in which they have a comparative advantage because this increases wellfare (@polachekConflictTrade1980, p. 57?) (source for limited resources and global economy?) However, this gained welfare from international trade will probably get lost when when a conflict occurs since.  That is how these mutual trade dependencies raise the cost of a potential conflict: forgone welfare caused by the subsequent stop of trading when a conflict occurs. ncreasing the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56)
 
 
-  only have limited resources and therefore specify in industries in which they have a comparative advantage, to gain wellfare from it (quote). gain wellfare from it. to their specify
- It does this because countries  choose to spend their resources in goods in which they have  comparative advantage to gain welfare from international trade. However, this gained wellfare from international trade gets lost when a conflict occurs. 
+This is called 
+  forgone welfare
+potential losses
+This is because, according to classical liberalism IR, countries' welfare increases from trade, 
 
+ welfare from trade,  by 
+ "thereby i. These mutual trade dependencies
 
  
-
-Trade dependence
-Increases the cost of conflict
-
-
-
-
-Mutual trade dependencies
-
-
-Commercial peace
-
+ 
 
  Causing the trade to decrease between the two countries.
 
 However, it is presummed that trade between stops or decreases between the two states within the dyad and this only looks to the states in the 
 
-Free trade
+o isolate
+
+ Most research covers an dyad to isolate 
 
 Because trade increases the cost of a conflict, trading partner
 
-However, this 
-There has a 
+
 
 Signal,
 
 
 
-The Commercial Peace
 Checklist:
 * Position in Academic Literature
 * Research Gap (building upon litreview)
@@ -202,6 +188,9 @@ and show how it affects Y/
 
 * conceptualisation
 * mechanism (how IV/X affects Y/DV)
+The Actor, states, are rational trying to maximise utility. This rise in opportunity cost changes the calculus, but it does not offer a guarantee. 
+
+
 * Scope conditions for when this mechanism occurs (assumptions that are needed for the arugment, not assumptions for my research in general)
 * hypotheses (building upon previous points)
 
