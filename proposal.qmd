@@ -36,6 +36,8 @@ Ricardo (1817) for comparative advantage???
 Political Divergence among major powers (Mearsheimer)
 
 
+Academic relevance:
+Societal relevance:
 
 To understand the relationship between conflict and international trade, 
 
@@ -53,19 +55,36 @@ To do-list:
 https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_write_thesis_introduction/
 
 
-## Literature Review and Theory (2200 words)
+## Literature Review and Theory (2300 words)
 There has been
 **The Opportunity Cost of War Within a Dyadic Framework (350 words, 15 november)**
- The reasoning behind a commercial peace is build upon the central claim that trade increases the price of conflict (Source). It does this because countries often choose to spend their resources in goods to maximise their comparative advantage in it. 
+ The core mechanism behind this commercial peace is build upon the central claim that trade between two trading partners,a dyad, increases the price of a potential conflict due to a increased mutual dependence. (@polachekConflictTrade1980, pp. 55-56)
+ 
+ "thereby increasing the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56). These mutual trade dependencies
+
+ To isolate
+
+ Most research covers an dyad to isolate 
+ 
+ This is because countries are incentivised to engage in trade because they 
+ 
+ 
+ to gain only have limited resources
+
+
+  only have limited resources and therefore specify in industries in which they have a comparative advantage, to gain wellfare from it (quote). gain wellfare from it. to their specify
+ It does this because countries  choose to spend their resources in goods in which they have  comparative advantage to gain welfare from international trade. However, this gained wellfare from international trade gets lost when a conflict occurs. 
 
 
  
-  reason for the 
 
- is build upon the premisse that international 
+Trade dependence
+Increases the cost of conflict
 
- mechanism that is at play 
 
+
+
+Mutual trade dependencies
 
 
 Commercial peace
