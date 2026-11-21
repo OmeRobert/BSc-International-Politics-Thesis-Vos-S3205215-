@@ -35,6 +35,8 @@ Ricardo (1817) for comparative advantage???
 
 Political Divergence among major powers (Mearsheimer)
 
+Can trade pacify
+
 
 Academic relevance:
 Societal relevance:
@@ -60,24 +62,63 @@ https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_wri
 
 
 ## Literature Review and Theory (2300 words)
+* Position in Academic Literature
+* Research Gap (building upon litreview)
+
 There has been
-**The Opportunity Cost of War Within a Dyadic Framework (350 words, 15 november)**
- The core mechanism behind this commercial peace, is build upon the central claim that trade between two trading partners, a dyad, increases the cost of a potential conflict between them, due to a increased mutual dependence (@polachekConflictTrade1980, pp. 55-56).This commercial peace has been a key concept to understand conflict within the classical liberal framework of international relations (source). Classical liberalist argue that, due to our global economy and limited resources, countries are incentivised to engage in trade to specialise in industries in which they have a comparative advantage because this increases wellfare (@polachekConflictTrade1980, p. 57?) (source for limited resources and global economy?) However, this gained welfare from international trade will probably get lost when when a conflict occurs since.  That is how these mutual trade dependencies raise the cost of a potential conflict: forgone welfare caused by the subsequent stop of trading when a conflict occurs. ncreasing the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56)
+**The Opportunity Cost of War Within a Dyadic Framework (350 words)* The core mechanism behind the commercial peace, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutual dependence (@polachekConflictTrade1980, pp. 55-56). This commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations (source). Within this framework it is presumed that, due to our global economy and limited resources, states are incentivised to specialise in industries in which they have a comparative advantage and engage in international trade to increase their welfare (@polachekConflictTrade1980, p. 57?) (source for limited resources and global economy?) However, countries only realise this gained welfare from international trade when that trade actually happens, when countries stop or decrease trading, such as when a conflict occurs, they miss out on this potential welfare. These gains that were previously potential but now forgone because an alternative action has been chosen are called opportunity cost (source). @polachekConflictTrade1980 These implicit costs helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise utility, which is welfare. (@polachekConflictTrade1980, p. 60). ( results Polachek: data, period, % and he used event data instead of MID!!!)
+ 
+ Therefore, the forgone welfare that would not be realised due to the subsequent stop of trading when a conflict occurs increases the opportunity cost of conflict, "thereby increasing the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56).
+ 
+Polachek's (1980) and a large amount of other studies that tested this negative relationship between international trade and conflict utilised some form of dyadic design. This research design follows from the core mechanism because that describes a dynamic exclusively between two states. This design allows to better isolate the effect that trade flows and conflict.   In this design pairs of states (dyads) are the unit of analysis, with the unit of the observation being a dyad-year; this means that the trade, conflict and possible control variables are being observed per dyad and per year, such as the dyad-year US-Mexico, 2013. 
 
 
-This is called 
-  forgone welfare
-potential losses
-This is because, according to classical liberalism IR, countries' welfare increases from trade, 
 
- welfare from trade,  by 
- "thereby i. These mutual trade dependencies
+
+
+ @oneal1996 took this design and applied them to militarised interstate disputes (MIDs) 
+
+
+and trade, total import plus exports within the dyad, are often measured per year,
+
+
+
+They measured how significant the trade with the respective partner was compared to their gross domestic product (trade/GDP). 
+
+
+
+
+
+
+ which analysing the total trade and how many militarised disputes have occured between a pair states
+ 
+ However, when including 
+ great majority of disputes occur
+
 
  
+ (@kinneDoesThirdpartyTrade2014, p.28)
+Later studies go even further,
+they test the kantian 
+
+Oneal 
+Military interstate disputes (MID)
+
+
+
+
  
+ This cooperation
+ "By creating transnational ties that encourage accomodation rather than conflict"(@onealLiberalPeaceInterdependence1996, p. 12)
 
- Causing the trade to decrease between the two countries.
 
+So, international liberal
+
+@onealLiberalPeaceInterdependence1996 introduce an other mechanism 
+
+
+
+To 
 However, it is presummed that trade between stops or decreases between the two states within the dyad and this only looks to the states in the 
 
 o isolate
@@ -90,78 +131,132 @@ Because trade increases the cost of a conflict, trading partner
 
 Signal,
 
+[mutual dependence required (i.e. symmetry) otherwise the price for one country could actually be lower]
 
 
-Checklist:
-* Position in Academic Literature
-* Research Gap (building upon litreview)
-
-used a dyadic framework to analyse the relationship between international trade and conflict. They have  collects
 
 
-They analyse both the total trade, import plus export,  and the whether a conflict has occured between two countries per year.  
+**limitations/conditions/objections
+
+
+However, interdependence does not always seem te pacifying, especially with assymetrical dependence are suspicion, exploitation or even conflict sometimes observed (@onealLiberalPeaceInterdependence1996, p. 13), (@hofman 1965).
+
+Contemporary research  is divided over the consequences (@onealLiberalPeaceInterdependence1996. p.13)
+
+
+
+
+
+
+
+
+
+
 
 
 Trade increases the wellfare, thereby increasiong the opportunity cost of a conflict. 
 This closed off economic system helps us better understand the opportunity costs of going to war
 
-There is a negative relation between the trade and conflict between those two states
 
-The Opprtunity costs
-forgone or missed income welfare
+
+
 
 However, not all international trade bear the same cost, it can depend per good or.
 
 
-This dyadic pair of states 
-
-This means that interdependence can reduce the outcome of an dispute, 
-
-It raises the cost of conflict
 
 
-
-
-- Polacheck (1980) opportunity cost mechanism
-States are rational actors that
-
-Opportunity cost 
-
-
-Trade increases gains
-
-Conflict destroys gains from trade --> opportuntiy costs
-
-
-However, not all trade has the same opportuniy costs, 
 
 Assymetrical interdependence, where one state is significantly more dependent on one state than vice versa, 
 Assymetry?
 closed (no countries outside of the dyad)
 
-Most research covers a
 
-Dyadic design
+
+Militarised
+Sample,
 
 critics (with opposite or no effects)
+
+
+
+However, interdependence does not seem to always also incentivise 
+
+Assymetry
+The traded goods
+Trade concentration is not the same as  dependece.
+
+
+Limitations of the dyadic design
+
+Conflict is assumed to affect trade. 
+
 **The Costs of War Beyond The Dyadic Framework(350 words, 16 november)**
+"Much of this research focuses on dyadic interdependence" Kinne
+
+
 However, the dyadic framework also has its limitations.
-
-
+Our global economy a lot more actors at play than just the two states
 The dyadic framework treats the two states as a closed off 
 
+
+
+
+
+@maoz2006 extended the design by not only including the ties that the two states of the dyad have with each other, but also looking beyond these two states to analyse their structural affinitiy as well. The structural affinity shows how similar the relational network or relational traits that the dyadic states have towards other states outside of the dyad. This displays the indirect ties that the two countries have with each other, 
+Trade-related affinitiy
+;however, similar trading patterns between two states can also reflect competition (@maozStructuralEquivalenceInternational2006, p. 668)
+
+Trade with states outside of the dyad, third parties, can have also have an pacifying role to a conflict within the dyad (@kinneDoesThirdpartyTrade2014). 
+
+Kinne (2014)
+@kinne2014 wants  o look ootside 
+
+
+Potential initiators within a dyad are "not deterred by the prospect of lost third-party trade" but they are deterred "costly signals fro economically invested third parties"
+ dettered 
+found that "potential initiators are in fact not dettered by the prospect of lost third-party trade but by cost"
+
+Costly signal @kinneDoesThirdpartyTrade2014
+
+Third party states
+
+
+
+Third party as enablers
+
+
+However, the role of third parties is not always pacifying
+Third party as 
+
+@petersonThirdpartyTradePolitical2011
 
 **Research Gap (200 words, 16 november)** 
 Literature has largely focussed on the trade between two countries, 
 
 Could 
 
+
+
+
+
 **Conceptualisation (xxx words)**
 Principal trading partner 
 
-Political distance
+Each state has country on whom they depend the most
+
+
+However, 
+
+
+The political distance is conceptualised as the agreement between foreign policy preferences 
+
+
+
+Throguh 
 
 To understand conflict, we will use Militarised interstate dispute (MID) 
+“Militarized interstate disputes are united historical cases of conflict in which the threat, display or use of military force short of war by one member state is explicitly directed towards the government, official representatives, official forces, property, or territory of another state. Disputes are composed of incidents that range in intensity from threats to use force to actual combat short of war” (Jones et al. )
 
 The outcome and dependent variable is MID
 
@@ -212,6 +307,11 @@ Bremer (1992) or Moaz & Russett (1993)or Oneal et al (1996) for the dyad-year.
 **Independent variables/X (400 words)**
 
 
+Voeten
+
+Year-country dyad:
+
+That, for each country pair, there is an agreement score between the two countries. 
 **Control variabels (300 words)**
 
 **Estimation**
