@@ -60,16 +60,24 @@ To do-list:
 
 https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_write_thesis_introduction/
 
+To show its position within academic literature. 
 
 ## Literature Review and Theory (2300 words)
 * Position in Academic Literature
 * Research Gap (building upon litreview)
 
 There has been
-**The Opportunity Cost of War Within a Dyadic Framework (350 words)* The core mechanism behind the commercial peace, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutual dependence (@polachekConflictTrade1980, pp. 55-56). This commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations (source). Within this framework it is presumed that, due to our global economy and limited resources, states are incentivised to specialise in industries in which they have a comparative advantage and engage in international trade to increase their welfare (@polachekConflictTrade1980, p. 57?) (source for limited resources and global economy?) However, countries only realise this gained welfare from international trade when that trade actually happens, when countries stop or decrease trading, such as when a conflict occurs, they miss out on this potential welfare. These gains that were previously potential but now forgone because an alternative action has been chosen are called opportunity cost (source). @polachekConflictTrade1980 These implicit costs helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise utility, which is welfare. (@polachekConflictTrade1980, p. 60). ( results Polachek: data, period, % and he used event data instead of MID!!!)
+## The Opportunity Cost of War Within a Dyadic Framework
+
+**Chapter introducton - 50 words**
+Before the influence of principal trading partners on conflict within a pair of states can be analysed, the literature on commercial peace must first be reviewed to explore its core mechanism and the dyadic framework in which it occurs. After that, further studies that build on this design but extended it to states outside of the dyad can be discussed. These extended design allow us to see a research gap and help us construct a supporting theoretical framework from wich we can formulate our hypotheses.
+
+**Polacheck +origin 175 words**
+The core mechanism behind the commercial peace, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutual dependence (@polachekConflictTrade1980, pp. 55-56). This commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations (source). Within this framework it is presumed that, due to our global economy and limited resources, states are incentivised to specialise in industries in which they have a comparative advantage and engage in international trade to increase their welfare (@polachekConflictTrade1980, p. 57?) (source for limited resources and global economy?) However, countries only realise this gained welfare from international trade when that trade actually happens, when countries stop or decrease trading, such as when a conflict occurs, they miss out on this potential welfare. These gains that were previously potential but now forgone because an alternative action has been chosen are called opportunity cost (source). @polachekConflictTrade1980 These implicit costs helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise utility, which is welfare. (@polachekConflictTrade1980, p. 60). ( results Polachek: data, period, % and he used event data instead of MID!!!)
  
  Therefore, the forgone welfare that would not be realised due to the subsequent stop of trading when a conflict occurs increases the opportunity cost of conflict, "thereby increasing the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56).
  
+ **Oneal et al. + dyadic design -175 words**
 Polachek's (1980) and a large amount of other studies that tested this negative relationship between international trade and conflict utilised some form of dyadic design. This research design follows from the core mechanism because that describes a dynamic exclusively between two states. This design allows to better isolate the effect that trade flows and conflict.   In this design pairs of states (dyads) are the unit of analysis, with the unit of the observation being a dyad-year; this means that the trade, conflict and possible control variables are being observed per dyad and per year, such as the dyad-year US-Mexico, 2013. 
 
 
@@ -136,7 +144,7 @@ Signal,
 
 
 
-**limitations/conditions/objections
+**limitations/conditions/objections (200 words)**
 
 
 However, interdependence does not always seem te pacifying, especially with assymetrical dependence are suspicion, exploitation or even conflict sometimes observed (@onealLiberalPeaceInterdependence1996, p. 13), (@hofman 1965).
@@ -191,22 +199,17 @@ Limitations of the dyadic design
 
 Conflict is assumed to affect trade. 
 
-**The Costs of War Beyond The Dyadic Framework(350 words, 16 november)**
-"Much of this research focuses on dyadic interdependence" Kinne
+## The Costs of War Beyond The Dyadic Framework
+**Limits of the dyadic design (50 words)**
+"II.1 Limits of the dya
+"Much of this research focuses on dyadic interdependence, or trade within discrete pairs of states"; however, recent studies suggest that "trade outside the dyad affects conflict just as much as, if not more than, trade within the dyad" due to the complexness and magnitude of multilateral trade (@kinneDoesThirdpartyTrade2014, p. 28). Therefore, several studies have extended the dyadic design, to incorporate the wider trade networks of these dyadic states. 
 
-
-However, the dyadic framework also has its limitations.
-Our global economy a lot more actors at play than just the two states
-The dyadic framework treats the two states as a closed off 
-
-
-
-
-
+**Structural similarity, maoz (120 words)**
 @maoz2006 extended the design by not only including the ties that the two states of the dyad have with each other, but also looking beyond these two states to analyse their structural affinitiy as well. The structural affinity shows how similar the relational network or relational traits that the dyadic states have towards other states outside of the dyad. This displays the indirect ties that the two countries have with each other, 
 Trade-related affinitiy
 ;however, similar trading patterns between two states can also reflect competition (@maozStructuralEquivalenceInternational2006, p. 668)
 
+**Third parties as pacifying (120 words)**
 Trade with states outside of the dyad, third parties, can have also have an pacifying role to a conflict within the dyad (@kinneDoesThirdpartyTrade2014). 
 
 Kinne (2014)
@@ -225,13 +228,10 @@ Third party states
 
 Third party as enablers
 
+**Third parties as enablers (120 words)**
+However, third parties do not always have a pacifying effect but can also have an aggravating effect within the dyad @petersonThirdpartyTradePolitical2011, p. 185
 
-However, the role of third parties is not always pacifying
-Third party as 
-
-@petersonThirdpartyTradePolitical2011
-
-**Research Gap (200 words, 16 november)** 
+**Research Gap (200 words)**
 Literature has largely focussed on the trade between two countries, 
 
 Could 
@@ -240,7 +240,12 @@ Could
 
 
 
-**Conceptualisation (xxx words)**
+
+
+
+
+## theory section
+**Conceptualisation (200 words)**
 Principal trading partner 
 
 Each state has country on whom they depend the most
@@ -260,36 +265,21 @@ To understand conflict, we will use Militarised interstate dispute (MID)
 
 The outcome and dependent variable is MID
 
-**Mechanisms (xxx words)**
+**Mechanisms (450 words)**
 Start with IV/X
 
-and show how it affects Y/
-::: {
-  
-}
-
-
-
-:::
-
-
-**Scope conditions (xxx words)**
-
-
-**hypotheses (200 words?)**
-
-
-
-
-* conceptualisation
-* mechanism (how IV/X affects Y/DV)
+echanism (how IV/X affects Y/DV)
 The Actor, states, are rational trying to maximise utility. This rise in opportunity cost changes the calculus, but it does not offer a guarantee. 
 
 
-* Scope conditions for when this mechanism occurs (assumptions that are needed for the arugment, not assumptions for my research in general)
-* hypotheses (building upon previous points)
+**Scope conditions (150 words)**
+Scope conditions for when this mechanism occurs (assumptions that are needed for the arugment, not assumptions for my research in general)
 
-https://thecasehq.com/thesis-writing-checklist/
+**hypotheses (150 words)**
+hypotheses (building upon previous points)
+
+
+
 
 
 ## Research Design (1500 words)
@@ -333,6 +323,77 @@ Also test wether the perceived polarisation between great economic powers can be
 Limitations
 
 ## Conclusion (500 words)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Notes and Links
+https://thecasehq.com/thesis-writing-checklist/
+
 
 ## Theory (this was also covered in my review essay)
 Conceptualisation
