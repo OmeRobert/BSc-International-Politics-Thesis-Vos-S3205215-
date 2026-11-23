@@ -72,67 +72,43 @@ There has been
 **Chapter introducton - 50 words**
 Before the influence of principal trading partners on conflict within a pair of states can be analysed, the literature on commercial peace must first be reviewed to explore its core mechanism and the dyadic framework in which it occurs. After that, further studies that build on this design but extended it to states outside of the dyad can be discussed. These extended design allow us to see a research gap and help us construct a supporting theoretical framework from wich we can formulate our hypotheses.
 
-The commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations; it shows how trade can reduce conflict because it alters the cost/benefit calculus of states (@peterson2011, p.186). The core mechanism behind this concept, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutal dependence (@polachekConflictTrade1980, pp. 55-56). 
-This dependence occurs because, it is assumed that states are incentivised to specialise in industries in which they have a comparative advantage and engage in international trade to increase their welfare, due to a difference in technology and resource endowments (@polachekConflictTrade1980, p. 57, 60). However, it is also assumed that conflict worsens the terms of trade because due to embargoes, tarrifs and other trade meausures (@polachek, p. 60). This means that states would partially miss out on these potential gains when a conflict occurs, making these forgone gains "the implicit price of being hostile" i.e. the opportunity costs(@polachekConflictTrade1980 , p. 60) (@Kinne, p.29) This helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise their utility, welfare; because these costs increase "the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56, 60)
- Polachek (1980) tested this mechanism by analsying event data between 1958 and 1967 for thirty countries and found that, when trade doubles, hostility decreased by about 20% (@polachek, p. 56).
+The commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations; it shows how trade can reduce conflict because it alters the cost/benefit calculus of states (@petersonThirdpartyTradePolitical2011, p.186). The core mechanism behind this concept, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutal dependence (@polachekConflictTrade1980, pp. 55-56). 
+This dependence occurs because, it is assumed that states are incentivised to specialise in industries in which they have a comparative advantage and engage in international trade to increase their welfare, due to a difference in technology and resource endowments (@polachekConflictTrade1980, p. 57, 60). However, it is also assumed that conflict worsens the terms of trade because due to embargoes, tarrifs and other trade meausures (@polachekConflictTrade1980, p. 60). This means that states would partially miss out on these potential gains when a conflict occurs, making these forgone gains "the implicit price of being hostile" i.e. the opportunity costs(@polachekConflictTrade1980 , p. 60) (@kinneDoesThirdpartyTrade2014, p.29) This helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise their utility, welfare; because these costs increase "the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56, 60)
+ Polachek (1980) tested this mechanism by analsying event data between 1958 and 1967 for thirty countries and found that, when trade doubles, hostility decreased by about 20% (@polachekConflictTrade1980, p. 56).
 
  **Oneal et al. + dyadic design -175 words**
-Most studies that tested this tested negative relationship between international trade and conflict utilised some form of dyadic design, including Polachek's (1980) (@Kinne2014, p. 28) This research design follows from the core mechanism because it describes a trade-conflict dynamic between two states exclusively, which is why this design isolates these two states. In this design pairs of states (dyads) are the unit of analysis, with the unit of the observation being a dyad-year; this means that the trade, conflict and possible control variables are being observed per dyad and per year, such as the dyad-year US-Mexico, 2013. 
+Most studies that tested this tested negative relationship between international trade and conflict utilised some form of dyadic design, including Polachek's (1980) (@kinneDoesThirdpartyTrade2014, p. 28) This research design follows from the core mechanism because that describes a trade-conflict dynamic between two states exclusively, which is why this design isolates these two states. Therefore, are pairs of states (dyads) the unit of analysis in this design, and are the units of the observation being a dyad-year; this means that the trade, conflict and possible control variables are being observed per dyad and per year, such as the dyad-year US-Mexico, 2013. 
 
-
-
-Politically relevant dyads, that are, either neighbours or include a major power. 
-
-
-
- @oneal1996 took this design and applied them to militarised interstate disputes (MIDs) 
-
-
-and trade, total import plus exports within the dyad, are often measured per year,
-
-
-
-They measured how significant the trade with the respective partner was compared to their gross domestic product (trade/GDP). 
-
-
-
-
-
-
- which analysing the total trade and how many militarised disputes have occured between a pair states
- 
- However, when including 
- great majority of disputes occur
-
+@onealLiberalPeaceInterdependence1996 introduced another pacifying mechanism of international trade, that its transnational ties, reinforces international cooperation and democratisation,the other parts of the Kantian Tripod, thereby encouraging accomodation instead of conflict.(@onealLiberalPeaceInterdependence1996, p. 12)  (Kant, 1776)
 
  
- (@kinneDoesThirdpartyTrade2014, p.28)
-Later studies go even further,
-they test the kantian 
+@onealLiberalPeaceInterdependence1996 took this design and applied them to militarised interstate disputes (MIDs) to follow other conflict studies, and found that "trade is a powerful influence for peace, especially among the war-prone contigiuous pairs of states" (p. 11, 15).
 
-Oneal 
-Military interstate disputes (MID)
+
+
+Because most countries don't have the opportunity to engage in conflict, the design  are often limited to politically relevant dyads: that are either neighbours or include a major power (@onealLiberalPeaceInterdependence1996, p. 14)
+
+
+
+
+
+
+
 
 
 
 
  
- This cooperation
- "By creating transnational ties that encourage accomodation rather than conflict"(@onealLiberalPeaceInterdependence1996, p. 12)
-
-
-So, international liberal
-
-@onealLiberalPeaceInterdependence1996 introduce an other mechanism 
 
 
 
 
 
-o isolate
 
- Most research covers an dyad to isolate 
 
+
+
+In response to this critique, @oneal1999 tested the  this finding   
 
 
 **limitations/conditions/objections (200 words)**
@@ -180,15 +156,22 @@ The effect
 "Much of this research focuses on dyadic interdependence, or trade within discrete pairs of states"; however, recent studies suggest that "trade outside the dyad affects conflict just as much as, if not more than, trade within the dyad" due to the complexness and magnitude of multilateral trade (@kinneDoesThirdpartyTrade2014, p. 28). Therefore, several studies have extended the dyadic design, to incorporate the wider trade networks of these dyadic states. 
 
 **Structural similarity, maoz (120 words)**
-@maoz2006 extended the design by not only including the ties that the two states of the dyad have with each other, but also looking beyond these two states to analyse their structural affinitiy as well. The structural affinity shows how similar the relational network or relational traits that the dyadic states have towards other states outside of the dyad. This displays the indirect ties that the two countries have with each other, 
-Trade-related affinitiy
+@maoz2006 extended the dyadic design by not only including the direct relationships between the dyad states (direct affinity), but also looking beyond these two states to analyse the similarity of their relational network or relational traits to states outside the dyad, this is called structural affinity (p. 665). When combined,  trade-related affinity shows the direct and indirect ties that two countries have with each other regarding trade. @maoz006 
+
+
+Trade-related affinitiy does 
 ;however, similar trading patterns between two states can also reflect competition (@maozStructuralEquivalenceInternational2006, p. 668)
+However, they do not seem to cover the political positions of their third party ties. 
 
 **Third parties as pacifying (120 words)**
-Trade with states outside of the dyad, third parties, can have also have an pacifying role to a conflict within the dyad (@kinneDoesThirdpartyTrade2014). 
+Trade with states outside of the dyad, third parties, can also have an pacifying role within the dyad (@kinneDoesThirdpartyTrade2014). 
 
 Kinne (2014)
 @kinne2014 wants  o look ootside 
+
+
+If these relationships aren't their, the threats are costless 
+
 
 
 Potential initiators within a dyad are "not deterred by the prospect of lost third-party trade" but they are deterred "costly signals fro economically invested third parties"
@@ -201,10 +184,10 @@ Third party states
 
 
 
-Third party as enablers
-
 **Third parties as enablers (120 words)**
-However, third parties do not always have a pacifying effect but can also have an aggravating effect within the dyad @petersonThirdpartyTradePolitical2011, p. 185
+However, third parties do not always have a pacifying effect but can also have an aggravating effect within the dyad, which @petersonThirdpartyTradePolitical2011  ascribe to a mechanism of relative capabillities (p. 185). 
+As dsicussed, it is presumed that international trade increases welfare. Therefore, when dyad states trade with third parties, it can shift the balance of power between a pair of states, making one state relatively more capable(@petersonThirdpartyTradePolitical2011). These changes in the balance of power can create the incentive for the other state to preemptively attack or 
+
 
 **Research Gap (200 words)**
 Literature has largely focussed on the trade between two countries, 
