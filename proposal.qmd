@@ -72,15 +72,16 @@ There has been
 **Chapter introducton - 50 words**
 Before the influence of principal trading partners on conflict within a pair of states can be analysed, the literature on commercial peace must first be reviewed to explore its core mechanism and the dyadic framework in which it occurs. After that, further studies that build on this design but extended it to states outside of the dyad can be discussed. These extended design allow us to see a research gap and help us construct a supporting theoretical framework from wich we can formulate our hypotheses.
 
-**Polacheck +origin 175 words**
-The core mechanism behind the commercial peace, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutual dependence (@polachekConflictTrade1980, pp. 55-56). This commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations (source). Within this framework it is presumed that, due to our global economy and limited resources, states are incentivised to specialise in industries in which they have a comparative advantage and engage in international trade to increase their welfare (@polachekConflictTrade1980, p. 57?) (source for limited resources and global economy?) However, countries only realise this gained welfare from international trade when that trade actually happens, when countries stop or decrease trading, such as when a conflict occurs, they miss out on this potential welfare. These gains that were previously potential but now forgone because an alternative action has been chosen are called opportunity cost (source). @polachekConflictTrade1980 These implicit costs helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise utility, which is welfare. (@polachekConflictTrade1980, p. 60). ( results Polachek: data, period, % and he used event data instead of MID!!!)
- 
- Therefore, the forgone welfare that would not be realised due to the subsequent stop of trading when a conflict occurs increases the opportunity cost of conflict, "thereby increasing the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56).
- 
+The commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations; it shows how trade can reduce conflict because it alters the cost/benefit calculus of states (@peterson2011, p.186). The core mechanism behind this concept, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutal dependence (@polachekConflictTrade1980, pp. 55-56). 
+This dependence occurs because, it is assumed that states are incentivised to specialise in industries in which they have a comparative advantage and engage in international trade to increase their welfare, due to a difference in technology and resource endowments (@polachekConflictTrade1980, p. 57, 60). However, it is also assumed that conflict worsens the terms of trade because due to embargoes, tarrifs and other trade meausures (@polachek, p. 60). This means that states would partially miss out on these potential gains when a conflict occurs, making these forgone gains "the implicit price of being hostile" i.e. the opportunity costs(@polachekConflictTrade1980 , p. 60) (@Kinne, p.29) This helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise their utility, welfare; because these costs increase "the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56, 60)
+ Polachek (1980) tested this mechanism by analsying event data between 1958 and 1967 for thirty countries and found that, when trade doubles, hostility decreased by about 20% (@polachek, p. 56).
+
  **Oneal et al. + dyadic design -175 words**
-Polachek's (1980) and a large amount of other studies that tested this negative relationship between international trade and conflict utilised some form of dyadic design. This research design follows from the core mechanism because that describes a dynamic exclusively between two states. This design allows to better isolate the effect that trade flows and conflict.   In this design pairs of states (dyads) are the unit of analysis, with the unit of the observation being a dyad-year; this means that the trade, conflict and possible control variables are being observed per dyad and per year, such as the dyad-year US-Mexico, 2013. 
+Most studies that tested this tested negative relationship between international trade and conflict utilised some form of dyadic design, including Polachek's (1980) (@Kinne2014, p. 28) This research design follows from the core mechanism because it describes a trade-conflict dynamic between two states exclusively, which is why this design isolates these two states. In this design pairs of states (dyads) are the unit of analysis, with the unit of the observation being a dyad-year; this means that the trade, conflict and possible control variables are being observed per dyad and per year, such as the dyad-year US-Mexico, 2013. 
 
 
+
+Politically relevant dyads, that are, either neighbours or include a major power. 
 
 
 
@@ -126,78 +127,52 @@ So, international liberal
 
 
 
-To 
-However, it is presummed that trade between stops or decreases between the two states within the dyad and this only looks to the states in the 
+
 
 o isolate
 
  Most research covers an dyad to isolate 
 
-Because trade increases the cost of a conflict, trading partner
-
-
-
-Signal,
-
-[mutual dependence required (i.e. symmetry) otherwise the price for one country could actually be lower]
-
-
 
 
 **limitations/conditions/objections (200 words)**
 
+The commercial peace 
+ 
+ Commercial peace without its limitations
+ 
+ , not all researchers agree, contemporary research divided over the consequences (@onealLiberalPeaceInterdependence1996. p.13)
 
-However, interdependence does not always seem te pacifying, especially with assymetrical dependence are suspicion, exploitation or even conflict sometimes observed (@onealLiberalPeaceInterdependence1996, p. 13), (@hofman 1965).
-
-Contemporary research  is divided over the consequences (@onealLiberalPeaceInterdependence1996. p.13)
-
-
-
-
-
+ For example,  interdependence not always work pacifying, especially when the dependence is assymetrical, suspicion, exploitation or even conflict are sometimes observed (@onealLiberalPeaceInterdependence1996, p. 13), (@hofman 1965). This shows that their must be symmetrical dependence, because otherwise, the much higher cost of conflict can be used as leverage by the other country.  
 
 
 
 
 
-
-
-Trade increases the wellfare, thereby increasiong the opportunity cost of a conflict. 
 This closed off economic system helps us better understand the opportunity costs of going to war
-
-
-
 
 
 However, not all international trade bear the same cost, it can depend per good or.
 
-
-
-
-
-Assymetrical interdependence, where one state is significantly more dependent on one state than vice versa, 
-Assymetry?
 closed (no countries outside of the dyad)
-
-
-
-Militarised
-Sample,
-
-critics (with opposite or no effects)
-
-
 
 However, interdependence does not seem to always also incentivise 
 
-Assymetry
 The traded goods
-Trade concentration is not the same as  dependece.
+Furthermore, the a state can 
+
+ concentration is not the same as  dependece.
 
 
-Limitations of the dyadic design
+Limitations of the dyadic design, critics (no or opposite effect)
+
+
+
+e
 
 Conflict is assumed to affect trade. 
+
+The effect
 
 ## The Costs of War Beyond The Dyadic Framework
 **Limits of the dyadic design (50 words)**
