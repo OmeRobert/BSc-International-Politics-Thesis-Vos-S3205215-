@@ -70,14 +70,14 @@ There has been
 ## The Opportunity Cost of War Within a Dyadic Framework
 
 **Chapter introducton - 50 words**
-Before the influence of principal trading partners on conflict within a pair of states can be analysed, the literature on commercial peace must first be reviewed to explore its core mechanism and the dyadic framework in which it occurs. After that, further studies that build on this design but extended it to states outside of the dyad can be discussed. These extended design allow us to see a research gap and help us construct a supporting theoretical framework from wich we can formulate our hypotheses.
+Before the influence of the political positions of principal trading partners on conflict within a pair of states can be analysed, the literature on commercial peace must first be reviewed to explore its core mechanism and the dyadic framework in which it occurs. After that, further studies that build on this design but extended it to states outside of the dyad can be discussed. These extended design allow us to see a research gap and help us construct a supporting theoretical framework from wich we can formulate our hypotheses.
 
 The commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations; it shows how trade can reduce conflict because it alters the cost/benefit calculus of states (@petersonThirdpartyTradePolitical2011, p.186). The core mechanism behind this concept, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutal dependence (@polachekConflictTrade1980, pp. 55-56). 
 This dependence occurs because, it is assumed that states are incentivised to specialise in industries in which they have a comparative advantage and engage in international trade to increase their welfare, due to a difference in technology and resource endowments (@polachekConflictTrade1980, p. 57, 60). However, it is also assumed that conflict worsens the terms of trade because due to embargoes, tarrifs and other trade meausures (@polachekConflictTrade1980, p. 60). This means that states would partially miss out on these potential gains when a conflict occurs, making these forgone gains "the implicit price of being hostile" i.e. the opportunity costs(@polachekConflictTrade1980 , p. 60) (@kinneDoesThirdpartyTrade2014, p.29) This helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise their utility, welfare; because these costs increase "the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56, 60)
  Polachek (1980) tested this mechanism by analsying event data between 1958 and 1967 for thirty countries and found that, when trade doubles, hostility decreased by about 20% (@polachekConflictTrade1980, p. 56).
 
  **Oneal et al. + dyadic design -175 words**
-Most studies that tested this tested negative relationship between international trade and conflict utilised some form of dyadic design, including Polachek's (1980) (@kinneDoesThirdpartyTrade2014, p. 28) This research design follows from the core mechanism because that describes a trade-conflict dynamic between two states exclusively, which is why this design isolates these two states. Therefore, are pairs of states (dyads) the unit of analysis in this design, and are the units of the observation being a dyad-year; this means that the trade, conflict and possible control variables are being observed per dyad and per year, such as the dyad-year US-Mexico, 2013. 
+Most studies that tested this tested negative relationship between international trade and conflict utilised some form of dyadic design, including Polachek's (1980) (@kinneDoesThirdpartyTrade2014, p. 28) This research design follows from the core mechanism because that describes a trade-conflict dynamic between two states exclusively, which is why this design isolates two states. Therefore, are pairs of states (dyads) the unit of analysis in this design, and are the units of the observation being a dyad-year; this means that the trade, conflict and possible control variables are being observed per dyad and per year, such as the dyad-year US-Mexico, 2013. 
 
 @onealLiberalPeaceInterdependence1996 introduced another pacifying mechanism of international trade, that its transnational ties, reinforces international cooperation and democratisation,the other parts of the Kantian Tripod, thereby encouraging accomodation instead of conflict.(@onealLiberalPeaceInterdependence1996, p. 12)  (Kant, 1776)
 
@@ -204,24 +204,30 @@ Could
 
 ## theory section
 **Conceptualisation (200 words)**
-Principal trading partner 
+ However, before we can answer this question, there are concepts that need to be defined, such as Principal Trading Partner (PTP). This refers to the one trading partner of a country with whom they trade the most, which got the biggest share of the country's total trade. When applied to our dyadic design, it results in each of our dyad states having a state assigned to them respectively. This approach differs from @peterson's (2011) that analysed the influence of third party trade in general, this study tries isolate the main trading partner(s) of the dyad to analyse their effect. 
+ 
+Despite the fact that our design only includes the state with whom they trade the most, this does not guarantee that these PTPs actually have enough influence to the dyad state. Therefore, it is assumed that the trade with their respective PTP is concentraded and holds economic significance.
 
-Each state has country on whom they depend the most
+The political distance we measure between those principal political partners is how much their foreign policy preferences diverge. 
 
-
-However, 
-
-
-The political distance is conceptualised as the agreement between foreign policy preferences 
+ conceptualised as the agreement between foreign policy preferences 
 
 
+However, there are 
+When 
 
-Throguh 
+However, there are some cases
+ When both states of the dyadic pair share the same principal trading partner, then there is political distance between their PTPs (X1 = 0). Because a shared PTP has stakes in both relationships, their mechanism is differnt (H2).
+ Furthermore, it could also occur that one or both of the dyad countries have the other state within the dyad as principal trading partner. When this occurs, there are no third party mechanims at play, and can be understood through the commercial peace. 
+ 
+This study will use Militarised interstate dispute (MIDs) 
+to define conflict, these MIDs
+The 
+These are; "united historical cases of conflict in which the threat, display or use of military force short of war by one member state is explicitly directed towards the government, official representatives, official forces, property, or territory of another state. Disputes are composed of incidents that range in intensity from threats to use force to actual combat short of war” (Jones et al. )
 
-To understand conflict, we will use Militarised interstate dispute (MID) 
-“Militarized interstate disputes are united historical cases of conflict in which the threat, display or use of military force short of war by one member state is explicitly directed towards the government, official representatives, official forces, property, or territory of another state. Disputes are composed of incidents that range in intensity from threats to use force to actual combat short of war” (Jones et al. )
 
-The outcome and dependent variable is MID
+Because the mechanism explains how third parties can encourage or restrain a conflict, both of which happen before a potential full-scale conflict. 
+
 
 **Mechanisms (450 words)**
 Start with IV/X
@@ -247,6 +253,9 @@ Research design reference
 
 Bremer (1992) or Moaz & Russett (1993)or Oneal et al (1996) for the dyad-year.
 
+
+
+Refer to economic significance/concentration for 15% threshold.
 
 **Unit of Analysis and data collection (250 words)**
 
@@ -412,17 +421,6 @@ I thought of a logistic regresssion because the DV is binary (either 0 = no disp
 
 I will probably have some questions next week during the office hours regarding the data analysis side since I took my statistics courses a couple years ago! 
 
-### Thesis Outline
-*please give feedback if you would suggest adding or deleting a section, or would change the word count:
-
-Introducton (600 words)
-Literature review: (1600 words)
-Theory and hypotheses (1000 words)
-Research Design (1400 words)
-Results (1200 words)
-Discussion (1000 words)
-Conclusion: (500 words)
-sss
 
 
 ## References
