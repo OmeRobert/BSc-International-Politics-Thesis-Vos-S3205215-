@@ -234,41 +234,60 @@ Because the mechanism explains how third parties can encourage or restrain a con
 
 
 **Mechanisms (450 words)**
-States are considered as an unitary rational actor that tries to maximise their utility, social welfare (source). However, besides the well-researched opportuntiy cost of a dispute due to  forgone trade gains between the dyad states, the potential reaction of their principal trading partners also alters this welfare-maximising calculus (Kinne en Polachek). 
+Building upon these concepts, a mechanism concerning particular dyads can be described; it only shows how decision-making changes on the dyadic level and does not, therefore,  operate on the systematic level. This mechanism starts with the assumption that all states are an unitary rational actor that tries to maximise their utility, social welfare (Polachek, 60). Because, besides the well-researched opportuntiy cost of a dispute due to the forgone trade between the dyad states (Kinne en Polachek), the potential reaction of their principal trading partners also alters this welfare-maximising calculus. 
 
-If the states within the dyad have a significant and assymetrical dependence on their PTP, then this dependence creates leverage for the PTP, because asymmetrical trade can be used to assert influence (@oneal et al, p. 13).
+First, if the states within the dyad have a significant and asymetrical dependence on their PTP, then this dependence creates leverage for the PTP, because asymmetrical trade can be used to assert influence (@oneal et al, p. 13). @Peterson2011 describes how countries are only vulnerable to these trade relationships, however, when including these PTPs into our mechanism allows us to see? that this vulnerability of one state affets both states within the dyad, even if they do not have a trade vulnerablity. 
 
 
-Step II: This leverage can be used by their PTP, giving them a better ability to allign the dyadic state towards their preferences. These interests 
+Second, When this significant dependence has resulted in a potential leverage for their PTP, it makes the dyad state to take their PTP's preferences into consideration, because their reaction 
+
+Considering their reaction can influence the 
+
+
+  giving them a better ability to allign the dyadic state towards their preferences. These interests 
 
 Anticipating on the bigger state using that leverage.
 
-
-Step IIIa when PTPs distance is bigger, than the opportunity cost decreaes because , making a dispute more likely. No restraint
-
-Step IIIb: When both states within the dyad share the same PTP, then they can restrain their states to withhold from a dispute.
+Third, when the political distance
 
 
+Step IIIa when PTPs distance is bigger, than the opportunity cost decreaes because , making a dispute more likely. No restraint outcome 
+
+
+However, there is also 
+Step IIIb: When both states within the dyad share the same PTP, then they can restrain their states to withhold from a dispute. outcomes
+
+However, both these outcomes do not guarantee the outcome,  peaceful  
 
 Shared PTPs
 
 
 Implications + other expectatioon
+Considering this mechanism, both these outcomes do not guarantee that at the preferences of the PTP are followed, 
+they only alter the cost-benefit analysis of the dyad states, 
 
-echanism (how IV/X affects Y/DV)
-The Actor, states, are rational trying to maximise utility. This rise in opportunity cost changes the calculus, but it does not offer a guarantee. 
+
+ implicates that the pressumed effect of the restraining or eoncouragement by the PTP increases with the dependence; so, when a dyad state is less dependent on their PTP, the preference of the PTP plays a smaller role in the decision-making of a dispute. 
+ However, when this is not true,  can also be used to formulate a opposed, that dyads are most of the time indifferent to the preferences of their PTP, and mostly follow their own preferences.  Our outcome only covers the onset of a dispute, not the continuation or escaltion. 
+
+
+
+The policy preference of the 
+Indifferent to other states,
 
 
 **Scope conditions (150 words)**
 Scope conditions for when this mechanism occurs (assumptions that are needed for the arugment, not assumptions for my research in general)
 
+however, the described mechanism does not apply to all pairs of states; there are a few scope condition that determine wether the mechanism actually operates. One of those conditions is that the trade with a PTP needs to be concentrad and a significant part of the economy (GDP). Without this condition, the leverage of the PTP would not be impactful enough to influence decison-making on the dyad state.
 
-Opportunity to fight
+Another condition is that the pair of states must have the opportunity to actually have end up in a conflict, for some states, such as between Costa Rica and Thailand, it does not seem plausible for a conflict to occur because of trade relations (@maoz, p. 675). Therefore, we assume politically relevant dyads: with states that are continuous or include a major power. Furthermore, the mechanism 
 
-Costa Rica and Thailand (@maoz, 675)
+Lastly, the mechanism 
 
 
-Trade needs to be concentrad and a significant part of GDP to have an meaningful leverage.
+
+
 
 **hypotheses (150 words)**
 hypotheses (building upon previous points)
