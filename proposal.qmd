@@ -35,6 +35,8 @@ Ricardo (1817) for comparative advantage???
 
 Political Divergence among major powers (Mearsheimer)
 
+great powers drifting apart as motivation
+
 Can trade pacify
 
 
@@ -204,21 +206,23 @@ Could
 
 ## theory section
 **Conceptualisation (200 words)**
- However, before we can answer this question, there are concepts that need to be defined, such as Principal Trading Partner (PTP). This refers to the one trading partner of a country with whom they trade the most, which got the biggest share of the country's total trade. When applied to our dyadic design, it results in each of our dyad states having a state assigned to them respectively. This approach differs from @peterson's (2011) that analysed the influence of third party trade in general, this study tries isolate the main trading partner(s) of the dyad to analyse their effect. 
+ Before we can answer the research question, there are concepts that need to be defined, such as Principal Trading Partner (PTP). This refers to the one non-dyad trading partner of a country with whom they trade the most, it is the country outside of the dyad who has the biggest share of the country's total trade. So, when applied to our dyadic design, it results in each of our dyad states having a state assigned to them respectively. This approach differs from @peterson's (2011) that analysed the influence of third party trade in general, this study tries isolate the main trading partner(s) of the dyad to analyse their effect. 
+
+ outside of the dyad. 
  
+ ionships, their mechanism is differnt (H2).
+So, when it occurs that one or both of the dyad countries have the other state in the dyad as their main trading partner, the second largest trading partner will be used. This is done because, otherwise, we are not measuring the influence of third parties, but merely, a more traditional commercial peace in  influence of the political distance between the dyadic states,   otherwise,
+
+
 Despite the fact that our design only includes the state with whom they trade the most, this does not guarantee that these PTPs actually have enough influence to the dyad state. Therefore, it is assumed that the trade with their respective PTP is concentraded and holds economic significance.
 
-The political distance we measure between those principal political partners is how much their foreign policy preferences diverge. 
-
- conceptualised as the agreement between foreign policy preferences 
+The political distance we measure between those principal trading partners is how much their foreign policy preferences diverge, which will be determined by their voting behaviour on foreign policy, specifically in the UN. 
 
 
-However, there are 
-When 
 
-However, there are some cases
- When both states of the dyadic pair share the same principal trading partner, then there is political distance between their PTPs (X1 = 0). Because a shared PTP has stakes in both relationships, their mechanism is differnt (H2).
- Furthermore, it could also occur that one or both of the dyad countries have the other state within the dyad as principal trading partner. When this occurs, there are no third party mechanims at play, and can be understood through the commercial peace. 
+However, considering this design, there are some special cases that could occur that need to be discussed. Firstly, when both states of the dyadic pair share the same principal trading partner, then there is political distance between their PTPs (X1 = 0). Because a shared PTP has stakes in both relat
+
+the dyad as principal trading partner. When this occurs, there are no third party mechanims at play, and can be understood through the commercial peace. 
  
 This study will use Militarised interstate dispute (MIDs) 
 to define conflict, these MIDs
@@ -230,7 +234,26 @@ Because the mechanism explains how third parties can encourage or restrain a con
 
 
 **Mechanisms (450 words)**
-Start with IV/X
+States are considered as an unitary rational actor that tries to maximise their utility, social welfare (source). However, besides the well-researched opportuntiy cost of a dispute due to  forgone trade gains between the dyad states, the potential reaction of their principal trading partners also alters this welfare-maximising calculus (Kinne en Polachek). 
+
+If the states within the dyad have a significant and assymetrical dependence on their PTP, then this dependence creates leverage for the PTP, because asymmetrical trade can be used to assert influence (@oneal et al, p. 13).
+
+
+Step II: This leverage can be used by their PTP, giving them a better ability to allign the dyadic state towards their preferences. These interests 
+
+Anticipating on the bigger state using that leverage.
+
+
+Step IIIa when PTPs distance is bigger, than the opportunity cost decreaes because , making a dispute more likely. No restraint
+
+Step IIIb: When both states within the dyad share the same PTP, then they can restrain their states to withhold from a dispute.
+
+
+
+Shared PTPs
+
+
+Implications + other expectatioon
 
 echanism (how IV/X affects Y/DV)
 The Actor, states, are rational trying to maximise utility. This rise in opportunity cost changes the calculus, but it does not offer a guarantee. 
@@ -239,6 +262,14 @@ The Actor, states, are rational trying to maximise utility. This rise in opportu
 **Scope conditions (150 words)**
 Scope conditions for when this mechanism occurs (assumptions that are needed for the arugment, not assumptions for my research in general)
 
+
+Opportunity to fight
+
+Costa Rica and Thailand (@maoz, 675)
+
+
+Trade needs to be concentrad and a significant part of GDP to have an meaningful leverage.
+
 **hypotheses (150 words)**
 hypotheses (building upon previous points)
 
@@ -246,10 +277,44 @@ hypotheses (building upon previous points)
 
 
 
-## Research Design (1500 words)
+## Research Design and Methods (1500 words)
 
-**Justifying Design (150 words)**
-Research design reference
+**Research Design (150 words)**
+
+This study will perform a large-N analysis because our research question describes a potential pattern accross multiple years and cases (dyads), making this quantitative design a good match with our question. 
+   Or unit of analysis are the dyads, a pair between two UN-recognised countries.
+ unit of analysis is the dyad
+
+ dyad-year as the unit of observation 
+
+Our observations are recorded per dyad-year, this is our unit of observation because our variables 
+
+This study only the potential consquences to pairs of states, our claim does not go beyond them, making the dyad our unit of analysis.
+
+Logistic regression
+
+
+
+
+
+Following @onealLiberalPeaceInterdependence1996 and , we will use dyad-year logit 
+
+Dyad
+
+ To answer our research question, 
+This quantitative design will be used because it allows to 
+
+Logit or logg-odds 
+
+dyad-year logit study
+
+Instead of directed-dyads of other researc
+
+Directed-dyads (Kinne, Peterson and Polachek?)
+Non-directed dyads (Oneal)
+Unit of Analysis:
+Data collection
+Population, sample, 
 
 Bremer (1992) or Moaz & Russett (1993)or Oneal et al (1996) for the dyad-year.
 
@@ -257,26 +322,96 @@ Bremer (1992) or Moaz & Russett (1993)or Oneal et al (1996) for the dyad-year.
 
 Refer to economic significance/concentration for 15% threshold.
 
-**Unit of Analysis and data collection (250 words)**
+**data collection (250 words)**
+
+
+Population
+Period
+Data
 
 **DV/Y (150 words?)**
+Operationalisation
 
-**Independent variables/X (400 words)**
+This section will 
 
+Coding
+Binary dummy variable, where (Y = 1) when a conflict occurs and Y = 0 when a conflict doesn't occur. 
+
+ However, 
+
+ Some conflicts continue over into the following years, resulting in our dummy variable returning y=1 for multiple years. However, these are not new occurances of a conflict, but a continuation of the same conflict, to prevent these conflicts counting as multiple conflicts, we build upon the research of Peterson (2011) and drop the dyad-years in which the conflict occurs after its first occurance.  
+
+ 
+
+**Independent variables/X (350 words)**
+Operationalisation (how it is measured)
 
 Voeten
 
 Year-country dyad:
 
 That, for each country pair, there is an agreement score between the two countries. 
-**Control variabels (300 words)**
+
+Assigning a Principal Trading Partner 
+
+Political distance between PTPs
+
+
+Dummy variabels that returns if 1 if both of the dyad have the same PTP (also put in the results how much that occurs)
+
+Dependence on GDP or total trade? because the problem is that a trading partner can also be very important when it exports a little of value (but maybe very strategic value).
+
+Logistic regression
+
+Voting in the UN only covers foreign policy. 
+**Control variabels (200 words)**
+The political distance between the dyadic states themselves, because when they have very different preferences, they tend to fight more, so without this control, their PTPs can just reflect how far apart the dyadic states are themselvs
+
+Commercial peace controls:
+Bilateral trade dependence (classic coercial peace)
+
+a time 
+
+contiguinity and proximity major influence on potential conflict and trade (Oneal, p. 13)
+
+operationalisatie geen perfecte oplossing, 
+
+eerst alle dyads en daarna zeggen als we het toepassen op enkel politiek relevante dyads.
+
+hoe robuust zijn de beslisingen die ik neem, als dit mij resultaat/bevindingen verandert dan verteld dat heel veel wat er echt aan de hand is. dus meer een vraag een 
+
+Er is geen bestaande literatuur
+
+Een control
+
+
+Als controlvariabele de kleine handelsvbalans
+
+Maar eerst omdat andere studies dat niet doen, dat ook niet behandelen maar dan als robuustness chesk later total trade volume/GDP als controlevariabele
+
+150 miles
+contiguity
+
+
+Cubic splines kan het heel veel verschillende vorm aannemen, dus geen rechte lijn. Cubed (x3) is tot de macht van drie, een hele flexible vorm van die lijn.
+
+De cubic splines worden toegepast op vredesjaren, maar het wordt een controlevariabele dus hoeft ook geen grote interpretatie te hebben. Oorlog hangt af hoeveel jaar vrede hebt gehad, 
+
+Het logaritme van de vredejaren nemen dan heb je een niet-lineaire samen hangen, cubed splins dan heel toeneemt en daarna afneemt.
+
+
+bij een regressie probeer je een rechte lijn te schatten die de punten verklaart.
+
 
 **Estimation**
+Explain why using logistic regrssion
+
+The model returns the log-odds 
+
+**Assumptions and Robustness checks**
 Assumptions
 
 Checklist:
-- Large N (and of course justification, refer to RQ and to previous research)
-- 
 
 https://thesis-edit.com/checklist-for-writing-each-chapter-of-a-thesis/
 
