@@ -65,21 +65,17 @@ https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_wri
 To show its position within academic literature. 
 
 ## Literature Review and Theory (2300 words)
-* Position in Academic Literature
-* Research Gap (building upon litreview)
 
-There has been
 ## The Opportunity Cost of War Within a Dyadic Framework
 
 **Chapter introducton - 50 words**
-Before the influence of the political positions of principal trading partners on conflict within a pair of states can be analysed, the literature on commercial peace must first be reviewed to explore its core mechanism and the dyadic framework in which it occurs. After that, further studies that build on this design but extended it to states outside of the dyad can be discussed. These extended design allow us to see a research gap and help us construct a supporting theoretical framework from wich we can formulate our hypotheses.
+Since the relationship between trade and conflict are central to the subject of this thesis, the commercial peace will be used as a starting point for this literature review. This concept does not only offer an insight in the core mechanism that shows how trade might produce peace, but also in the dyadic framework that much of these conflict-trade studies share (@kinneDoesThirdpartyTrade2014, p. 28). After which, further studies will be discussed that build upon this design but extended it to states outside of the dyad. These extended designs allow us to identify a research gap and helps us construct both a theoretical framework and mechanism from wich we can formulate our hypotheses.
 
-The commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations; it shows how trade can reduce conflict because it alters the cost/benefit calculus of states (@petersonThirdpartyTradePolitical2011, p.186). The core mechanism behind this concept, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutal dependence (@polachekConflictTrade1980, pp. 55-56). 
-This dependence occurs because, it is assumed that states are incentivised to specialise in industries in which they have a comparative advantage and engage in international trade to increase their welfare, due to a difference in technology and resource endowments (@polachekConflictTrade1980, p. 57, 60). However, it is also assumed that conflict worsens the terms of trade because due to embargoes, tarrifs and other trade meausures (@polachekConflictTrade1980, p. 60). This means that states would partially miss out on these potential gains when a conflict occurs, making these forgone gains "the implicit price of being hostile" i.e. the opportunity costs(@polachekConflictTrade1980 , p. 60) (@kinneDoesThirdpartyTrade2014, p.29) This helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise their utility, welfare; because these costs increase "the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56, 60)
+The commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations; it shows how trade can reduce conflict because it alters the cost-benefit calculus of states (@petersonThirdpartyTradePolitical2011, p.186). The core mechanism behind this concept, is build upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to a increased mutal dependence (@polachekConflictTrade1980, pp. 55-56). 
+This dependence occurs because of three assumptions. First, it is assumed that states are incentivised to specialise in industries in which they have a comparative advantage because of a difference in technology and resource endowments, with the goal of engaging in international trade to increase their welfare (@polachekConflictTrade1980, p. 57, 60). Second, it is also assumed that conflict worsens the terms of trade due to embargoes, tarrifs and other trade measures (@polachekConflictTrade1980, p. 60). This means that states would partially miss out on these potential gains when a conflict occurs, making these forgone gains "the implicit price of being hostile" i.e. the opportunity costs(@polachekConflictTrade1980 , p. 60) (@kinneDoesThirdpartyTrade2014, p.29). This helps us understand decision-making on the state level when we consider the state as a rational actor that tries to maximise their utility, welfare; because these costs increase "the incentives toward cooperation, and hence toward peace" (@polachekConflictTrade1980, pp. 55-56, 60)
  Polachek (1980) tested this mechanism by analsying event data between 1958 and 1967 for thirty countries and found that, when trade doubles, hostility decreased by about 20% (@polachekConflictTrade1980, p. 56).
 
- **Oneal et al. + dyadic design -175 words**
-Most studies that tested this tested negative relationship between international trade and conflict utilised some form of dyadic design, including Polachek's (1980) (@kinneDoesThirdpartyTrade2014, p. 28) This research design follows from the core mechanism because that describes a trade-conflict dynamic between two states exclusively, which is why this design isolates two states. Therefore, are pairs of states (dyads) the unit of analysis in this design, and are the units of the observation being a dyad-year; this means that the trade, conflict and possible control variables are being observed per dyad and per year, such as the dyad-year US-Mexico, 2013. 
+Polachek's (1980) and most other studies that tested the negative relationship between international trade and conflict utilised some form of dyadic design (@kinneDoesThirdpartyTrade2014, p. 28). This research design follows from the core mechanism because that describes a trade-conflict dynamic between two states exclusively; it does not encorporate decision-making of other states. This design isolates two states by taking pairs of states (dyads) as its unit of analysis. Consequently, all variables are being observed not only per year, but also per dyad, making the unit of the observation a dyad-year, such as the dyad-year US-Mexico, 2013. 
 
 @onealLiberalPeaceInterdependence1996 introduced another pacifying mechanism of international trade, that its transnational ties, reinforces international cooperation and democratisation,the other parts of the Kantian Tripod, thereby encouraging accomodation instead of conflict.(@onealLiberalPeaceInterdependence1996, p. 12)  (Kant, 1776)
 
@@ -155,10 +151,12 @@ The effect
 ## The Costs of War Beyond The Dyadic Framework
 **Limits of the dyadic design (50 words)**
 "II.1 Limits of the dya
-"Much of this research focuses on dyadic interdependence, or trade within discrete pairs of states"; however, recent studies suggest that "trade outside the dyad affects conflict just as much as, if not more than, trade within the dyad" due to the complexness and magnitude of multilateral trade (@kinneDoesThirdpartyTrade2014, p. 28). Therefore, several studies have extended the dyadic design, to incorporate the wider trade networks of these dyadic states. 
+"Much of this research focuses on dyadic interdependence, or trade within discrete pairs of states"; however, recent studies suggest that "trade outside the dyad affects conflict just as much as, if not more than, trade within the dyad" due to the complexness and magnitude of multilateral trade (@kinneDoesThirdpartyTrade2014, p. 28). Therefore, several studies have extended the dyadic design, to incorporate these wider trade networks of these dyadic states. 
 
 **Structural similarity, maoz (120 words)**
-@maoz2006 extended the dyadic design by not only including the direct relationships between the dyad states (direct affinity), but also looking beyond these two states to analyse the similarity of their relational network or relational traits to states outside the dyad, this is called structural affinity (p. 665). When combined,  trade-related affinity shows the direct and indirect ties that two countries have with each other regarding trade. @maoz006 
+@maoz2006 extended the dyadic design by not only including the direct relationships between the dyad states (direct affinity), but they have also looked beyond these two states and analysed the similarity of their relational network or relational traits to states outside the dyad, which they call structural affinity (p. 665). Thus structural affinity 
+
+When combined,  trade-related affinity shows the direct and indirect ties that two countries have with each other regarding trade. @maoz006 
 
 
 Trade-related affinitiy does 
@@ -206,19 +204,13 @@ Could
 
 ## theory section
 **Conceptualisation (200 words)**
- Before we can answer the research question, there are concepts that need to be defined, such as Principal Trading Partner (PTP). This refers to the one non-dyad trading partner of a country with whom they trade the most, it is the country outside of the dyad who has the biggest share of the country's total trade. So, when applied to our dyadic design, it results in each of our dyad states having a state assigned to them respectively. This approach differs from @peterson's (2011) that analysed the influence of third party trade in general, this study tries isolate the main trading partner(s) of the dyad to analyse their effect. 
-
- outside of the dyad. 
- 
- ionships, their mechanism is differnt (H2).
-So, when it occurs that one or both of the dyad countries have the other state in the dyad as their main trading partner, the second largest trading partner will be used. This is done because, otherwise, we are not measuring the influence of third parties, but merely, a more traditional commercial peace in  influence of the political distance between the dyadic states,   otherwise,
-
-
+ Before we can answer this research question, the concepts within it need to be defined, such as Principal Trading Partner (PTP). This concept refers to the one non-dyad trading partner of a country with whom they trade the most; it is the country outside of the dyad who has the biggest share of the country's total trade. So, when applied to our dyadic design, it results in each of our dyad states having assigned one PTP to them respectively, with either both of them sharing the same PTP or each having a different PTP. This makes our  design differ from @peterson's (2011), because that encorporated all third-party trade, while our mechanism tries to isolate the effect of their principal trading partners. 
+So, when it occurs that one or both of the dyad countries have the other state in the dyad as their main trading partner, the second largest trading partner will be used. This is done because, otherwise, we are not measuring the influence of biggest third-party trade partners, but merely, a more conventional commercial peace that encorporates political distance instead. 
 Despite the fact that our design only includes the state with whom they trade the most, this does not guarantee that these PTPs actually have enough influence to the dyad state. Therefore, it is assumed that the trade with their respective PTP is concentraded and holds economic significance.
 
 The political distance we measure between those principal trading partners is how much their foreign policy preferences diverge, which will be determined by their voting behaviour on foreign policy, specifically in the UN. 
 
-
+ ionships, their mechanism is differnt (H2).
 
 However, considering this design, there are some special cases that could occur that need to be discussed. Firstly, when both states of the dyadic pair share the same principal trading partner, then there is political distance between their PTPs (X1 = 0). Because a shared PTP has stakes in both relat
 
@@ -234,9 +226,9 @@ Because the mechanism explains how third parties can encourage or restrain a con
 
 
 **Mechanisms (450 words)**
-Building upon these concepts, a mechanism concerning particular dyads can be described; it only shows how decision-making changes on the dyadic level and does not, therefore,  operate on the systematic level. This mechanism starts with the assumption that all states are an unitary rational actor that tries to maximise their utility, social welfare (Polachek, 60). Because, besides the well-researched opportuntiy cost of a dispute due to the forgone trade between the dyad states (Kinne en Polachek), the potential reaction of their principal trading partners also alters this welfare-maximising calculus. 
+Building upon these concepts, a mechanism concerning particular dyads can be described; it only shows how decision-making changes on the dyadic level and does not, therefore,  operate on the systematic level. This mechanism starts with the assumption that all states are an unitary rational actor that tries to maximise their utility, social welfare (Polachek, 60). This is because, besides the well-researched opportuntiy cost of a dispute due to the forgone trade between the dyad states (Kinne en Polachek), the potential reaction of their principal trading partners also alters this welfare-maximising calculus. This influence of the PTP can be explained through three steps. 
 
-First, if the states within the dyad have a significant and asymetrical dependence on their PTP, then this dependence creates leverage for the PTP, because asymmetrical trade can be used to assert influence (@oneal et al, p. 13). @Peterson2011 describes how countries are only vulnerable to these trade relationships, however, when including these PTPs into our mechanism allows us to see? that this vulnerability of one state affets both states within the dyad, even if they do not have a trade vulnerablity. 
+First, if the states within the dyad have a significant and asymetrical dependence on their PTP, then this dependence creates leverage for the PTP, because asymmetrical trade can be used to assert influence (@oneal et al, p. 13). @Peterson2011 describes how countries are only vulnerable to these trade relationships, however, when including these PTPs into our mechanism allows us to see? that this vulnerability of one state affets both states within the dyad, even if they do not have a trade vulnerablity.
 
 
 Second, When this significant dependence has resulted in a potential leverage for their PTP, it makes the dyad state to take their PTP's preferences into consideration, because their reaction 
@@ -248,7 +240,7 @@ Considering their reaction can influence the
 
 Anticipating on the bigger state using that leverage.
 
-Third, when the political distance
+Third, because of this the political distance
 
 
 Step IIIa when PTPs distance is bigger, than the opportunity cost decreaes because , making a dispute more likely. No restraint outcome 
