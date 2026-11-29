@@ -210,52 +210,25 @@ Second, another hypothesis will be tested that included the potential restraint 
 H2: WHen two dyad states share a principal trading partner, the political distance between PTPs is 0 (X1 = 0), making it less likely that a conflict occurs between these dyad states.
 
 Crucally, it is expected that both the effects of H1 and H2 hold when being controlled for the political distance of the dyad states themselves.
+
 ## Research Design and Methods (1500 words)
+This study will perform a large-N analysis since our research question is about a potential pattern across multiple years and cases (dyads), making this quantitative design a good fit for our question.
 
-**Research Design (150 words)**
+This study's unit of analysis are dyads because the potential pattern of outcomes we examine, MIDs, does not go beyond these pairs. The selection of examined dyads is determined  by the state system of the Correlates of War Project (COW) (Source?).
 
-This study will perform a large-N analysis because our research question describes a potential pattern accross multiple years and cases (dyads), making this quantitative design a good match with our question. 
-   Or unit of analysis are the dyads, a pair between two UN-recognised countries.
- unit of analysis is the dyad
+Similar to @onealLiberalPeaceInterdependence1996, our dyads are also non-directed. This is because the political distance between PTPs in our hypotheses is non-directional. This is in contrast to @kinneDoesThirdpartyTrade2014 [p. 38] and @petersonThirdpartyTradePolitical2011 [p. 190] who used directed dyads because their hypotheses distinguished an initiator from a target. 
 
- dyad-year as the unit of observation 
+All our observations are recorded per dyad and per year, making dyad- years our unit of observation. This is because our variables, such as trade, can fluctuate over the years.
 
-Our observations are recorded per dyad-year, this is our unit of observation because our variables 
+Since our dependent variable, MIDs per dyad-year, is binary (0 = no MID occured, 1 = a MID occured), a logistic regression will be used.  
 
-This study only the potential consquences to pairs of states, our claim does not go beyond them, making the dyad our unit of analysis.
-
-Logistic regression
-
-
-
-
-
-Following @onealLiberalPeaceInterdependence1996 and , we will use dyad-year logit 
-
-Dyad
-
- To answer our research question, 
-This quantitative design will be used because it allows to 
-
-Logit or logg-odds 
-
-dyad-year logit study
-
-Instead of directed-dyads of other researc
-
-Directed-dyads (Kinne, Peterson and Polachek?)
-Non-directed dyads (Oneal)
-Unit of Analysis:
-Data collection
-Population, sample, 
-
-Bremer (1992) or Moaz & Russett (1993)or Oneal et al (1996) for the dyad-year.
-
-
-
-Refer to economic significance/concentration for 15% threshold.
+This quantitative design on dyad-years with logistic regression follows previous studies [@onealLiberalPeaceInterdependence1996 pp. 11, 14; @maozStructuralEquivalenceInternational2006 pp. 675, 768]. 
 
 **data collection (250 words)**
+
+https://correlatesofwar.org/data-sets/state-system-membership/
+
+
 
 
 Population
@@ -275,7 +248,7 @@ Binary dummy variable, where (Y = 1) when a conflict occurs and Y = 0 when a con
  Some conflicts continue over into the following years, resulting in our dummy variable returning y=1 for multiple years. However, these are not new occurances of a conflict, but a continuation of the same conflict, to prevent these conflicts counting as multiple conflicts, we build upon the research of Peterson (2011) and drop the dyad-years in which the conflict occurs after its first occurance.  
 
  
-
+Refer to economic significance/concentration for 15% threshold.
 **Independent variables/X (350 words)**
 Operationalisation (how it is measured)
 
