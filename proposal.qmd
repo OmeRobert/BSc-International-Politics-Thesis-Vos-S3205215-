@@ -143,12 +143,12 @@ Despite the fact that our design only includes the state with whom they trade th
 The political distance of two principal trading partners shows how much the foreign policy preferences of those PTPs diverge; our design will only look at the political distance between the PTPs and not between the dyad states themselves. THe political distance will be determined by their voting behaviour in the UN. 
 However, when both states of the dyadic pair share the same principal trading partner, then there is no political distance between their PTPs (X1 = 0), because they are the same actor. Since this PTP has significant stakes in both dyad states, it causes dyads with a shared PTP to have a different mechanism, which is being testes with a seperate hypothesis (H2).
  
-This study will define conflict as militarised interstate disputes (MIDs), because those are widely used in studies on international conflict [@onealLiberalPeaceInterdependence1996 p. 15]. MIDs are; "united historical cases of conflict in which the threat, display or use of military force short of war by one member state is explicitly directed towards the government, official representatives, official forces, property, or territory of another state. Disputes are composed of incidents that range in intensity from threats to use force to actual combat short of war” [Jones et al. ]. 
+This study will define conflict as militarised interstate disputes (MIDs), because those are widely used in studies on international conflict [@onealLiberalPeaceInterdependence1996 p. 15]. MIDs are; "united historical cases of conflict in which the threat, display or use of military force short of war by one member state is explicitly directed towards the government, official representatives, official forces, property, or territory of another state. Disputes are composed of incidents that range in intensity from threats to use force to actual combat short of war” [@jonesMILITARIZEDINTERSTATEDISPUTES1996, p. 163]. 
 
 **Mechanisms (450 words)**
 Building upon these concepts, a mechanism concerning particular dyads can be described; it only shows how decision-making changes on the dyadic level and does not, therefore,  operate on the systematic level. This mechanism starts with the assumption that all states are an unitary rational actor that tries to maximise their utility, social welfare (Polachek, 60). This is because, besides the well-researched opportuntiy cost of a dispute due to the forgone trade between the dyad states (Kinne en Polachek), the potential reaction of their principal trading partners also alters this welfare-maximising calculus. This influence of the PTP can be explained through three steps. 
 
-First, if the states within the dyad have a significant and asymetrical dependence on their PTP, then this dependence creates leverage for the PTP, because asymmetrical trade can be used to assert influence (@onealLiberalPeaceInterdependence1996, p. 13). @petersonThirdpartyTradePolitical2011 describes how countries are only vulnerable to these trade relationships, however, when including these PTPs into our mechanism allows us to see? that this vulnerability of one state affets both states within the dyad, even if they do not have a trade vulnerablity.
+First, if the states within the dyad have a significant and asymetrical dependence on their PTP, then this dependence creates leverage for the PTP, because asymmetrical trade can be used to assert influence [@onealLiberalPeaceInterdependence1996, p. 13]. @petersonThirdpartyTradePolitical2011 describes how countries are only vulnerable to these trade relationships, however, when including these PTPs into our mechanism allows us to see? that this vulnerability of one state affets both states within the dyad, even if they do not have a trade vulnerablity.
 
 
 Second, When this significant dependence has resulted in a potential leverage for their PTP, it makes the dyad state to take their PTP's preferences into consideration, because their reaction 
@@ -226,30 +226,32 @@ This quantitative design on dyad-years with logistic regression follows previous
 
 **data collection (250 words)**
 
-https://correlatesofwar.org/data-sets/state-system-membership/
+The population of our study consists of non-drected dyads. Applying our scope conditions, we sample only the politically relevant dyads from our population; this is because our mechanism does not operates between states that do not have an opporunity to fight. Therfore, our study only samples dyads with that are continguous (150 miles) or include at least one major power. The states and major powers used in these dyads being determined by the COW State System [source], and their proximity will be determined by the COWcontiguity dataset [source]. This study will mirror the contiguity threshold of @onealAssessingLiberalPeace1999 of 150 miles [p. 426], and uses @@kinneDoesThirdpartyTrade2014 400 miles threshold [p. 39] as a robustness check [p. 39]. Additionally, we will also use all dyads to perform another robustness check of our findings, which alligns with previous research [@onealAssessingLiberalPeace1999, p. ].
+
+Since the COW trade dataset [source] omits or underreports trade for a substantial amount of countries before 1970 [source], our period starts at 1970. Additionally, since the coverage of our COW ataset on MIDs does not further than 2014 [source], our period will end at 2014. Although this does not cover the recent surge in conflict that inpsired our research [source], it still covers various configurations of major powers: a part of the bipolar world order during the cold war, unipolar world after the 90s and the current increasingly multipolar world [source]
+
+For our control variables, 
 
 
+Our final numbers of dyad-years are 
+There are this many dispute onsets in our sample.
 
 
-Population
-Period
-Data
+However, some observations missed out.
+missing trade 
 
-**DV/Y (150 words?)**
-Operationalisation
+**Depedent Variable**
+The militarised interstate dispute dataset of COW [source] will be used to operationalise our previously defined MIDs. 
+This data will be transformed as a binary variable with the outcome MID-onset = 1 if at least one MID occurs given a dyad-year; otherwise, when no MID occurs, this variable will be coded as MID-onset = 0. Our dependent variable is being coded as a dummy because our mechanism only describes the role of third parties in a potential onset of a dispute; it does not account for the severity of a dispute. 
 
-This section will 
+ Additionally, since our mechanism also does not cover the duration of disputes, all dyad-years that have an dispute for mulitple years will be dropped after their first occurance. This robustness check mirrors that of @petersonThirdpartyTradePolitical2011 [p. 190].
+ 
+ **Independent Variables**
 
-Coding
-Binary dummy variable, where (Y = 1) when a conflict occurs and Y = 0 when a conflict doesn't occur. 
-
- However, 
-
- Some conflicts continue over into the following years, resulting in our dummy variable returning y=1 for multiple years. However, these are not new occurances of a conflict, but a continuation of the same conflict, to prevent these conflicts counting as multiple conflicts, we build upon the research of Peterson (2011) and drop the dyad-years in which the conflict occurs after its first occurance.  
 
  
 Refer to economic significance/concentration for 15% threshold.
-**Independent variables/X (350 words)**
+
 Operationalisation (how it is measured)
 
 Voeten
@@ -270,8 +272,13 @@ Dependence on GDP or total trade? because the problem is that a trading partner 
 Logistic regression
 
 Voting in the UN only covers foreign policy. 
+
 **Control variabels (200 words)**
-The political distance between the dyadic states themselves, because when they have very different preferences, they tend to fight more, so without this control, their PTPs can just reflect how far apart the dyadic states are themselvs
+
+Since our mechanism describes third party influence of the political distance between  dyadic states
+
+
+, because when they have very different preferences, they tend to fight more, so without this control, their PTPs can just reflect how far apart the dyadic states are themselvs
 
 Commercial peace controls:
 Bilateral trade dependence (classic coercial peace)
@@ -299,14 +306,10 @@ Maar eerst omdat andere studies dat niet doen, dat ook niet behandelen maar dan 
 contiguity
 
 
-Cubic splines kan het heel veel verschillende vorm aannemen, dus geen rechte lijn. Cubed (x3) is tot de macht van drie, een hele flexible vorm van die lijn.
-
-De cubic splines worden toegepast op vredesjaren, maar het wordt een controlevariabele dus hoeft ook geen grote interpretatie te hebben. Oorlog hangt af hoeveel jaar vrede hebt gehad, 
-
-Het logaritme van de vredejaren nemen dan heb je een niet-lineaire samen hangen, cubed splins dan heel toeneemt en daarna afneemt.
 
 
-bij een regressie probeer je een rechte lijn te schatten die de punten verklaart.
+
+The probability of dispute-onset also depends on when the dyad's last dispute was; with a more recent disputes increasing the probability of conflict occurance. To account for this, our model does not only include peace years, but also cubes and squares them [@petersonThirdpartyTradePolitical201, p. 190].
 
 
 **Estimation**
