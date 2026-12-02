@@ -51,6 +51,8 @@ An realist answer within the classical liberal paradigm (namely, the multipolar 
 
 A quantitative test whether liberalist IR and political economy thinkign on peace still holds
 
+Does the political distance between the principal trading partners of two states affect the probability of a militarised interstate dispute between these two states?
+
 
 To do-list:
 - Research Puzzle + evidence
@@ -74,7 +76,7 @@ This claim is supported by his liberal assumptions. First, states are, due to a 
 
 @polachekConflictTrade1980 and most other studies that tested this relationship between international trade and conflict utilised some form of dyadic design [@kinneDoesThirdpartyTrade2014, p. 28]. This research design follows from the core mechanism because that describes a trade-conflict dynamic between two states exclusively; it does not incorporate decision-making of other states. This design isolates two states by taking pairs of states (dyads) as its unit of analysis. Consequently, all variables are being observed per year and per dyad, making the unit of the observation a dyad-year, such as the dyad-year US-Mexico, 2013. 
 
-@onealLiberalPeaceInterdependence1996 introduced another mechanism of international trade, that its transnational ties, "reinforces constitutional constraints and liberal norms",  thereby encouraging accommodation instead of conflict (p. 12).
+@onealLiberalPeaceInterdependence1996 introduced another mechanism of international trade, showing that its transnational ties, "reinforces constitutional constraints and liberal norms", thereby encouraging accommodation instead of conflict (p. 12).
 
  @onealLiberalPeaceInterdependence1996 applied a dyadic design to militarised interstate disputes (MIDs) (p. 15), and represented the dependence through a trade-to-GDP ratio to accommodate for the fact that for some states, trade matters a lot more than for others (p. 14). @onealLiberalPeaceInterdependence1996 tested it with a logistic regression and found that trade between 1950–1985 had a considerable influence for peace (p. 11). Their design only included pairs that had an opportunity to engage in conflict, politically relevant dyads: these were either neighbours or included a major power [@onealLiberalPeaceInterdependence1996, p. 14]. 
 
@@ -82,7 +84,7 @@ However, research is divided on the relationship between trade dependencies and 
 
 @barbieriEconomicInterdependencePath1996a [p. 29] found that not just asymmetrical but all extensive or extreme interdependencies increased the likelihood of disputes. This opposing result was found in a study [@barbieriEconomicInterdependencePath1996a] that utilised trade concentration (dyadic trade divided by total trade) instead of trade-to-GDP (p. 36). @onealAssessingLiberalPeace1999 argued against trade-concentration because "a state's trade may be concentrated, but this is unlikely to restrain it from using force against its commercial partner if its dependence on trade is limited" (p. 425).
 
-Still, trade-to-GDP does not take the composition of trade into consideration [@onealLiberalPeaceInterdependence1996, p. 16]. While, according to @polachekConflictTrade1980, the pacifying effect on conflict depends on the type of goods traded, with conflict being most perceptive to goods that are strategic to the economy [p. 67].
+Still, trade-to-GDP does not take the composition of trade into consideration [@onealLiberalPeaceInterdependence1996, p. 16], even though, according to @polachekConflictTrade1980 [p. 67], the pacifying effect on conflict depends on the type of goods traded, with conflict being most perceptive to goods that are strategic to the economy.
 
 All reviewed studies analysed the relationship between trade and conflict in a closed of dyadic design; they did not look to states outside of the dyad. Several subsequent studies, however, have looked beyond the dyad by including third-party states. 
 
@@ -93,33 +95,22 @@ All reviewed studies analysed the relationship between trade and conflict in a c
 
 Besides similarity, trade with third-party states can also have a pacifying role within the dyad, because these third parties could discourage states from initiating a dispute by costly signaling [@kinneDoesThirdpartyTrade2014, p. 28]. When third parties are economically invested in both dyad states, it gives them both the incentive to discourage the potential conflict initiator and it gives the trade-based instruments to discourage them, such as embargoes or sanctions [@kinneDoesThirdpartyTrade2014, pp. 28–29, 31–32]. These costly signals are only meaningful if the trade-based ties are substantial [@kinneDoesThirdpartyTrade2014, p. 32]. @kinneDoesThirdpartyTrade2014 [pp. 40, 44] finds costly signals reduce the likelihood of conflict initiation by almost 80%, but also finds that opportunity costs of potential forgone third-party trade have virtually no effect.
 
-
-However, third parties do not always have a pacifying effect but can also have an aggravating effect within the dyad, which @petersonThirdpartyTradePolitical2011 [pp. 186–188]  ascribes to a mechanism of relative capabilities. As discussed, it is presumed that international trade increases welfare. Therefore, when dyad states trade with third parties, it can shift the balance of power between a pair of states, making one state relatively more capable [@petersonThirdpartyTradePolitical2011, p. 188]. These changes in the balance of power can create the incentive for the other state, "inviting challenges that may escalate to violence" by, for instance, incentivising a preventive attack [@petersonThirdpartyTradePolitical2011, pp. 188]. However, the strength of this effect depends on how similar their political power is, because this mechanism depends on a change in balance of power [@petersonThirdpartyTradePolitical2011, p. 189].
-
+Third parties do not always have a pacifying effect but can also have an aggravating effect within the dyad, which @petersonThirdpartyTradePolitical2011 [pp. 186–188] ascribes to a mechanism of relative capabilities. As discussed, it is presumed that international trade increases welfare. Therefore, when dyad states trade with third parties, it can shift the balance of capabilities between a pair of states, by making one state relatively more capable, and thus, more powerful [@petersonThirdpartyTradePolitical2011, p. 188]. These changes in the balance of power can create "inviting challenges that may escalate to violence" [@petersonThirdpartyTradePolitical2011, p. 188], by, for instance, incentivising an attack to prevent this shift in power (p. 186). However, third-party trade primarily has an aggravating effect within a dyad when the political similarity is low; its mechanism mainly operates when a state considers the other dyad state as a threat [@petersonThirdpartyTradePolitical2011, pp. 186, 189].
 
 **Research Gap (0/200 words)**
- These extended designs showed that a individual third-party can have a pacifying effect on dyads with their trade-based signals [@kinneDoesThirdpartyTrade2014], but this third-party trade can also have an aggrevating effect on a dyad due to potential shifts in relative capabilities [@petersonThirdpartyTradePolitical2011, p. ]. This raises the question on when third parties use these signals and when do they not. 
- @maozStructuralEquivalenceInternational2006 showed that a similarity of third-party trade networks can have a pacifying effect on the dyad [p.], this suggests that 
- Recent studies have focussed on trade networks [@maozStructuralEquivalenceInternational2006], the 
+The studies of @polachek1980 [pp. 55–56] and @oneal1996 [p. 11] showed that trade can have a pacifying effect on a dyad. The studies with extended designs showed that trading with a third-party can either have a pacifying effect on dyads due to potential trade-based signals [@kinneDoesThirdpartyTrade2014, pp. 28, 40], or can have an aggravating effect on a dyad due to potential shifts in relative capabilities [@petersonThirdpartyTradePolitical2011, pp. 186–188]. This raises the question of when third parties use these signals and when does ? 
 
-
- @maozStructuralEquivalenceInternational2006 found that t show how this relationship can be better understood when taking other dimensions, such as the political realm, into consideration. 
-
- None of these studies examine the political position of the states that have the most trade-based leverage on the dyad, their principal trading partners.  of 
+ @maozStructuralEquivalenceInternational2006 showed that a similarity of third-party trade networks can have a pacifying effect on the dyad [p.]. According to @maoz [p. ], this trade-related affinity could demonstrate a subscription to the same international regime. This suggests that the relationship between trade and conflict might be better understood when also taking the political realm beyond the dyad into consideration; analysing political differences might be especially insightful. 
  
- it suggests that it might has to do with the other trade-relationships of the dyad-partner.
- 
-This research question 
+However, none of these studies examined the political position of the states that have the most trade-based leverage on the dyad, their principal trading partners (PTPs). These influential partners could base their decision on whether to restrain a dispute within a dyad or not on how politically dissimilar the other PTP is. Making the costs of a conflict matter less when they are trading partners with a adversary. Assuming this, it could potentially help us understand this recent rise in conflict, because it is consistent with our perceived divergence of of major powers.
 
- 
- This could explain the increase in conflict
-
- Our research question therefore is: 
+ Our research question, therefore, is: Does the political distance between the principal trading partners of two states affect the probability of a militarised interstate dispute between these two states? 
 
 **Conceptualisation (450/300)**
  Before we can answer this research question, the concepts within it need to be defined, such as Principal Trading Partner (PTP). This concept refers to the one non-dyad trading partner of a country with whom they trade the most; it is the country outside of the dyad who has the biggest share of the country's total trade. So, when applied to our dyadic design, it results in each of our dyad states having assigned one PTP to them respectively, with either both of them sharing the same PTP or having a different PTP. This shows how our mechanism differs from @petersonThirdpartyTradePolitical2011, because that encorporated all third-party trade, while our mechanism tries to isolate the effect of their principal trading partners. 
 
-So, when it occurs that one or both of the dyad countries have the other state in the dyad as their main trading partner, the second largest trading partner will be used. This is done because, otherwise, we are not measuring the influence of biggest third-party trade partners, but merely, a more conventional commercial peace that encorporates political distance instead. 
+Only states outside of the dyad are considered as PTP, otherwise, we are not measuring the influence of trade with third parties but just the political distance between between dyad states themselves.
+
 Despite the fact that our conceptualisation only includes the state with whom they trade the most, this does not guarantee that these PTPs actually have enough influence to the dyad state. Therefore, it is assumed that the trade with their respective PTP is concentraded and holds economic significance [@onealAssessingLiberalPeace1999, p.425].
 
 The political distance of two principal trading partners shows how much the foreign policy preferences of those PTPs diverge; our design will only look at the political distance between the PTPs and not between the dyad states themselves. THe political distance will be determined by their voting behaviour in the UN. 
@@ -183,7 +174,7 @@ on the state level when we consider the state
 Lastly, the mechanism 
 
 This study formulates two hypotheses to test wether this mechanism matches observations. Firstly, a hypothesis will be tested that includes the potential no-restraint step of our mechanism that could occur when two states have different PTPs:
-
+s
 
 H1: When two dyad states both have a different principal trading partner, the larger the political distance between these PTPs are, the more likely it is for a conflict occuring betweeen these dyad states.
 
