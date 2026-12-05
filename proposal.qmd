@@ -98,7 +98,7 @@ Besides similarity, trade with third-party states can also have a pacifying role
 Third parties do not always have a pacifying effect but can also have an aggravating effect within the dyad, which @petersonThirdpartyTradePolitical2011 [pp. 186–188] ascribes to a mechanism of relative capabilities. As discussed, it is presumed that international trade increases welfare. Therefore, when dyad states trade with third parties, it can shift the balance of capabilities between a pair of states, by making one state relatively more capable, and thus, more powerful [@petersonThirdpartyTradePolitical2011, p. 188]. These changes in the balance of power can create "inviting challenges that may escalate to violence" [@petersonThirdpartyTradePolitical2011, p. 188], by, for instance, incentivising an attack to prevent this shift in power (p. 186). However, third-party trade primarily has an aggravating effect within a dyad when the political similarity is low; its mechanism mainly operates when a state considers the other dyad state as a threat [@petersonThirdpartyTradePolitical2011, pp. 186, 189].
 
 **Research Gap (0/200 words)**
-The studies of @polachek1980 [pp. 55–56] and @oneal1996 [p. 11] showed that trade can have a pacifying effect on a dyad. The studies with extended designs showed that trading with a third-party can either have a pacifying effect on dyads due to potential trade-based signals [@kinneDoesThirdpartyTrade2014, pp. 28, 40], or can have an aggravating effect on a dyad due to potential shifts in relative capabilities [@petersonThirdpartyTradePolitical2011, pp. 186–188]. This raises the question of when third parties use these signals and when does ? 
+The studies of @polachek1980 [pp. 55–56] and @oneal1996 [p. 11] showed that trade can have a pacifying effect on a dyad. The studies with extended designs showed that trading with a third-party can either have a pacifying effect on dyads due to potential trade-based signals [@kinneDoesThirdpartyTrade2014, pp. 28, 40], or can have an aggravating effect on a dyad due to potential shifts in relative capabilities [@petersonThirdpartyTradePolitical2011, pp. 186–188]. This raises the question of when third parties use these signals? 
 
  @maozStructuralEquivalenceInternational2006 showed that a similarity of third-party trade networks can have a pacifying effect on the dyad [p.]. According to @maoz [p. ], this trade-related affinity could demonstrate a subscription to the same international regime. This suggests that the relationship between trade and conflict might be better understood when also taking the political realm beyond the dyad into consideration; analysing political differences might be especially insightful. 
  
@@ -185,33 +185,26 @@ H2: WHen two dyad states share a principal trading partner, the political distan
 Crucally, it is expected that both the effects of H1 and H2 hold when being controlled for the political distance of the dyad states themselves.
 
 ## Research Design and Methods (1500 words)
-This study will perform a large-N analysis since our research question is about a potential pattern across multiple years and cases (dyads), making this quantitative design a good fit for our question.
+This study performs a large-N analysis because our research question is about a potential pattern across multiple years and cases (dyads); a large number of observations are needed to make a statement about probability since the outcome of interest, MID-onset, is uncommon (xx % of dyad-years). Furthermore, this quantitative design also allows us to control for potential confounders, such as the political distance between the two dyad states. 
 
-This study's unit of analysis are dyads because the potential pattern of outcomes we examine, MIDs, does not go beyond these pairs. The selection of examined dyads is determined  by the state system of the Correlates of War Project (COW) (Source?).
+The study's unit of analysis is the dyad, because our hypotheses predict a pattern of MID onsets between pairs of states. This study makes no distinction between the two states of a dyad: so, there is no difference between US-Mexico 2013 and Mexico-US 2013. The unit of analysis is non-directed because, similar to the design of @onealLiberalPeaceInterdependence1996 [p. 11], our hypotheses only predict whether or not a conflict starts within a dyad and not who started it. This is in contrast to @kinneDoesThirdpartyTrade2014 [p. 38] and @petersonThirdpartyTradePolitical2011 [p. 190] who used directed dyads because their hypotheses distinguished an initiator from a target. 
 
-Similar to @onealLiberalPeaceInterdependence1996, our dyads are also non-directed. This is because the political distance between PTPs in our hypotheses is non-directional. This is in contrast to @kinneDoesThirdpartyTrade2014 [p. 38] and @petersonThirdpartyTradePolitical2011 [p. 190] who used directed dyads because their hypotheses distinguished an initiator from a target. 
+All our observations are recorded per dyad and per year, making dyad-years our unit of observation. This is because most of our analysed variables, such as trade and UN voting, are only recorded per year. It would also not be preferable to use less frequent observations, because some variables, such as trade, can differ considerably per year.
 
-All our observations are recorded per dyad and per year, making dyad- years our unit of observation. This is because our variables, such as trade, can fluctuate over the years.
-
-Since our dependent variable, MIDs per dyad-year, is binary (0 = no MID occured, 1 = a MID occured), a logistic regression will be used.  
-
-This quantitative design on dyad-years with logistic regression follows previous studies [@onealLiberalPeaceInterdependence1996 pp. 11, 14; @maozStructuralEquivalenceInternational2006 pp. 675, 768]. 
+This study follows previous literature [@onealLiberalPeaceInterdependence1996 pp. 11, 14?; @maozStructuralEquivalenceInternational2006 pp. 675, 678?] by applying a logistic regression because our dependent variable, MID onset, is coded as binary.
 
 **data collection (250 words)**
+Our period starts from 1970 to both include as much decolonised countries as possible while also including at least a part of the cold war (134 countries in 1970, 195 countries in 2014). Our period ends at 2014 because our dataset on MIDs (dataset (Correlates of War Project, 20xx) does not go further than 2014. 
 
-The population of our study consists of non-drected dyads. Applying our scope conditions, we sample only the politically relevant dyads from our population; this is because our mechanism does not operates between states that do not have an opporunity to fight. Therfore, our study only samples dyads with that are continguous (150 miles) or include at least one major power. The states and major powers used in these dyads being determined by the COW State System [source], and their proximity will be determined by the COWcontiguity dataset [source]. This study will mirror the contiguity threshold of @onealAssessingLiberalPeace1999 of 150 miles [p. 426], and uses @@kinneDoesThirdpartyTrade2014 400 miles threshold [p. 39] as a robustness check [p. 39]. Additionally, we will also use all dyads to perform another robustness check of our findings, which alligns with previous research [@onealAssessingLiberalPeace1999, p. ].
+The population of our study consists of all possible non-directed pairs of states between 1970 and 2014 (total dyad-years = 679,462), with the states being defined by the State System Membership (Correlates of War Project, 2025). Our sample, defined by our scope conditions, only covers the politically relevant dyads of our population (61552 dyad-years (9.1%)). These politically relevant dyads are used because our mechanism only operates between states that have an opportunity to fight. Dyads are politically relevant when share a border or have their sea borders are within 150 miles (combined: 16723 dyad-years (2.5%)) or when they include at least one major power (47112 dyad-years (6.9%)).
 
-Since the COW trade dataset [source] omits or underreports trade for a substantial amount of countries before 1970 [source], our period starts at 1970. Additionally, since the coverage of our COW ataset on MIDs does not further than 2014 [source], our period will end at 2014. Although this does not cover the recent surge in conflict that inpsired our research [source], it still covers various configurations of major powers: a part of the bipolar world order during the cold war, unipolar world after the 90s and the current increasingly multipolar world [source]
+To determine both the contiguity and the sea borders, the Direct Contiguity Data (Correlates of War Project, 2017) is used. Our study mirrors  @onealAssessingLiberalPeace1999 their definition of politically relevant dyads with a contiguity threshold of 150 miles [p. 426], and uses @@kinneDoesThirdpartyTrade2014 400 miles threshold [p. 39] as a robustness check. 
 
-For our control variables, 
+The major powers for our whole period are: the UK, the US, China, France and USSR/Russia. Japan and Germany are also considered as major powers from 1991. This assignment of major powers is determined by the State System Membership (Correlates of War Project, 2025). 
 
+This sample of politically relevant dyads is justified because the vast majority of MID onsets takes place in this subselection (1281 of 1549 MID-onsets (82.7%))
 
-Our final numbers of dyad-years are 
-There are this many dispute onsets in our sample.
-
-
-However, some observations missed out.
-missing trade 
+425 dyad years with a MID were removed because our hypotheses is only interested in the onset of new disputes, and these were continuations of disputes that started in previous years. After removing the dyad-years with missing data, our final sample to which the regression will be applied consists of 50104 dyad-years with 916 MID-onsets.
 
 **Depedent Variable**
 The militarised interstate dispute dataset of COW [source] will be used to operationalise our previously defined MIDs. 
@@ -219,6 +212,7 @@ This data will be transformed as a binary variable with the outcome MID-onset = 
 
  Additionally, since our mechanism also does not cover the duration of disputes, all dyad-years that have an dispute for mulitple years will be dropped after their first occurance. This robustness check mirrors that of @petersonThirdpartyTradePolitical2011 [p. 190].
  
+ 0 = no MID-onset, 1 = MID-onset).
  **Independent Variables**
 
 
@@ -293,6 +287,8 @@ The model returns the log-odds
 **Assumptions and Robustness checks**
 Assumptions
 
+  Additionally, we will also use all dyads to perform another robustness check of our findings, which alligns with previous research [@onealAssessingLiberalPeace1999, p. ].
+
 Checklist:
 
 https://thesis-edit.com/checklist-for-writing-each-chapter-of-a-thesis/
@@ -304,7 +300,7 @@ Also test wether the perceived polarisation between great economic powers can be
 
 ## Discussion (1200 words)
 
-Limitations
+Limitations: Although this does not cover the recent surge in conflict that inpsired our research [source], it could still 
 
 ## Conclusion (500 words)
 
