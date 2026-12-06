@@ -202,17 +202,15 @@ To determine both the contiguity and the sea borders, the Direct Contiguity Data
 
 The major powers for our whole period are: the UK, the US, China, France and USSR/Russia. Japan and Germany are also considered as major powers from 1991. This assignment of major powers is determined by the State System Membership (Correlates of War Project, 2025). 
 
-This sample of politically relevant dyads is justified because the vast majority of MID onsets takes place in this subselection (1281 of 1549 MID-onsets (82.7%))
+This sample of politically relevant dyads is justified because the vast majority of MID onsets takes place in this subselection (1281 of 1549 MID-onsets (82.7%)) After removing the dyad-years with missing data, our final sample to which the regression will be applied consists of 50104 dyad-years.
 
-425 dyad years with a MID were removed because our hypotheses is only interested in the onset of new disputes, and these were continuations of disputes that started in previous years. After removing the dyad-years with missing data, our final sample to which the regression will be applied consists of 50104 dyad-years with 916 MID-onsets.
+**Dependent Variable**
+Jones et al.'s (1996, p. 196) definition of militarised interstate disputes as threats, displays or uses of military force towards another state was chosen because it is the same definition that our dataset (The Dyadic MID dataset (version 4.03)) uses, thereby facilitating our operationalisation [source]. This dyadic dataset was chosen instead of a general MID dataset because its dyadic design matches our hypotheses. This decision of MIDs instead of war matches several studies on conflict and trade [source].
 
-**Depedent Variable**
-The militarised interstate dispute dataset of COW [source] will be used to operationalise our previously defined MIDs. 
-This data will be transformed as a binary variable with the outcome MID-onset = 1 if at least one MID occurs given a dyad-year; otherwise, when no MID occurs, this variable will be coded as MID-onset = 0. Our dependent variable is being coded as a dummy because our mechanism only describes the role of third parties in a potential onset of a dispute; it does not account for the severity of a dispute. 
-
- Additionally, since our mechanism also does not cover the duration of disputes, all dyad-years that have an dispute for mulitple years will be dropped after their first occurance. This robustness check mirrors that of @petersonThirdpartyTradePolitical2011 [p. 190].
+This data is transformed into a binary variable. A dyad-year is coded as one (1 = MID-onset) when one or more MIDs began between the pair of states in that year; otherwise, when no MID began in that dyad-year, it is coded as zero (0 = no MID-onset). Our dependent variable is coded as a dummy because our mechanism only describes the role of third parties in a potential onset of a dispute; it does not account for the severity of a dispute. Additionally, since our hypotheses does not describe the duration of disputes, 425 dyad-years with a MID were removed because these were continuations of disputes that started in previous years. This allow us to soley focus on the onsets of MIDs, and is similar to @petersonThirdpartyTradePolitical2011 [p. 190].
  
- 0 = no MID-onset, 1 = MID-onset).
+In our period of 1970-2014, there were 1549 MID-onsets recorded between all dyads and 1281 in all politically relevant dyads. Within our final sample of 50104 dyad-years, there were 916 MID-onsets (1.8%) recorded.
+
  **Independent Variables**
 
 
@@ -253,24 +251,13 @@ Bilateral trade dependence (classic coercial peace)
 a time 
 
 contiguinity and proximity major influence on potential conflict and trade (Oneal, p. 13)
-
-operationalisatie geen perfecte oplossing, 
-
-eerst alle dyads en daarna zeggen als we het toepassen op enkel politiek relevante dyads.
-
-hoe robuust zijn de beslisingen die ik neem, als dit mij resultaat/bevindingen verandert dan verteld dat heel veel wat er echt aan de hand is. dus meer een vraag een 
-
-Er is geen bestaande literatuur
-
-Een control
+ 
 
 
-Als controlvariabele de kleine handelsvbalans
 
-Maar eerst omdat andere studies dat niet doen, dat ook niet behandelen maar dan als robuustness chesk later total trade volume/GDP als controlevariabele
 
-150 miles
-contiguity
+
+
 
 
 
