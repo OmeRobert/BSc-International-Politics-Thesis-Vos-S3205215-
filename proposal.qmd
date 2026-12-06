@@ -205,38 +205,18 @@ The major powers for our whole period are: the UK, the US, China, France and USS
 This sample of politically relevant dyads is justified because the vast majority of MID onsets takes place in this subselection (1281 of 1549 MID-onsets (82.7%)) After removing the dyad-years with missing data, our final sample to which the regression will be applied consists of 50104 dyad-years.
 
 **Dependent Variable**
-Jones et al.'s (1996, p. 196) definition of militarised interstate disputes as threats, displays or uses of military force towards another state was chosen because it is the same definition that our dataset (The Dyadic MID dataset (version 4.03)) uses, thereby facilitating our operationalisation [source]. This dyadic dataset was chosen instead of a general MID dataset because its dyadic design matches our hypotheses. This decision of MIDs instead of war matches several studies on conflict and trade [source].
+Jones et al.'s (1996, p. 163) definition of militarised interstate disputes as threats, displays or uses of military force towards another state was chosen because it is the same definition that our dataset (The Dyadic MID dataset (version 4.03)) uses, thereby facilitating our operationalisation. This dyadic dataset was chosen instead of a general MID dataset because its dyadic design matches our hypotheses. This decision of MIDs instead of war matches several studies on conflict and trade [source].
 
 This data is transformed into a binary variable. A dyad-year is coded as one (1 = MID-onset) when one or more MIDs began between the pair of states in that year; otherwise, when no MID began in that dyad-year, it is coded as zero (0 = no MID-onset). Our dependent variable is coded as a dummy because our mechanism only describes the role of third parties in a potential onset of a dispute; it does not account for the severity of a dispute. Additionally, since our hypotheses does not describe the duration of disputes, 425 dyad-years with a MID were removed because these were continuations of disputes that started in previous years. This allow us to soley focus on the onsets of MIDs, and is similar to @petersonThirdpartyTradePolitical2011 [p. 190].
  
 In our period of 1970-2014, there were 1549 MID-onsets recorded between all dyads and 1281 in all politically relevant dyads. Within our final sample of 50104 dyad-years, there were 916 MID-onsets (1.8%) recorded.
 
  **Independent Variables**
+Before our independent variable of political distance between principal trading partners (PTPs) can be measured, every state must be assigned a PTP for every year. This PTP is a state their largest trading partner (combining imports and exports) in a given year, assigned by using the Worldbank dataset. However, when the largest trading partner is the other state of the dyad-year, the second largest trading partner is used. This is done because our mechanism tries to understand third party influences and not influences within the dyad itself. The second largest trading partner was used as PTP for at least one state in 5335 dyad-years (10.6%) of our final sample. 
 
+After this assignment of PTPs to both states in every given dyad-year, the political distance between both these PTPs can be measured using the UNGA Ideal Points (Voeten 2017). This dataset constructs a score of foreign-policy preferences per country and per year, based upon their voting in the United Nations General Assembly (UNGA). This dataset was chosen because these scores allows us to compare how much both PTPs' foreign-policy preferences allign; it demonstrates the political distance between both PTPs. Therefore,  agreement score shows  us to answer our first hypothesis that describes whether the political distance of PTPs influences the probability of MID onset in a dyad. 
 
- (political_distance = 0)
-Refer to economic significance/concentration for 15% threshold.
-
-Operationalisation (how it is measured)
-
-Voeten
-
-Year-country dyad:
-
-That, for each country pair, there is an agreement score between the two countries. 
-
-Assigning a Principal Trading Partner 
-
-Political distance between PTPs
-
-
-Dummy variabels that returns if 1 if both of the dyad have the same PTP (also put in the results how much that occurs)
-
-Dependence on GDP or total trade? because the problem is that a trading partner can also be very important when it exports a little of value (but maybe very strategic value).
-
-Logistic regression
-
-Voting in the UN only covers foreign policy. 
+To answer our second hypothesis that describes a lower likelihood of MID onsets when the dyad states share a PTP (H2), a dyad dummy variable is created. This variable returns one when both dyad states share the same PTP (shared-PTP = 1); otherwise, when they have two diffferent PTPs, it returns a zero (shared-PTP = 0). Our mechanism expects these dyads to have less MIDs because their PTPs have no political distance since they are the exact same state (political distance = 0). There was a shared PTP in 11217 dyad-years (22.4%) of our final sample.
 
 **Control variabels (200 words)**
 
@@ -275,7 +255,7 @@ The model returns the log-odds
 Assumptions
 
   Additionally, we will also use all dyads to perform another robustness check of our findings, which alligns with previous research [@onealAssessingLiberalPeace1999, p. ].
-
+Dependence on GDP or total trade? because the problem is that a trading partner can also be very important when it exports a little of value (but maybe very strategic value).
 Checklist:
 
 https://thesis-edit.com/checklist-for-writing-each-chapter-of-a-thesis/
