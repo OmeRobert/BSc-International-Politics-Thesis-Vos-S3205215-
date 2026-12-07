@@ -1,11 +1,11 @@
 ---
-title: "Liberal Peace and the Political Position of Principal Trading Partners W.I.P"
-subtitle: ""                  # optional
+title: "Liberal Peace and the Political Position of Principal Trading Partners"
+subtitle: "Another subttitle test"           
 author: "Arno Vos"
-student-number: "S3205215"
-programme: "BSc Political Science:IP"
-date: today                   # or the submission date, e.g. 2026-10-16
-lang: en                      # nl if you write in Dutch: the title page follows
+student-number: "s3205215"
+programme: "BSc Political Science: International Politics"
+date: 2026-12-18
+lang: en
 bibliography: references.bib
 
 # The title page, the word count and the Word layout come from _template/
@@ -17,11 +17,16 @@ format:
     reference-doc: _template/reference.docx
   # pdf: default  # optional: first run  quarto install tinytex in the tegit cgit rminal
 ---
-## Abstract?##
+
+# Abstract?
 
 Do I want to include an abstract??
 
-## Introduction (700 words)
+
+# Table of Contents
+
+
+# Introduction (700 words)
 The Commercial Peace
 
 Bilateral trade
@@ -65,11 +70,18 @@ To do-list:
 https://www.reddit.com/r/AskAcademia/comments/dteaxz/a_detailed_checklist_to_write_thesis_introduction/
 
 To show its position within academic literature. 
+Introduction 0/650 words
+litreview 1532/1500 words
+theory section 1246/1500 words
+Research design 1348/1500 words
+Results 0/1350 words 
+Discussion 1100 words
+Conclusion 550 words
 
-## Literature Review and Theoretical Framework (79/70 words)
+# Literature Review
 This section will first review literature on the commercial peace because it does not only offer an insight in the core mechanism that shows how trade might produce peace, but also in the dyadic framework that numerous conflict-trade studies share [@kinneDoesThirdpartyTrade2014, p. 28]. It then discusses studies that extend this design to states outside of the dyad, which allows us to identify a research gap and construct both a theoretical framework and mechanism from which our hypotheses are formulated.
 
-## The Opportunity Cost of War Within a Dyadic Framework (685/650 words)
+## The Opportunity Cost of War Within a Dyadic Framework
 The commercial peace is a key concept to understand the relation between conflict and trade within the liberal framework of international relations; it shows how trade can reduce conflict because it alters the cost-benefit calculus of states [@petersonThirdpartyTradePolitical2011, p. 186]. The core mechanism behind this concept, is built upon the central claim that trade between a pair (a dyad) of trading partners, increases the cost of a potential conflict between them, due to an increased mutual dependence [@polachekConflictTrade1980, pp. 55–56]. 
 This claim is supported by his liberal assumptions. First, states are, due to a difference in technology and resource endowments, incentivised to specialise in industries in which they have a comparative advantage with the goal of engaging in international trade to increase their welfare [@polachekConflictTrade1980, pp. 57, 60]. Second, that conflict worsens the terms of trade due to embargoes, tariffs and other trade measures [@polachekConflictTrade1980, p. 60]. This means that states would partially miss out on these potential gains when a conflict occurs, making these forgone gains "the implicit price of being hostile" i.e. the opportunity costs [@polachekConflictTrade1980 , p. 60; @kinneDoesThirdpartyTrade2014, p. 29]. This helps us understand decision-making because these costs increase "the incentives toward cooperation, and hence toward peace", thereby decentivising conflict [@polachekConflictTrade1980, p. 56]. 
  @polachekConflictTrade1980 tested this mechanism by analysing events data between 1958 and 1967 for thirty countries and found that, when trade doubles, hostility decreases by about 20% (pp. 55–56).
@@ -88,7 +100,7 @@ Still, trade-to-GDP does not take the composition of trade into consideration [@
 
 All reviewed studies analysed the relationship between trade and conflict in a closed of dyadic design; they did not look to states outside of the dyad. Several subsequent studies, however, have looked beyond the dyad by including third-party states. 
 
-## The Costs of War Beyond The Dyadic Framework (475/400 words)
+## The Costs of War Beyond The Dyadic Framework
 "Much of this research focuses on dyadic interdependence, or trade within discrete pairs of states"; however, recent studies suggest that "trade outside the dyad affects conflict just as much as, if not more than, trade within the dyad" [@kinneDoesThirdpartyTrade2014, p. 28]. Several studies have extended the dyadic design, to incorporate wider trade networks of these dyadic states. 
 
 @maozStructuralEquivalenceInternational2006 [p. 665] extended the design by not only including the direct relationships between the dyad states (direct affinity), but also analysing the similarity of their relational network and relational traits to states outside the dyad, which they call structural affinity. When this is applied to trade, it shows the similarity of two states' direct and indirect trade-related ties. This trade-related affinity could reflect their subscription to an international regime [@maozStructuralEquivalenceInternational2006, pp. 667–668]; a high trade-related affinity between dyad states might, therefore, reduce the likelihood of conflict occurring (p. 668). However, an increase in trade-related affinity between two states could also reflect competition and might, therefore, increase the likelihood of a conflict [@maozStructuralEquivalenceInternational2006, p. 668]. @maozStructuralEquivalenceInternational2006 found that, despite these plausible but opposing mechanisms, trade-related affinity reduced the likelihood of conflict occurring (p. 683).
@@ -97,16 +109,17 @@ Besides similarity, trade with third-party states can also have a pacifying role
 
 Third parties do not always have a pacifying effect but can also have an aggravating effect within the dyad, which @petersonThirdpartyTradePolitical2011 [pp. 186–188] ascribes to a mechanism of relative capabilities. As discussed, it is presumed that international trade increases welfare. Therefore, when dyad states trade with third parties, it can shift the balance of capabilities between a pair of states, by making one state relatively more capable, and thus, more powerful [@petersonThirdpartyTradePolitical2011, p. 188]. These changes in the balance of power can create "inviting challenges that may escalate to violence" [@petersonThirdpartyTradePolitical2011, p. 188], by, for instance, incentivising an attack to prevent this shift in power (p. 186). However, third-party trade primarily has an aggravating effect within a dyad when the political similarity is low; its mechanism mainly operates when a state considers the other dyad state as a threat [@petersonThirdpartyTradePolitical2011, pp. 186, 189].
 
-**Research Gap (0/200 words)**
+## Research Gap
 The studies of @polachek1980 [pp. 55–56] and @oneal1996 [p. 11] showed that trade can have a pacifying effect on a dyad. The studies with extended designs showed that trading with a third-party can either have a pacifying effect on dyads due to potential trade-based signals [@kinneDoesThirdpartyTrade2014, pp. 28, 40], or can have an aggravating effect on a dyad due to potential shifts in relative capabilities [@petersonThirdpartyTradePolitical2011, pp. 186–188]. This raises the question of when third parties use these signals? 
 
  @maozStructuralEquivalenceInternational2006 showed that a similarity of third-party trade networks can have a pacifying effect on the dyad [p.]. According to @maoz [p. ], this trade-related affinity could demonstrate a subscription to the same international regime. This suggests that the relationship between trade and conflict might be better understood when also taking the political realm beyond the dyad into consideration; analysing political differences might be especially insightful. 
  
-However, none of these studies examined the political position of the states that have the most trade-based leverage on the dyad, their principal trading partners (PTPs). These influential partners could base their decision on whether to restrain a dispute within a dyad or not on how politically dissimilar the other PTP is. Making the costs of a conflict matter less when they are trading partners with a adversary. Assuming this, it could potentially help us understand this recent rise in conflict, because it is consistent with our perceived divergence of of major powers.
+However, none of these studies examined the political position of the states that have the most trade-based leverage on the dyad, their principal trading partners (PTPs). These influential partners could base their decision on whether to restrain a dispute within a dyad or not on how politically dissimilar the other PTP is. Making the costs of a conflict matter less when they are trading partners with a adversary. Assuming this, it could potentially help us understand this recent rise in conflict, because it is consistent with our perceived divergence of major powers.
 
  Our research question, therefore, is: Does the political distance between the principal trading partners of two states affect the probability of a militarised interstate dispute between these two states? 
 
-**Conceptualisation (450/300)**
+# Theoretical Framework
+## Conceptualisation 
  Before we can answer this research question, the concepts within it need to be defined, such as Principal Trading Partner (PTP). This concept refers to the one non-dyad trading partner of a country with whom they trade the most; it is the country outside of the dyad who has the biggest share of the country's total trade. So, when applied to our dyadic design, it results in each of our dyad states having assigned one PTP to them respectively, with either both of them sharing the same PTP or having a different PTP. This shows how our mechanism differs from @petersonThirdpartyTradePolitical2011, because that encorporated all third-party trade, while our mechanism tries to isolate the effect of their principal trading partners. 
 
 Only states outside of the dyad are considered as PTP, otherwise, we are not measuring the influence of trade with third parties but just the political distance between between dyad states themselves.
@@ -118,7 +131,7 @@ However, when both states of the dyadic pair share the same principal trading pa
  
 The conflict outcome of our mechanism is the potential onset of a dispute, which are being defined as militarised interstate disputes (MIDs); this is because those are widely used in studies on international conflict [@onealLiberalPeaceInterdependence1996 p. 15]. MIDs are; "united historical cases of conflict in which the threat, display or use of military force short of war by one member state is explicitly directed towards the government, official representatives, official forces, property, or territory of another state. Disputes are composed of incidents that range in intensity from threats to use force to actual combat short of war” [@jonesMILITARIZEDINTERSTATEDISPUTES1996, p. 163]. 
 
-**Mechanisms (500/400 words)**
+## Mechanisms
 Building upon these concepts, a mechanism concerning particular dyads can be described; it only shows how decision-making changes on the dyadic level and does not, therefore,  operate on the systematic level. This mechanism starts with the assumption that all states are an unitary rational actor that tries to maximise their utility, social welfare (Polachek, 60). This is because, besides the well-researched opportuntiy cost of a dispute due to the forgone trade between the dyad states (Kinne en Polachek), the potential reaction of their principal trading partners also alters this welfare-maximising calculus. This influence of the PTP can be explained through three steps. 
 
 First, if the states within the dyad have a significant and asymetrical dependence on their PTP, then this dependence creates leverage for the PTP, because asymmetrical trade can be used to assert influence [@onealLiberalPeaceInterdependence1996, p. 13]. @petersonThirdpartyTradePolitical2011 describes how countries are only vulnerable to these trade relationships, however, when including these PTPs into our mechanism allows us to see? that this vulnerability of one state affets both states within the dyad, even if they do not have a trade vulnerablity.
@@ -164,7 +177,7 @@ The policy preference of the
 Indifferent to other states,
 
 
-**Scope conditions (150 words)**
+## Scope Conditions
 Besides the core assumptions of the liberal framework for mechanism itself, there are still a few scope conditions that determine wether the mechanism would operate in a specific dyad. One of which is that the trade with a PTP needs to be concentrad and a significant part of the economy (GDP). Without it, a PTP would not have an impactful enough leverage to influence decision-making of a dyad state. PTPs are able to influence this decision-making this use this trade as a  design understands states as a rational actor that tries to maximise their utility, welfare [@polachekConflictTrade1980, p. 60].
 
 Another condition is that the pair of states must have the opportunity to actually end up in a conflict, which most dyads, such as Costa Rica-Thailand, do not [@maozStructuralEquivalenceInternational2006, p. 675]. Therefore, we assume politically relevant dyads: with states that are continuous or include a major power. Furthermore, the mechanism 
@@ -173,6 +186,7 @@ on the state level when we consider the state
 
 Lastly, the mechanism 
 
+## Hypotheses
 This study formulates two hypotheses to test wether this mechanism matches observations. Firstly, a hypothesis will be tested that includes the potential no-restraint step of our mechanism that could occur when two states have different PTPs:
 s
 
@@ -184,75 +198,71 @@ H2: WHen two dyad states share a principal trading partner, the political distan
 
 Crucally, it is expected that both the effects of H1 and H2 hold when being controlled for the political distance of the dyad states themselves.
 
-## Research Design and Methods (1500 words)
-This study performs a large-N analysis because our research question is about a potential pattern across multiple years and cases (dyads); a large number of observations are needed to make a statement about probability since the outcome of interest, MID-onset, is uncommon (xx % of dyad-years). Furthermore, this quantitative design also allows us to control for potential confounders, such as the political distance between the two dyad states. 
 
-The study's unit of analysis is the dyad, because our hypotheses predict a pattern of MID onsets between pairs of states. This study makes no distinction between the two states of a dyad: so, there is no difference between US-Mexico 2013 and Mexico-US 2013. The unit of analysis is non-directed because, similar to the design of @onealLiberalPeaceInterdependence1996 [p. 11], our hypotheses only predict whether or not a conflict starts within a dyad and not who started it. This is in contrast to @kinneDoesThirdpartyTrade2014 [p. 38] and @petersonThirdpartyTradePolitical2011 [p. 190] who used directed dyads because their hypotheses distinguished an initiator from a target. 
 
-All our observations are recorded per dyad and per year, making dyad-years our unit of observation. This is because most of our analysed variables, such as trade and UN voting, are only recorded per year. It would also not be preferable to use less frequent observations, because some variables, such as trade, can differ considerably per year.
+# Research Design and Methods
 
-This study follows previous literature [@onealLiberalPeaceInterdependence1996 pp. 11, 14?; @maozStructuralEquivalenceInternational2006 pp. 675, 678?] by applying a logistic regression because our dependent variable, MID onset, is coded as binary.
+## Design and Unit of Analysis
+This study performs a large-N analysis because our research question is about a potential pattern across multiple years and cases (dyads). To answer this question with a statement of probability, a large number of observations are needed since the outcome of interest, the onset of MIDs, is uncommon (0.23% of all dyad-years). Furthermore, this quantitative design also allows us to control for potential confounders, such as the political distance between the two dyad states. 
 
-**data collection (250 words)**
-Our period starts from 1970 to both include as much decolonised countries as possible while also including at least a part of the cold war (134 countries in 1970, 195 countries in 2014). Our period ends at 2014 because our dataset on MIDs (dataset (Correlates of War Project, 20xx) does not go further than 2014. 
+The study's unit of analysis is the dyad, because our hypotheses predict a pattern of MID onsets between pairs of states. This study makes no distinction between the two states of a dyad: there is no difference between US-Mexico 2013 and Mexico-US 2013. The unit of analysis is non-directed because, similar to the design of @onealLiberalPeaceInterdependence1996 [p. 11], our hypotheses only predict whether or not a conflict starts within a dyad and not who started it. This is in contrast to @kinneDoesThirdpartyTrade2014 [p. 38] and @petersonThirdpartyTradePolitical2011 [p. 190] who used directed dyads because their hypotheses distinguished an initiator from a target. 
 
-The population of our study consists of all possible non-directed pairs of states between 1970 and 2014 (total dyad-years = 679,462), with the states being defined by the State System Membership (Correlates of War Project, 2025). Our sample, defined by our scope conditions, only covers the politically relevant dyads of our population (61552 dyad-years (9.1%)). These politically relevant dyads are used because our mechanism only operates between states that have an opportunity to fight. Dyads are politically relevant when share a border or have their sea borders are within 150 miles (combined: 16723 dyad-years (2.5%)) or when they include at least one major power (47112 dyad-years (6.9%)).
+All our observations are recorded per dyad and per year, making dyad-years our unit of observation. This is because most of our analysed variables, such as trade and UN voting, are only recorded per year. It would not be preferable to use less frequent observations, because some variables, such as trade, can differ considerably per year.
 
-To determine both the contiguity and the sea borders, the Direct Contiguity Data (Correlates of War Project, 2017) is used. Our study mirrors  @onealAssessingLiberalPeace1999 their definition of politically relevant dyads with a contiguity threshold of 150 miles [p. 426], and uses @@kinneDoesThirdpartyTrade2014 400 miles threshold [p. 39] as a robustness check. 
+This study follows previous literature [@onealLiberalPeaceInterdependence1996, pp. 11, 18; @maozStructuralEquivalenceInternational2006, pp. 675, 678] by applying a logistic regression to our dependent variable (MID onset). This is a suitable model for this variable because it is coded as binary.
 
-The major powers for our whole period are: the UK, the US, China, France and USSR/Russia. Japan and Germany are also considered as major powers from 1991. This assignment of major powers is determined by the State System Membership (Correlates of War Project, 2025). 
+## Data Collection
+The starting point of our period, 1970, was chosen as a compromise. On the one hand, it would be preferable if the period starts after most colonised countries got their independence to better represent all parts of the world. On the other hand, it would also be preferable to include a substantial part of the Cold War because it covers a period of great political distance between major powers; our starting point of 1970 covers both [@westadGlobalColdWar2005 pp. 397-399??]. The end of our period, 2014, was chosen because of a practical reason: our dataset of MIDs [@maozDyadicMilitarizedInterstate2019] does not go further than 2014. 
 
-This sample of politically relevant dyads is justified because the vast majority of MID onsets takes place in this subselection (1281 of 1549 MID-onsets (82.7%)) After removing the dyad-years with missing data, our final sample to which the regression will be applied consists of 50104 dyad-years.
+The population of our study consists of all possible non-directed pairs of states between 1970 and 2014 (total dyad-years = 679,462), with the states being defined by @correlatesofwarprojectStateSystemMembership2025. Our sample, defined by our scope conditions, only covers the politically relevant dyads of our population (61552 dyad-years (9.1%)). These politically relevant dyads are used because our mechanism only operates between states that have an opportunity to fight. Dyads are politically relevant when they share a border or are seperated by 150 or less miles of water (combined: 16723 dyad-years (2.5%)) However, dyads are also considered politically relevant when they include at least one major power (47112 dyad-years (6.9%)), with 2283 dyad-years covering both criteria.   
 
-**Dependent Variable**
+To determine both the contiguity and the sea borders, @correlatesofwarprojectDirectContiguityData2017 is used. Our study mirrors @onealAssessingLiberalPeace1999 their definition of politically relevant dyads with a contiguity threshold of 150 miles [p. 426], and also applies the 400 miles robustness check of @kinneDoesThirdpartyTrade2014 [p. 39]. The selection of the major powers during our period is determined by @correlatesofwarprojectStateSystemMembership2025; with the UK, the US, China, France and USSR/Russia being major powers for our whole period. Japan and Germany are also considered as major powers from 1991. 
+
+This sample of politically relevant dyads is justified because the vast majority of MID onsets takes place in this subselection (1281 of 1549 MID-onsets (82.7%)). After also removing the dyad-years with missing data and 425 dyad-years with ongoing MIDs (see below), our final sample to which the regression will be applied consists of 50104 dyad-years.
+
+## Dependent Variable
 Jones et al.'s (1996, p. 163) definition of militarised interstate disputes as threats, displays or uses of military force towards another state was chosen because it is the same definition that our dataset (The Dyadic MID dataset (version 4.03)) uses, thereby facilitating our operationalisation. This dyadic dataset was chosen instead of a general MID dataset because its dyadic design matches our hypotheses. This decision of MIDs instead of war matches several studies on conflict and trade [source].
 
 This data is transformed into a binary variable. A dyad-year is coded as one (1 = MID-onset) when one or more MIDs began between the pair of states in that year; otherwise, when no MID began in that dyad-year, it is coded as zero (0 = no MID-onset). Our dependent variable is coded as a dummy because our mechanism only describes the role of third parties in a potential onset of a dispute; it does not account for the severity of a dispute. Additionally, since our hypotheses does not describe the duration of disputes, 425 dyad-years with a MID were removed because these were continuations of disputes that started in previous years. This allow us to soley focus on the onsets of MIDs, and is similar to @petersonThirdpartyTradePolitical2011 [p. 190].
  
 In our period of 1970-2014, there were 1549 MID-onsets recorded between all dyads and 1281 in all politically relevant dyads. Within our final sample of 50104 dyad-years, there were 916 MID-onsets (1.8%) recorded.
 
- **Independent Variables**
-Before our independent variable of political distance between principal trading partners (PTPs) can be measured, every state must be assigned a PTP for every year. This PTP is a state their largest trading partner (combining imports and exports) in a given year, assigned by using the Worldbank dataset. However, when the largest trading partner is the other state of the dyad-year, the second largest trading partner is used. This is done because our mechanism tries to understand third party influences and not influences within the dyad itself. The second largest trading partner was used as PTP for at least one state in 5335 dyad-years (10.6%) of our final sample. 
+## Independent Variables
+Before we can actually measure our independent variable of political distance between principal trading partners (PTPs), we must first assign a PTP to every state for each year. A state's PTP are defined as their largest non-dyad trading partner (combining imports and exports) in a given year, assigned by using @barbieriCorrelatesWarProject2016. This results in each dyad-year having two PTPs assigned to them, but when their largest trading partner is the other dyad state, their second-largest trading partner is their PTP because we are interested in the influence of third parties. The second-largest trading partner was used as a PTP for at least one state in 5335 dyad-years (10.6%) of our final sample. 
 
-After this assignment of PTPs to both states in every given dyad-year, the political distance between both these PTPs can be measured using the UNGA Ideal Points (Voeten 2017). This dataset constructs a score of foreign-policy preferences per country and per year, based upon their voting in the United Nations General Assembly (UNGA). This dataset was chosen because these scores allows us to compare how much both PTPs' foreign-policy preferences allign; it demonstrates the political distance between both PTPs. Therefore,  agreement score shows  us to answer our first hypothesis that describes whether the political distance of PTPs influences the probability of MID onset in a dyad. 
+After this assignment of PTPs to both states in every given dyad-year, the political distance between these PTPs, defined as how much the PTP's foreign-policy preferences diverge, can be measured using the @fjelstulDecisionmakingUnitedNations2025. This dataset constructs a score of foreign-policy preferences per country and per year, based upon their voting in the United Nations General Assembly (UNGA). This dataset was chosen because the UNGA votes yearly on numerous foreign-policiy resolutions. This dataset was chosen because, uniquely, all states vote on the exact same resolution, allowing for a higher comparabilility than national legislature. When compared, these scores show the distance between both PTPs' foreign-policy preferences per year, allowing us to test how this affects the probabillity of a MID-onset between dyad-states (H1).
 
-To answer our second hypothesis that describes a lower likelihood of MID onsets when the dyad states share a PTP (H2), a dyad dummy variable is created. This variable returns one when both dyad states share the same PTP (shared-PTP = 1); otherwise, when they have two diffferent PTPs, it returns a zero (shared-PTP = 0). Our mechanism expects these dyads to have less MIDs because their PTPs have no political distance since they are the exact same state (political distance = 0). There was a shared PTP in 11217 dyad-years (22.4%) of our final sample.
+To test our second hypothesis (H2) that describes a lower likelihood of MID onsets when the dyad states share a PTP (political distance = 0), a independent dummy variable is created. This variable returns one when both dyad states share the same PTP (shared-PTP = 1); otherwise, when they have two diffferent PTPs, it returns a zero (shared-PTP = 0). Our mechanism expects a dyad with a shared PTP to have less MIDs because their PTP has a stake in both dyad states, incentivising them to send costly signals to both states [@kinneDoesThirdpartyTrade2014]. There was a shared PTP in 11217 dyad-years (22.4%) of our final sample.
 
-**Control variabels (200 words)**
+## Control Variables
+Our model includes five control variables to better isolate the effect of our two independent variables. One of these is political distance between the dyad states their own ideal points, using the same data as our independent variable [@baileyEstimatingDynamicState2017]. This control variable is implemented because PTPs can also be a reflection of their own political position, since states tend to trade more with countries that are politically similar; so, without this control, the distance between PTPs could just reflect how far apar the dyad states themselves are.
 
-Since our mechanism describes third party influence of the political distance between  dyadic states
+Another control variable is the classic commercial peace: the higher trade dependencies within a dyad are, the less likely it is for a dispute to occur [@polachekConflictTrade1980, pp. 55–56]. To control for this, the operationalisation of @onealAssessingLiberalPeace1999 [p. 42] is mirrored. Trade dependency for both dyad states are calcucated by dividing total trade with the other dyad state, using @barbieriCorrelatesWarProject2016, by their own GDP, using @worldbankWorldDevelopmentIndicators2026. After this, only the dependence of the lesser dependent state (in % of GDP), the weak link, is used as our control since initiating a dispute only takes one state. We expect this to be a confounder because states that heavily trade with eachother often have similar trading networks and have less disputes [@]. Therefore, a shared PTP could also be an effect of a high bilateral dependence, 
 
-
-, because when they have very different preferences, they tend to fight more, so without this control, their PTPs can just reflect how far apart the dyadic states are themselvs
-
-Commercial peace controls:
-Bilateral trade dependence (classic coercial peace)
-
-a time 
-
-contiguinity and proximity major influence on potential conflict and trade (Oneal, p. 13)
- 
+Alliances are also accounted by using @giblerInternationalMilitaryAlliances2009 and coding it as a dummy control variable whether the dyad states had an alliance or not. We expect this to be a confounder since allies seem to have more trade and less disputes. However, since @giblerInternationalMilitaryAlliances2009 ends in 2012, we assume that alliances have not changes in 2013 and 2014.
 
 
+We also control for both 
+Finally, we also control for a larger extend
 
+ powers as potential confounders since they are both often a PTP (% of the sample) and often more involved in disputes (% of MID-onsets in sample).
 
-
-
-
-
-
-
-
-The probability of dispute-onset also depends on when the dyad's last dispute was; with a more recent disputes increasing the probability of conflict occurance. To account for this, our model does not only include peace years, but also cubes and squares them [@petersonThirdpartyTradePolitical201, p. 190].
-
-
-**Estimation**
+Some other 
+## Estimation
 Explain why using logistic regrssion
 
 The model returns the log-odds 
 
-**Assumptions and Robustness checks**
-Assumptions
+
+
+
+## Robustness checks
+Without trade dependence
+All dyads
+400-miles contiguity
+excluding dyad-years with the 2nd largest trading partner as PTP.
+1970-2012
+
 
   Additionally, we will also use all dyads to perform another robustness check of our findings, which alligns with previous research [@onealAssessingLiberalPeace1999, p. ].
 Dependence on GDP or total trade? because the problem is that a trading partner can also be very important when it exports a little of value (but maybe very strategic value).
@@ -260,150 +270,19 @@ Checklist:
 
 https://thesis-edit.com/checklist-for-writing-each-chapter-of-a-thesis/
 
-## Results (1500 words)
+# Results (1500 words)
 
 
 Also test wether the perceived polarisation between great economic powers can be found in the data.
 
-## Discussion (1200 words)
+
+# Discussion (1200 words)
 
 Limitations: Although this does not cover the recent surge in conflict that inpsired our research [source], it could still 
 
-## Conclusion (500 words)
+# Conclusion (500 words)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Notes and Links
-https://thecasehq.com/thesis-writing-checklist/
-
-
-## Theory (this was also covered in my review essay)
-Conceptualisation
-Political Position = shows how (non-) alligned countries are, with a greater distance between the two numbers showing a polarisation between those two countries. (operationalised using the Voeten's dataset that indexes them per year per country on a position from 0 to 1).
-
-Principal/Main Trading Partner = The biggest trading partner of a country (operationalised using the trade dataset). 
-
-Militarised Interstate Dispute (MID) =  “Militarized interstate disputes are united historical cases of conflict in which the threat, display or use of military force short of war by one member state is explicitly directed towards the government, official representatives, official forces, property, or territory of another state. Disputes are composed of incidents that range in intensity from threats to use force to actual combat short of war” (Jones et al. 1996: 163, cited from the dataset website: https://correlatesofwar.org/data-sets/mids/) 
-
-@polachekConflictTrade1980 argues that the cost of conflict is not just of the actual war, but also everything else that has forgone due to the war. When applied to international trade, this can explain how an increased economic interdependence can increase the oppportuntiy cost of war, changing the calculus of going to war. To apply this to international trade,@oneal1996 used the dyadic system the see wether international trade correlates with less disputes, which it did. However, I want to combine this with the power that major economic powers have and that, since they have a lot of power, and they are also susceptible for the opporuntiy cost of war, that their political position also matters (a theory i still need to find). When combined, I hope this could explain that the rational cost-benefit analysis has changed in the recent years, because the political position of major powers have diverged. This could explain the recent rise in conflicts, despite a international trade high. 
-
-
-**Expectations:**
-*Building upon this theory, I have several expectations, formulated in the following hyptoheses:*
-
-H1: The greater the distance between the political position of main trading partners, the higher the probability of a militarised interstate dispute occuring between them is. 
-
-H2: If two states share their main trading partner, the probability of a militarised dispute occuring between the dyad is lower (I think only feasible if I choose to focus on just their main principal trading partner instead of weighted?
-)
-## Research design
-To answer this research question, I believe that Large-N design would be the best fit. This is because most literature on which I've built upon my review essay also used a large-N design, allowing it to be better comparable and build upon previous research.
-
-Furthermore, our unit of analysis, is the dyad-year (per pair of countries and per year, with the variables of whether they had a dispute and their main trading partners)
-
-### Case selection
-I'm still contemplating on whether I should make a distinction, and if I make a distinction, then how? Whether I should include all dyads (incl. very unlikely dyads like Belgium-Netherlands) or make a selection. I'm also considering whether to isolate the principal trading partners, or if I should use every trading partner that has a >15% share of countries trade and apply a weighted index. 
-
-The scope of this analysis will be from around 1970 - 2014, since numbers on international trade were not reliable a lot of non-western countries before the 1970s. The scope is also until 2014 because the MID dataset doesn't cover any year past 2014. This is unfortunate because the research puzzle originally arose because of the current trend of conflict, but I don't really have a choice because all other datasets only cover interstate conflict, and those numbers I think are too small to apply a large-N analysis (between 1-8 interstate conflicts per year for all dyads).
-
-The research can't distinguish the effect of the iniator and the target because the database I use (COW) doesn't distinguish between those two types.
-
-### Data collection and operationalisation
-**Dependent Variable: Militarised Interstate Disputes**
-
-
-**Indepedent Variable I: UNGA Ideal points**
-then either weighted using trade share for all partners above 15% or just only using their principal partner.
-
-**Independent Variable II: Same Principal Trading Partner (dummy: 1 or 0)** 
- I thought maybe to include a dummy variable that returns a "0" if the principal trading partner between them are different between, and a "1" if they are the same to test H2. Again, I only believe this is possible if I don't use the weighted IV I(?) 
-
-To perform this large-N analysis I will utilise three datasets:
-
-1. Militarised Interstate Disputes (COW, v.5.0)
-
-https://correlatesofwar.org/data-sets/mids/
-
-2. Bilateral Trade (COW, v. 4.0)
-
-https://correlatesofwar.org/data-sets/bilateral-trade/
-
-3. United Nations General Assembly Ideal Points 
-*this is used for the 
-https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LEJUQZ
-
-### Data analysis
-I thought of a logistic regresssion because the DV is binary (either 0 = no dispute, 1 = a dispute (occured between those two countries during that year)).
-
-I will probably have some questions next week during the office hours regarding the data analysis side since I took my statistics courses a couple years ago! 
-
-
-
-## References
+# References
 
 ::: {#refs}
 :::

@@ -28,7 +28,7 @@ local LABELS = {
   en = {
     university = "Leiden University",
     unit = "Faculty of Social and Behavioural Sciences \u{00B7} Institute of Political Science",
-    doctype = "Thesis proposal",
+    doctype = "Bachelor Thesis",
     name = "Name", student_number = "Student number", programme = "Programme",
     course = "Course", supervisor = "Supervisor", date = "Date", words = "Word count",
     thousands = ",",
