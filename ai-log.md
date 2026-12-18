@@ -1,4 +1,5 @@
 AI Log 
+
 Dear reader, I’ve kept track of all questions I asked LLMs for my thesis, and put them all in this document. While I did not use AI for any conceptual stuff, I have used LLMs for the following questions. All prompts were based on the distinction that my supervisor made between good and bad use of AI.
 
 Statistics
