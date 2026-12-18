@@ -1,0 +1,913 @@
+---
+title: "BSc Thesis - R Markdown"
+author: "Arno Vos, S3205215"
+date: "2026-11-30"
+output: html_document
+---
+
+## Liberal Peace and the Political Position of Principal Trading Partners
+
+Dear Reader,
+
+I've made this R-markdown document to support my statistical analysis of my BSc International Politics thesis named: Liberal Peace and the Political Position of Principal Trading Partners. This document can be used to construct the datasets, can generate descriptive statistics and models, and can perform the robustness checks I have used.
+
+The research question of my thesis is: does the political distance between the principal trading partners of two states affect the probability of a militarised interstate dispute between these two states?
+
+Unit of observation: (non-directed) dyad-year Period: 1970-2014
+
+It became quite an extensive document with a significant amount of lines of code more than I had anticipated. To help the reader of this thesis, I created a structure all the different chunks and put them into a structured outline. This is done so that all my steps, checks and train of thought can be easily followed through this document This is to demonstrate my understanding of the R code and that I did it myself. However, the annotations can be quite informal at times, and therefore, this is for the supervisor to to confirm I did it myself but besides that it is not for publication in the thesis repository. For that, the normal R code without annotations is enough.
+
+And to be brutally honest, my end goal with this document was to make a very beautiful HTML knit for my thesis, but I couldn't make it due to time constraints.
+
+**this document shows comments that are only their to show the supervisor that I understand the code in my thesis document, it is not for any academic use (or grading of my thesis :) )**
+
+I almost exclusively used the relevant R-code by using our statistics material. I especially used the HTML documents about our courses, and therefore I want to thank Tom Louwerse and Tim Mickler (statistics I) and Leila Demarest & Joshua Robison (statistics II) for their R overview documents. I also used some code that I learned during my assignment of academische vaardigheden data analyse.
+
+For these statistics lessons and HTML documents, I've used the following link: <https://brightspace.universiteitleiden.nl/d2l/le/discovery/view/course/261270>
+
+When I did not managed to make the code work or didn't know how to do something in R, then I've used the internet to better understand the eror code, mistakes or what I should do. I have not used an AI-agent for that, however, since I did look everything up and google includes AI with all its searches, it did refer me a few times to some internet pages, that were useful and that I used. However, I never relied on the AI-overview and always clicked on the website to understand it. 
+
+If, for some reason, replication of this large-N analysis does not function correctly, please contact me:[S3205215\@vuw.leidenuniv.nl](mailto:S3205215@vuw.leidenuniv.nl){.email}
+
+I'm happy to help!
+
+# 1: installing and loading required packages
+
+The packages below are all required to be installed and loaded:
+
+```{r 1_installing_and_loading_packages}
+# first all packages will be installed 
+
+#install.packages("tidyverse")
+#install.packages("rio")
+#install.packages("modelsummary")
+#install.packages ("flextable")
+#install.packages("marginaleffects")
+#install.packages("performance")
+#install.packages("car")
+#install.packages("broom")
+#install.packages("ggResidpanel")
+
+#afterwards, the packages will be loaded
+
+library(tidyverse)
+library(rio)
+library(modelsummary)
+library(flextable)
+library(marginaleffects)
+library(performance)
+library(car)
+library (broom)
+library (ggResidpanel)
+
+```
+
+# 2 Constructing datasets
+
+All used datasets are unedited in the RAW folder and are references in the thesis.
+
+## 2.1: Constructing dyad frame
+
+```{r 2-1_constructing_an_all_dyads_column}
+## Before anything, first to check the amounts of states at 1970.
+
+states <- import("[01] Data/Raw/States2024/statelist2024.csv")
+table(states$styear <= 1970 & states$endyear >= 1970)  #just to show the number of states in  1970
+
+#compared to 2014 (and of period):
+
+table(states$styear <= 2014 & states$endyear >= 2014)
+
+## Creating all dyad-years based on the states in the COW state system (per year!).
+
+dyad <- import("[01] Data/Raw/NonDirectedDyadYear/nondirecteddyadyear2024.csv") |>#importing data
+
+filter(year >= 1970 & year <= 2014) |>
+select(ccode1, ccode2, year) #isolating CCs (country codes) and year (between 1970-2014)
+  
+max(dyad$ccode1, dyad$ccode2) #highest ccode is 990, therefore I multiply by 1000 with the mutate below to achieve a unique number
+
+dyad <- dyad|> mutate(dyadCCs = ccode1 + (ccode2 * 1000))
+# to give every dyad a unique number, CCODE2 is always the "larger" number, therefore, this should give every country an unique number.
+
+# test section (2.1)
+head(dyad)                                   
+nrow(dyad)
+names(dyad) #checks all the variables until now 
+table(dyad$year) #how often each year occurs for each dyad-year (probably rises due to a rise in countries)
+```
+
+## 2.2: Mid-onsets (DV)
+
+```{r 2-2_mid_onset_(DV)}
+#
+
+mid <- import("[01] Data/Raw/dyadic_mid_4.03_update/dyadic_mid_4.03.csv") #importing data
+
+table(mid$statea < mid$stateb)
+table(mid$statea > mid$stateb)
+
+mid <- mid |> filter(statea < stateb) |> #made this mistake first, but every dispute is twice in the dataset (see table() above), both ccodes of the countries appear as statea and as stateb, therefore this filtering. So, I will use these tables (table()) in later sections to check whether the dyads are in there in both directions. 
+  
+filter(year >= 1970 & year <= 2014) |> #our period
+
+select(statea, stateb, year, strtyr) |>
+rename(ccode1 = statea, ccode2 = stateb)  # with this, it mirrors our dyadic frame
+
+# mid_onsets covers the start of each conflict (which is the point of interest for our research). 
+mid_onsets <- mid |>
+filter(year == strtyr) |> #we only use the onset year :)
+group_by(ccode1, ccode2, year) |>
+summarise(mid_onset = 1) |>
+ungroup()
+# mid_years_after_onset covers the years after the first year of MID onset (which is not our point of interest).
+
+mid_years_after_onset <- mid |>
+filter(year > strtyr) |>                     
+group_by(ccode1, ccode2, year) |>           
+summarise(mid_years_after_onset = 1) |>                   
+ungroup()   
+
+# to add our mid_onsets and mid_years_after_onset to our dyads years to the frame.
+
+dyad <- dyad |>
+left_join(mid_onsets,  by = c("ccode1", "ccode2", "year")) |>
+  
+left_join(mid_years_after_onset, by = c("ccode1", "ccode2", "year"))
+
+table(is.na(dyad$mid_onset))
+table(is.na(dyad$mid_years_after_onset))
+          
+#now all the non-conflict dyad years are NA, to check this (which is checked again in our test section) 
+      
+dyad <- dyad |> mutate(mid_onset = ifelse(is.na(mid_onset), 0, mid_onset), mid_years_after_onset = ifelse(is.na(mid_years_after_onset), 0, mid_years_after_onset))
+
+# test section (2.2)
+nrow(dyad) #It must be the same as with 2.1 
+names(dyad) #checks all the variables until now 
+
+table(dyad$mid_onset)
+table(is.na(dyad$mid_onset)) #must be 0
+
+table(dyad$mid_years_after_onset)
+table(is.na(dyad$mid_years_after_onset)) #must be 0
+
+mean(dyad$mid_onset) * 100 #to make a statement of the total amount of MID-onsets of all (!) dyad-years
+```
+
+## 2.3: Isolating politically relevant dyads
+
+```{r 2-3_Subset_of_Dyads_(Politically_Relevant_Dyads)}
+#this is isolating a subset of politically relevant dyads (contiguous or include at least a major power). Since, there are two conditions, this section will be divided into three subsections (also test section of course):
+
+# 2.3.1 Isolating Dyads that are contiguous
+contiguous <- import("[01] Data/Raw/DirectContiguity320/contdird.csv") #importing data
+
+table(contiguous$state1no < contiguous$state2no)
+table(contiguous$state1no > contiguous$state2no)
+
+contiguous <- contiguous |> filter(state1no < state2no) |> 
+#using the test above, both dyads are twice in this dataset, so therefore the filtering (<).
+
+select(state1no, state2no, year, conttype) |>             
+rename(ccode1 = state1no, ccode2 = state2no) #again to mirror our dyad frame
+
+dyad <- dyad |> left_join(contiguous, by = c("ccode1", "ccode2", "year")) |> #to paste them onto our dyadyears (that every dyad-year has a dummy variable per conttype)
+
+mutate(contiguous150mi = ifelse(!is.na(conttype) & conttype <= 4, 1, 0)) |> 
+    
+mutate(contiguous400mi = ifelse(!is.na(conttype) & conttype <= 5, 1, 0))
+
+# conttype 4 = 150 or less miles in the sea between the two states (1 = true, 0 = false)
+# conttype 5 = 400 or less miles in the sea between the two states (1 = true, 0 = false). 
+
+# 2.3.2 Isolating Dyads that include at least one major power
+# since this database was so small, I included them manually. Given our period (1970-2014): US (2), UK (200), France (220), Russia (365) and China (710) were always a major power (hence always_major_power).
+# Germany (255) and Japan (740) are major powers since 1991 (hence the major_powers_since_1991)
+
+always_major_power <- c(2, 200, 220, 365, 710)
+major_power_since_1991 <- c(255, 740) #but to be quite honest, have japan and germany ever been in a dispute since 1991(?)
+
+#below: assign major1 if the first dyad state is a major power given the dyadyear (either always or since 1991 and then the >= 1991 to check wether it's after that)
+
+dyad <- dyad |>
+mutate (major1 = ifelse(ccode1 %in% always_major_power | (ccode1 %in% major_power_since_1991 & year >= 1991), 1, 0))
+
+#below: the same for the second dyad state (major2)
+
+dyad <- dyad |>
+mutate (major2 = ifelse(ccode2 %in% always_major_power | (ccode2 %in% major_power_since_1991 & year >= 1991), 1, 0))
+
+#if either major1 or major 2 then major_within_dyad 
+dyad <- dyad |>
+mutate(major_within_dyad   = ifelse(major1 == 1 | major2 == 1, 1, 0))
+
+# for our study, we consider politically relevant dyads when they are contiguous, within 150 miles sea border or include on major power (so we exclude 400mi for the pol_relevant below)
+    
+dyad <- dyad |> 
+mutate(pol_relevant = ifelse(contiguous150mi == 1 | major_within_dyad == 1, 1, 0)) #so if cont150mi or major_within_dyad returns a 1 otherwise (also for the 400 miles) it returns a 0 
+    
+## test section (2.3)
+nrow(dyad) #should still match previous tests
+names(dyad) #checks all the variables until now 
+
+##nrow returned 6 too many, so, after checking there were 6 duplicates. Maybe due to border changes or human mistakes (?) but 6 had two rows and sometimes different conttypes. To correct for this, I've only used the lowest conttype.
+  
+dyad <- dyad |>
+arrange(ccode1, ccode2, year, conttype) |>   
+group_by(ccode1, ccode2, year) |>      
+slice(1) |>           
+ungroup()
+
+#checking again (now it's back at the original!)
+nrow(dyad)
+
+table(dyad$contiguous150mi)
+table(is.na(dyad$contiguous150mi))
+mean(dyad$contiguous150mi) * 100
+
+table(dyad$contiguous400mi)
+table(is.na(dyad$contiguous400mi))
+
+#since we added the following manually, I don't expect them to return a NA, but still to be sure :)
+
+table(dyad$major1)
+table(is.na(dyad$major1))
+
+table(dyad$major2)
+table(is.na(dyad$major2))
+      
+table(dyad$major_within_dyad)
+table(is.na(dyad$major_within_dyad))
+mean(dyad$major_within_dyad) * 100 #percentage of total dyads
+      
+table(dyad$pol_relevant)
+table(is.na(dyad$pol_relevant))
+mean(dyad$pol_relevant) * 100 #for percentage that is politically relevant
+
+all_mid_onsets <- dyad |> filter(mid_onset == 1)
+table(all_mid_onsets$pol_relevant)
+mean(all_mid_onsets$pol_relevant) * 100 # this is for my claim on how much % of MID onsets occurs within pol_relevant dyads.
+
+table(dyad$contiguous150mi, dyad$major_within_dyad) # to show how many per category and both (Research design).
+```
+
+#2.4 Identifying PTPs
+
+```{r 2-4_Identifying_PTP_per_state}
+trade <- import("[01] Data/Raw/COW_Trade_4.0/Dyadic_COW_4.0.csv") |> #importing data 
+
+filter(year >= 1970 & year <= 2014) |> #only our period
+
+#COW codes trade-missing as -9, therefore I code -9 to NA.
+select(ccode1, ccode2, year, flow1, flow2) |> 
+mutate(flow1 = na_if(flow1, -9), flow2 = na_if(flow2, -9), trade = flow1 + flow2)
+
+# so now, trade trade = total imports and exports from/to another country (flow 1 + 2)
+
+side1 <- trade |> 
+rename(ccode = ccode1) |> 
+rename (trading_partner = ccode2)
+
+side2 <- trade |> 
+rename(ccode = ccode2) |>
+rename(trading_partner = ccode1)
+
+#since these trading flows need to be looke dat from both "sides" (e.g the trading flow between NED-GER needs to be analysed from both the GER and the NED sides to check for PTP) we copy the trading data to make them per country (I.e. we now have to reverse it and turn a non-directed dyad into a directed dyad).
+
+trade_both_sides <- bind_rows(side1, side2) |>     
+filter(!is.na(trade) & trade > 0) 
+
+trade_both_sides <- trade_both_sides |>
+arrange(ccode, year, desc(trade))
+#now to find their most traded partner (ptp), we arrgange them by trade, so that it returns a list in order of how large total trade was with that country (given the dyadyear)
+
+ptp1 <- trade_both_sides |>         
+group_by(ccode, year) |>
+slice(1) |> #only using the first row per dyadyear (giving us the ptp)
+ungroup() |>
+rename(ptp1 = trading_partner, ptp1_trade = trade)
+
+ptp2 <- trade_both_sides |>
+group_by(ccode, year) |>
+slice(2) |> #only using the second row per dyadyear (giving us the second largest ptp for if the ptp1 is their dyad partner)
+ungroup() |>
+rename(ptp2 = trading_partner, ptp2_trade = trade)
+
+# one row per state-year with both partners
+ptp <- left_join(ptp1, ptp2, by = c("ccode", "year")) 
+
+#test section (2.4)
+nrow(trade) #note" we've haven't added them to dyad yet, that happens in the following section :)
+
+table(is.na(trade$trade)) #in contrast to the dyad, this should actually return
+```
+
+## 2.5: Assigning PTPs to Dyads (IV)
+
+```{r 2-5_assigning_ptps}
+ptp_a <- ptp |>
+select(ccode, year, ptp1, ptp1_trade, ptp2, ptp2_trade) |>
+
+rename(ccode1 = ccode) |> #to match name of main dyad colum
+rename(a_ptp1 = ptp1) |>
+rename (a_ptp1_trade = ptp1_trade) |>
+rename(a_ptp2 = ptp2) |>
+rename (a_ptp2_trade = ptp2_trade) #so both get renamed with an A to differ from ptp_b
+
+#ptpA = the principal trading partner of state1 (ccode1)
+ptp_b <- ptp |> 
+select(ccode, year, ptp1, ptp1_trade, ptp2, ptp2_trade) |>
+  
+rename(ccode2 = ccode) |> #to match name of main dyad column
+rename(b_ptp1 = ptp1) |>
+rename(b_ptp1_trade = ptp1_trade) |>
+rename(b_ptp2 = ptp2) |>
+rename(b_ptp2_trade = ptp2_trade) #ptpB = the principal trading partner of state2 (ccode2). Note: these ptpa and ptpb contain the exact same information (only different names of the colum), but just so that I can assign them both dyad states per dyad year.
+
+dyad <- dyad |>
+left_join(ptp_a, by = c("ccode1", "year")) |>
+  
+left_join(ptp_b, by = c("ccode2", "year")) #now, since the columns match, we can join ptpa and ptpb with dyad!
+
+dyad <- dyad |> 
+mutate(ptp_a = ifelse(a_ptp1 == ccode2, a_ptp2, a_ptp1)) |>
+mutate(ptp_a_trade = ifelse(a_ptp1 == ccode2, a_ptp2_trade, a_ptp1_trade)) |> #assigning the ptp outisde the dyad (so it can't be the other dyad state)
+
+mutate(ptp_b = ifelse(b_ptp1 == ccode1, b_ptp2, b_ptp1)) |>
+mutate(ptp_b_trade = ifelse(b_ptp1 == ccode1, b_ptp2_trade, b_ptp1_trade)) #(the same for ptp_b)
+
+dyad <- dyad |>
+mutate(shared_ptp = ifelse(ptp_a == ptp_b, 1, 0)) |>
+mutate(other_was_ptp = ifelse(a_ptp1 == ccode2 | b_ptp1 == ccode1, 1, 0)) #shared_ptp (for H2) and other halve of dyad is ptp (so that we can use their second largest trading partner)
+
+##test section (2.5)
+nrow(dyad)
+names (dyad)
+
+table(is.na(dyad$ptp_a))
+table(is.na(dyad$ptp_b))
+
+table(dyad$shared_ptp)
+table(is.na(dyad$shared_ptp))
+
+table(dyad$other_was_ptp)
+table(is.na(dyad$other_was_ptp))
+```
+
+## 2.6: Identify Political Distance (IV)
+
+```{r 2-6_Identifying_Political_Distance}
+
+ideal <- import("[01] Data/Raw/UNGA Ideal Points v39/IdealpointestimatesFP_2026FP.csv") |> #importing data
+
+filter(year >= 1970 & year <= 2014 & !is.na(IdealPointFP)) |>
+
+select(ccode, year, IdealPointFP)
+
+max(table(ideal$ccode, ideal$year)) # again checking the data: one ideal point per country-year (should be 1)
+
+ideal_dyadstate1 <- ideal |> 
+rename(ccode1 = ccode, ideal_dyadstate1 = IdealPointFP)
+
+ideal_dyadstate2 <- ideal |> rename(ccode2 = ccode, ideal_dyadstate2 = IdealPointFP)
+
+ideal_ptp_a <- ideal |> rename(ptp_a  = ccode, ideal_ptp_a = IdealPointFP)
+
+ideal_ptp_b <- ideal |> rename(ptp_b  = ccode, ideal_ptp_b = IdealPointFP) #This is to attach the idealpoints to both the dyad states (for control) and to the ptps (for the main RQ)
+
+dyad <- dyad |>
+left_join(ideal_dyadstate1, by = c("ccode1", "year")) |>
+  
+left_join(ideal_dyadstate2, by = c("ccode2", "year")) |>
+
+left_join(ideal_ptp_a, by = c("ptp_a", "year")) |>
+
+left_join(ideal_ptp_b, by = c("ptp_b",  "year"))
+
+
+# The political distance between two states is according to Voeten the difference between two ideal points, however since they can be negative sometimes, they are squared and then rooted to make them all positive. WE use this for both the dyad distance (control) and the PTP distance.
+
+dyad <- dyad |> mutate(dyad_distance = sqrt((ideal_dyadstate1 - ideal_dyadstate2)^2)) #control :)
+                
+dyad <- dyad |> mutate(ptp_distance = sqrt((ideal_ptp_a - ideal_ptp_b)^2)) #(for our main RQ)
+
+## test section (2.6)
+nrow(dyad) #should still be the same number
+names(dyad) #check all names on our dyadic frame
+
+table(is.na(dyad$dyad_distance))
+
+table(is.na(dyad$ptp_distance))
+
+# how many dyad years have dyad distance (should be quite low, since you would not expect two countries voting in the exact same way for all votes in the UN).
+dyad |> filter(dyad_distance == 0) |> nrow()
+
+# test whether there are any dyads with a shared ptp that have more than 0 political distance (which should not be possible since they share their ptp)
+dyad |> filter(shared_ptp == 1) |> filter(ptp_distance > 0) |> nrow()
+
+# Testing the correlation between them :)
+cor.test(x = dyad$ptp_distance, y = dyad$dyad_distance, method = "pearson")
+
+# how many dyad years have no ptp (ptpa)
+dyad |> filter(is.na(ptp_a)) |> nrow()
+
+# how many dyad years have no ptp (ptpb)
+dyad |> filter(is.na(ptp_b)) |> nrow()
+
+# how many dyad years have a ptp with no ideal point (ptpa)
+dyad |> filter(!is.na(ptp_a)) |> filter(is.na(ideal_ptp_a)) |> nrow()
+
+# how many dyad years have a ptp with no ideal point (ptpb)
+dyad |> filter(!is.na(ptp_b)) |> filter(is.na(ideal_ptp_b)) |> nrow()
+```
+
+## 2.7: Constructing Trade Dependence (control)
+
+```{r 2-7_trade_dependence_on_other_dyad_state}
+
+gdp <- import("[01] Data/Raw/P_Data_Extract_From_World_Development_Indicators/968d25b3-f88d-4c14-a3be-459d105d9f85_Data.csv") #importing data
+
+gdp <- gdp |> rename(iso3c = "Country Code", year = "Time",gdp = "GDP (current US$) [NY.GDP.MKTP.CD]") |> select(iso3c, year, gdp) |>
+  
+mutate(gdp  = na_if(gdp, "..")) |> #when there is no data they give it .. therefore this step.
+
+mutate(gdp = as.numeric(gdp) / 1000000) 
+#to turn it into millions instead of normal usd and now be numeric (just to be sure checking class below because of the "..")
+  
+class(gdp$gdp)
+
+table(gdp$year == "..") #luckily there are no ".." in the year section, but still it is text instead of numeric (see blow)
+
+class(gdp$year) #unfortunately, so that's why as.numeric
+  
+gdp <- gdp |> mutate (year = as.numeric(year)) |> 
+filter(year >= 1970 & year <= 2014 & !is.na(gdp))
+#already selected the years 1970-2014 so this filter is just in case (and of course that there is actual gdp data)
+
+ccodestranslation <- import("[01] Data/Raw/UNGA Ideal Points v39/IdealpointestimatesFP_2026FP.csv") |> #needing to import them again because this gdp database doesn't use country codes with numbers but instead letters :( (luckily, voeten has both!)
+  
+filter(!is.na(iso3c)) |>
+group_by(ccode, iso3c) |>
+summarise(length(ccode)) |> #just one ccode per country is enough, just for translating
+ungroup() |>
+select(ccode, iso3c)
+
+max(table(ccodestranslation$iso3c)) 
+max(table(ccodestranslation$ccode)) #this causes some trouble
+
+gdp_cctranslated <- gdp |> 
+left_join(ccodestranslation, by = c("iso3c")) |> filter(!is.na(ccode)) |> select(ccode, year, gdp)
+
+max(table(gdp_cctranslated$ccode, gdp_cctranslated$year))
+
+gdp_dyadstate1 <- gdp_cctranslated |> 
+rename(ccode1 = ccode) |>
+rename(gdp_dyadstate1 = gdp)
+
+gdp_dyadstate2 <- gdp_cctranslated |> 
+rename(ccode2 = ccode) |>
+rename(gdp_dyadstate2 = gdp)
+
+dyad <-dyad |> left_join(gdp_dyadstate1, by = c("ccode1", "year")) # had some trouble here with the years being characters, so now I turn it above into numbers
+
+dyad <-dyad |> left_join(gdp_dyadstate2, by = c("ccode2", "year"))
+                      
+trade_dependence_control <- trade |> select(ccode1, ccode2, year, trade) |> rename(trade_dependence_control = trade)
+
+dyad <- dyad |>
+left_join(trade_dependence_control, by = c("ccode1", "ccode2", "year")) |>
+mutate(dyad_dep_state1 = trade_dependence_control / gdp_dyadstate1) |>
+mutate(dyad_dep_state2 = trade_dependence_control / gdp_dyadstate2) |>
+mutate(dyad_dependence = ifelse(dyad_dep_state1 < dyad_dep_state2, dyad_dep_state1, dyad_dep_state2)) #taking the lower one of the two
+
+
+#test section (2.7)
+nrow(dyad) #should still be the same of course
+names(dyad)
+
+table(is.na(dyad$gdp_dyadstate1))
+table(is.na(dyad$gdp_dyadstate2))
+table(is.na(dyad$dyad_dependence))
+```
+
+## 2.8: Constructing Alliances (control)
+
+```{r 2-8_alliances}
+
+alliance <- import("[01] Data/Raw/COW_Alliances_version4.1_csv/alliance_v4.1_by_dyad_yearly.csv") #importing data
+
+table(alliance$ccode1 < alliance$ccode2) #according to the codebook, ccode1 should always be the lower number, so this should return 0 false (so this is just a check)
+
+alliance <- alliance |>
+filter(year >= 1970) |>
+select(ccode1, ccode2, year) |>
+group_by(ccode1, ccode2, year) |>
+summarise(alliance = 1) |>
+ungroup() #making the subselection of the only things we need (alliance, ccodes and year (=>1970))
+
+dyad <- dyad |> left_join(alliance, by = c("ccode1", "ccode2", "year")) #adding them to our main dyad frame
+
+dyad <- dyad |>
+mutate(alliance = ifelse(is.na(alliance), 0, alliance)) # mutating a NA into no known alliance
+
+alliance_2012 <- alliance |> filter(year == 2012) |> 
+select(ccode1, ccode2) |>
+mutate(alliance_2012 = 1)
+
+dyad <- dyad |> left_join(alliance_2012, by = c("ccode1", "ccode2"))
+
+dyad <- dyad |>
+mutate(alliance = ifelse(year > 2012 & !is.na(alliance_2012), 1, alliance))
+#unfortunately this dataset only goes until 2012, therefore, we assume that the alliances have continued through 2013 and 2014.
+
+#test section (2.8)
+
+nrow(dyad) #as always, should return the same number
+names(dyad)
+table(is.na(dyad$alliance)) #should be zero since we mutated them into 0. 
+
+table(dyad$alliance, dyad$year) #a bit of a big table, but this allows us to check wether 2012, 2013, and 2014 are identical  (which they should be)
+```
+
+## 2.9: Final Sample
+
+```{r 2-9_sample}
+
+analysis <- dyad |> filter(pol_relevant == 1)
+#new dataset with only politicaly relevant dyads
+
+table(analysis$pol_relevant)
+#checking if it went correct, should only return 1
+
+
+analysis <- analysis |> filter(!(mid_years_after_onset == 1 & mid_onset == 0))
+
+table(analysis$mid_years_after_onset == 1 & analysis$mid_onset == 0)
+# to check wether the filter worked.
+
+table(analysis$mid_onset) #MID onsets in our sample
+
+table(analysis$shared_ptp, useNA = "ifany")
+table(analysis$contiguous150mi, useNA = "ifany")
+table(analysis$major_within_dyad, useNA = "ifany")
+#checking if there are any missing values (they need to be removed)
+
+summary(analysis$ptp_distance)
+summary(analysis$dyad_distance)
+summary(analysis$dyad_dependence)
+
+#checking before everything is removed
+
+analysis_complete <- analysis |>
+  filter(!is.na(ptp_distance) & !is.na(shared_ptp) & !is.na(dyad_distance) & !is.na(dyad_dependence))
+
+#now the NA's are all filtered!
+
+table(analysis_complete$mid_onset) 
+
+#test section (2.9)
+
+table(analysis$pol_relevant)
+table(analysis$mid_onset)
+table(analysis_complete$mid_onset)
+summary(analysis_complete$ptp_distance)
+summary(analysis_complete$dyad_dependence)
+table(analysis_complete$alliance)
+table(analysis_complete$other_was_ptp) 
+
+## below is to calculate the percentages (using means because they are binary variables)
+mean(analysis_complete$mid_onset) * 100 #for the percentage of MID of total dyads used in the model
+
+mean(analysis_complete$shared_ptp) * 100 # for the percentage of total dyad-years with a shared PTP
+
+mean(analysis_complete$other_was_ptp) * 100
+
+
+# below is the mean of how many major powers are PTP
+#for PTPa:
+mean(analysis_complete$ptp_a %in% always_major_power |
+(analysis_complete$ptp_a %in% major_power_since_1991 & analysis_complete$year >= 1991)) * 100
+
+
+
+#for PTPb:
+mean(analysis_complete$ptp_b %in% always_major_power |
+(analysis_complete$ptp_b %in% major_power_since_1991 & analysis_complete$year >= 1991)) * 100
+
+
+# to calcuate the mean between them, just take the mean of both combined:
+(mean(analysis_complete$ptp_a %in% always_major_power |
+(analysis_complete$ptp_a %in% major_power_since_1991 & analysis_complete$year >= 1991)) * 100+ mean(analysis_complete$ptp_b %in% always_major_power |
+(analysis_complete$ptp_b %in% major_power_since_1991 & analysis_complete$year >= 1991)) * 100) /2 
+```
+
+# 3. Descriptive Statistics
+
+## 3.1: Preparation
+
+```{r 3-1}
+
+analysis_complete <- analysis_complete |> 
+mutate(dyad_dependence_percentage = dyad_dependence * 100) |>
+#making it a percentage
+
+mutate(mid_onset_text = factor(mid_onset, levels = c(0, 1),
+labels = c("No MID onset", "MID onset"))) |>
+
+mutate(shared_ptp_text = factor(shared_ptp, levels = c(0, 1), labels = c("Different PTP", "Shared PTP")))
+# turning both variables into a factor for the cross table of the bivariate patterns.
+
+table(analysis_complete$mid_onset_text)
+table(analysis_complete$shared_ptp_text)
+#checking if it worked
+```
+
+## 3.2: Descriptive Statistics Table
+
+```{r 3-2_descriptive_statistics}
+
+table_data <- analysis_complete |>
+select(mid_onset, ptp_distance, shared_ptp, dyad_distance, dyad_dependence_percentage, alliance, contiguous150mi, major_within_dyad) |> 
+
+#creating a table
+  
+rename(`MID onset` = mid_onset) |>
+rename(`PTP distance` = ptp_distance)|>
+rename(`Shared PTP` = shared_ptp) |>
+rename(`Dyad distance` = dyad_distance) |>
+rename(`Trade dependence (% GDP)` = dyad_dependence_percentage) |>
+rename(`Alliance` = alliance) |>
+rename(`Contiguous (150 miles)` = contiguous150mi) |>
+rename(`Major power in dyad` = major_within_dyad)
+
+#renaming
+
+datasummary(All(table_data) ~ Mean + SD + Min + Max + N, data = table_data)
+
+#the summary to use for the descriptive statistics table
+```
+
+## 3.3: Cross Table H2
+
+```{r 3-3_H2}
+proc_freq(x = analysis_complete,
+row = "mid_onset_text",
+col = "shared_ptp_text")
+
+#for our bivariate pattern
+
+chisq <- chisq.test(analysis_complete$mid_onset_text, analysis_complete$shared_ptp_text)
+#here a chi-square test to check independence and checking of that is also statistical significance
+chisq
+```
+
+## 3.4: Histogram and results H1
+
+```{r H1_histogram_and_result}
+ggplot(data = analysis_complete, mapping = aes(x = ptp_distance)) +
+geom_histogram(colour = "black", fill = "grey") +
+  labs(x = "Political distance between principal trading partners (UNGA ideal points)", y = "Number of dyad-years") +
+ theme(text = element_text(family = "Times New Roman", size = 12))
+
+#creates aa histogram for distribution and make it so that it fits APA standards.
+
+analysis_complete |>
+group_by(mid_onset_text) |>
+summarise(mean_ptp_distance = mean(ptp_distance, na.rm = TRUE))
+
+#to test the average PTP distance to test H1 bivariately
+
+t.test(formula = ptp_distance ~ mid_onset_text, data = analysis_complete, alternative = "two.sided", mu = 0, conf.level = .95)
+
+#to test the difference in mean and whether that is  statistical significance (similar to the chi-squared)
+```
+
+# 4. Models
+
+## 4.1: estimating our three models
+
+```{r 4-1_estimating_our_models}
+
+model_h1 <- glm(mid_onset ~ ptp_distance + dyad_distance + dyad_dependence_percentage + alliance + contiguous150mi + major_within_dyad,
+data = analysis_complete, family = "binomial")
+
+#this creates the model for H1/different PTPs. this does not include the distinction of shared PTPs.
+
+model_h2 <- glm(mid_onset ~ shared_ptp + dyad_distance + dyad_dependence_percentage +
+                  alliance + contiguous150mi + major_within_dyad,
+                data = analysis_complete, family = "binomial")
+#this model only uses shared PTPs, so does not include different PTPs.
+
+model_both <- glm(mid_onset ~ ptp_distance + shared_ptp + dyad_distance + dyad_dependence_percentage +
+                    alliance + contiguous150mi + major_within_dyad,
+                  data = analysis_complete, family = "binomial")
+#this is our main model and it combined H1 and H2
+
+summary(model_both)
+
+test_likelihoodratio(model_h1, model_both)
+test_likelihoodratio(model_h2, model_both)
+#the likelihoodratios of both models to see the fit to our data and how model III improves it.
+```
+
+## 4.2: Regression Table
+
+```{r 4_2_regression_table}
+
+modelsummary(list("H1" = model_h1, "H2" = model_h2, "H1 + H2" = model_both),
+ exponentiate = TRUE,
+statistic = "conf.int",
+stars = TRUE,
+vcov = ~dyadCCs,
+coef_rename = 
+c("(Intercept)" = "Constant", "ptp_distance" = "PTP distance",
+"shared_ptp" = "Shared PTP",  "dyad_distance" = "Dyad distance",                   "dyad_dependence_percentage" = "Trade dependence (% GDP)",
+"alliance" = "Alliance",
+"contiguous150mi" = "Contiguous (150 miles)",
+"major_within_dyad" = "Major power in dyad"),
+gof_map = c("nobs", "logLik"),
+title = "Logistic regression of MID onset, 1970–2014")
+
+#just the regression table with again errors clustered by dyads
+
+```
+
+## 4.3 Predicted Probabillities
+
+```{r 4_3_predictions}
+predictions(model_both,newdata = datagrid(shared_ptp = 1, ptp_distance = 0), vcov = ~dyadCCs)
+#for shared PTPs
+predictions(model_both, newdata = datagrid(shared_ptp = 0, ptp_distance = seq(from = 0, to = 4, by = 1)), vcov = ~dyadCCs)
+
+#VCOV is errors are clustered per dyad because otherwise no independent observations this demonstrations the predicted probabilitties of our main model for both shared PTPs (above) and different PTPs (below).
+```
+
+# 5. Robustness checks
+
+## 5.1: Controlling for Standard Commercial Peace
+
+```{r 5-1_without_trade_dependence}
+robust_no_dep <- analysis |>
+filter(!is.na(ptp_distance) & !is.na(shared_ptp) & !is.na(dyad_distance))
+#there is no is.na for dyad_dependence for this robustness check (obviously).For the other ones, we still filter for missing data
+
+table(robust_no_dep$mid_onset) #checking MID onsets
+
+model_no_dep <- glm(mid_onset ~ ptp_distance + shared_ptp + dyad_distance +
+alliance + contiguous150mi + major_within_dyad,
+data = robust_no_dep, family = "binomial")
+#creating a similar model to our main model but excluding dyad dependence.
+```
+
+## 5.2: Using all dyads (instead of only politically relevant dyads)
+
+```{r 5-2_all_dyads}
+robust_all <- dyad |>
+  filter(!(mid_years_after_onset == 1 & mid_onset == 0)) |>
+  filter(!is.na(ptp_distance) & !is.na(shared_ptp) & !is.na(dyad_distance) & !is.na(dyad_dependence)) |>
+  mutate(dyad_dependence_percentage = dyad_dependence * 100)
+
+#since we start from all dyads (our frame), we need to remove MID onsets that continu again. These were already removed in our main sample. and needed to remake dyad dependence
+
+table(robust_all$mid_onset)
+#checking MID onsets
+
+model_all <- glm(mid_onset ~ ptp_distance + shared_ptp + dyad_distance + dyad_dependence_percentage +
+alliance + contiguous150mi + major_within_dyad,
+data = robust_all, family = "binomial")
+#again, building a similar model but then with all dyads.
+```
+
+## 5.3: Using 400 miles as contiguity (instead of 150 miles)
+
+```{r 5-3_400_miles}
+robust_400 <- dyad |>
+mutate(pol_relevant400 = ifelse(contiguous400mi == 1 | major_within_dyad == 1, 1, 0)) |>
+  #creating new variable for the contiguous of 400 miles
+  
+  filter(pol_relevant400 == 1) |>
+  filter(!(mid_years_after_onset == 1 & mid_onset == 0)) |>
+
+filter(!is.na(ptp_distance) & !is.na(shared_ptp) & !is.na(dyad_distance) & !is.na(dyad_dependence)) |> #same filter again but now also only filtering 400 miles
+mutate(dyad_dependence_percentage = dyad_dependence * 100)
+#needed to remake dyad dependence
+table(robust_400$mid_onset)
+
+model_400 <- glm(mid_onset ~ ptp_distance + shared_ptp + dyad_distance + dyad_dependence_percentage +
+alliance + contiguous400mi + major_within_dyad,
+data = robust_400, family = "binomial")
+```
+
+## 5.4: Excluding dyads with at least one dyad partner being a PTP
+
+```{r 5-4_excluding_other_was_ptp}
+robust_other <- analysis_complete |> filter(other_was_ptp == 0)
+
+# to filter with only dyads that the other was not PTP 
+
+table(robust_other$mid_onset)
+#Mid onset count
+
+model_other <- glm(mid_onset ~ ptp_distance + shared_ptp + dyad_distance + dyad_dependence_percentage + alliance + contiguous150mi + major_within_dyad, data = robust_other, family = "binomial")
+#same model again, just filtered for other_was_PTP as zero
+```
+
+## Only using 1970-2012 (without alliance assumption)
+
+```{r 5-5_until_2012}
+robust_2012 <- analysis_complete |> filter(year <= 2012)
+
+#filtering the year
+
+table(robust_2012$mid_onset)
+#MID onset count
+
+model_2012 <- glm(mid_onset ~ ptp_distance + shared_ptp + dyad_distance + dyad_dependence_percentage +
+alliance + contiguous150mi + major_within_dyad,
+data = robust_2012, family = "binomial")
+#same model again, but now with the filter until 2012.
+```
+
+## 5.6: Robustness Checks Overview
+
+```{r 5-6_robustness_table}
+modelsummary(list(
+"Main model" = model_both,
+"No trade dep." = model_no_dep,
+"All dyads" = model_all,
+"400 miles" = model_400,
+"Excl. other PTP" = model_other,
+"1970–2012" = model_2012),
+exponentiate = TRUE,
+statistic = "conf.int",
+stars = TRUE,
+vcov = ~dyadCCs,
+gof_map = c("nobs", "logLik"))
+
+##for the MID onset count:
+table(robust_no_dep$mid_onset)
+table(robust_all$mid_onset)
+table(robust_400$mid_onset)
+table(robust_other$mid_onset)
+table(robust_2012$mid_onset)
+```
+
+```{r 6_Assumptions test}
+#VIF-test 
+
+vif(model_both)
+
+#linearity of the Logit
+# I had some trouble testing this, I returned some errors (apparently due to lack of memory, which, after some googling turned out to be fix with SE=false (removes the confidence band but that doesn't mind) 
+#second it looked like the variables were non-linear, but fortunately, again after some googling, it turned out to be caused by a variable with a very high OR increase (which for this study is contiguous 150 miles), because dyads without it, non-contiguous dyads, have a significantly lower odds. This enormous increase of OR causes the Loes line to look non-linear.
+#So to fix that, two loes lines were drawn (and coloured) to distinguish the contiguous dyads from non-contiguous dyads in our sample. Showing the linearity!
+# I checkes our statistics courses, but they don't cover this, so, I hope this works!
+
+model_both_aug <- augment(model_both, data = analysis_complete)
+
+ggplot(model_both_aug, aes(x = ptp_distance, y = .fitted, colour = factor(contiguous150mi))) +
+  geom_point() +
+  geom_smooth(method = "loess", se = FALSE) +
+labs(x = "PTP distance", y = "Fitted logit (the log odds of MID onset)") +
+theme(text = element_text(family = "Times New Roman", size = 12))
+
+
+# SE is to overcome memory problem
+
+ggplot(model_both_aug, aes(x = dyad_distance, y = .fitted, colour = factor(contiguous150mi))) +
+  geom_point() +
+  geom_smooth(method = "loess", se = FALSE) +
+labs(x = "Dyad distance", y = "Fitted logit (the log odds of MID onset)") +
+theme(text = element_text(family = "Times New Roman", size = 12)) #to change the font to times new roman (I do this for all my figures)
+# SE is to overcome memory problem
+
+ggplot(model_both_aug, aes(x = dyad_dependence_percentage, y = .fitted, colour = factor(contiguous150mi))) +
+geom_point() +
+geom_smooth(method = "loess", se = FALSE) +
+labs(x = "Trade dependence (% of GDP)", y = "Fitted logit (the log odds of MID onset)") + 
+theme(text = element_text(family = "Times New Roman", size = 12))
+# SE is to overcome memory problem
+
+
+# outliers
+model_both_aug <- model_both_aug |> mutate(SRE1.96 = case_when(abs(.std.resid) > 1.96 ~ 1, TRUE ~ 0),SRE2.58 = case_when(abs(.std.resid) > 2.58 ~ 1, TRUE ~ 0), SRE3.29 = case_when(abs(.std.resid) > 3.29 ~ 1, TRUE ~ 0))
+
+#these are the thresholds I had found in the statistics course
+  
+#below the mean for prevelance within our final sample (for % of dyad-years)
+mean(model_both_aug$SRE1.96) * 100
+mean(model_both_aug$SRE2.58) * 100
+mean(model_both_aug$SRE3.29) * 100
+
+#below tables for total N
+table(model_both_aug$SRE1.96)
+table(model_both_aug$SRE2.58)
+table(model_both_aug$SRE3.29)
+
+#finally, cook's distance:
+summary(model_both_aug$.cooksd)
+print(resid_panel(model_both, plots = c("cookd")) +
+labs(x = "Observations", y = "Cook's Distance") + 
+theme(text = element_text(family = "Times New Roman", size = 12))) #making it times new roman just like everything else!
+```
